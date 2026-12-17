@@ -1,0 +1,2048 @@
+% references.bib
+% Reference apparatus for the cross-species mammalian brain-extraction review.
+% Built 2026-07-03 from METHODS_CATALOG.md (77 methods) and DATASETS_CATALOG.md,
+% supplemented with foundational skull-stripping and cross-species registration literature.
+% Authorship fixes applied per catalog verification pass (2026-06-25):
+%   Mouse Brain Extractor = Yeun Kim 2024; MU-Net = Riccardo De Feo 2020;
+%   U2-Net rat = Shengxiang Liang 2023; 3D U-Net rat = Li-Ming Hsu 2021;
+%   piglet Mask-RCNN = Kayla Stanke 2023; patch-UNet piglet = Patty Coupeau 2022;
+%   nBEST = Tao Zhong 2024; PUMBA = Jong Sung Park 2025 (arXiv 2505.07159);
+%   CARSS = Stephen Gordon 2024; VIBE = Jamil Nour Eddin 2023.
+% DOIs/PMIDs carried verbatim from the verified catalogs; no DOIs fabricated.
+
+% =====================================================================
+% METHODS - human skull-stripping (classical / morphological / atlas)
+% =====================================================================
+
+@article{smith2002bet,
+  author  = {Smith, Stephen M.},
+  title   = {Fast robust automated brain extraction},
+  journal = {Human Brain Mapping},
+  year    = {2002},
+  volume  = {17},
+  number  = {3},
+  pages   = {143--155},
+  doi     = {10.1002/hbm.10062},
+}
+
+@article{jenkinson2005bet2,
+  author  = {Jenkinson, Mark and Pechaud, Mickael and Smith, Stephen},
+  title   = {{BET2}: {MR}-based estimation of brain, skull and scalp surfaces},
+  journal = {Eleventh Annual Meeting of the Organization for Human Brain Mapping},
+  year    = {2005},
+  volume  = {17},
+  pages   = {167},
+}
+
+@article{cox1996afni,
+  author  = {Cox, Robert W.},
+  title   = {{AFNI}: software for analysis and visualization of functional magnetic resonance neuroimages},
+  journal = {Computers and Biomedical Research},
+  year    = {1996},
+  volume  = {29},
+  number  = {3},
+  pages   = {162--173},
+  doi     = {10.1006/cbmr.1996.0014},
+}
+
+@article{shattuck2001bse,
+  author  = {Shattuck, David W. and Sandor-Leahy, Stephanie R. and Schaper, Kirt A. and Rottenberg, David A. and Leahy, Richard M.},
+  title   = {Magnetic resonance image tissue classification using a partial volume model},
+  journal = {NeuroImage},
+  year    = {2001},
+  volume  = {13},
+  number  = {5},
+  pages   = {856--876},
+  doi     = {10.1006/nimg.2000.0730},
+}
+
+@article{segonne2004hwa,
+  author  = {S{\'e}gonne, Florent and Dale, Anders M. and Busa, E. and Glessner, M. and Salat, D. and Hahn, H. K. and Fischl, Bruce},
+  title   = {A hybrid approach to the skull stripping problem in {MRI}},
+  journal = {NeuroImage},
+  year    = {2004},
+  volume  = {22},
+  number  = {3},
+  pages   = {1060--1075},
+  doi     = {10.1016/j.neuroimage.2004.03.032},
+}
+
+@article{fischl2012freesurfer,
+  author  = {Fischl, Bruce},
+  title   = {{FreeSurfer}},
+  journal = {NeuroImage},
+  year    = {2012},
+  volume  = {62},
+  number  = {2},
+  pages   = {774--781},
+  doi     = {10.1016/j.neuroimage.2012.01.021},
+}
+
+@article{dale1999cortical,
+  author  = {Dale, Anders M. and Fischl, Bruce and Sereno, Martin I.},
+  title   = {Cortical surface-based analysis: {I}. Segmentation and surface reconstruction},
+  journal = {NeuroImage},
+  year    = {1999},
+  volume  = {9},
+  number  = {2},
+  pages   = {179--194},
+  doi     = {10.1006/nimg.1998.0395},
+}
+
+@article{eskildsen2012beast,
+  author  = {Eskildsen, Simon F. and Coup{\'e}, Pierrick and Fonov, Vladimir and Manj{\'o}n, Jos{\'e} V. and Leung, Kelvin K. and Guizard, Nicolas and Wassef, Shafik N. and {\O}stergaard, Lasse Riis and Collins, D. Louis},
+  title   = {{BEaST}: brain extraction based on nonlocal segmentation technique},
+  journal = {NeuroImage},
+  year    = {2012},
+  volume  = {59},
+  number  = {3},
+  pages   = {2362--2373},
+  doi     = {10.1016/j.neuroimage.2011.09.012},
+}
+
+@article{iglesias2011robex,
+  author  = {Iglesias, Juan Eugenio and Liu, Cheng-Yi and Thompson, Paul M. and Tu, Zhuowen},
+  title   = {Robust brain extraction across datasets and comparison with publicly available methods},
+  journal = {IEEE Transactions on Medical Imaging},
+  year    = {2011},
+  volume  = {30},
+  number  = {9},
+  pages   = {1617--1634},
+  doi     = {10.1109/TMI.2011.2138152},
+}
+
+@article{doshi2013mass,
+  author  = {Doshi, Jimit and Erus, Guray and Ou, Yangming and Gaonkar, Bilwaj and Davatzikos, Christos},
+  title   = {Multi-atlas skull-stripping},
+  journal = {Academic Radiology},
+  year    = {2013},
+  volume  = {20},
+  number  = {12},
+  pages   = {1566--1576},
+  doi     = {10.1016/j.acra.2013.09.010},
+}
+
+@article{lutkenhoff2014optibet,
+  author  = {Lutkenhoff, Evan S. and Rosenberg, Matthew and Chiang, Jeffrey and Zhang, Kunyu and Pickard, John D. and Owen, Adrian M. and Monti, Martin M.},
+  title   = {Optimized brain extraction for pathological brains ({optiBET})},
+  journal = {PLOS ONE},
+  year    = {2014},
+  volume  = {9},
+  number  = {12},
+  pages   = {e115551},
+  doi     = {10.1371/journal.pone.0115551},
+}
+
+@article{roy2017monstr,
+  author  = {Roy, Snehashis and Butman, John A. and Pham, Dzung L.},
+  title   = {Robust skull stripping using multiple {MR} image contrasts insensitive to pathology},
+  journal = {NeuroImage},
+  year    = {2017},
+  volume  = {146},
+  pages   = {132--147},
+  doi     = {10.1016/j.neuroimage.2016.11.017},
+}
+
+@article{carass2011spectre,
+  author  = {Carass, Aaron and Cuzzocreo, Jennifer and Wheeler, M. Bryan and Bazin, Pierre-Louis and Resnick, Susan M. and Prince, Jerry L.},
+  title   = {Simple paradigm for extra-cerebral tissue removal: algorithm and analysis},
+  journal = {NeuroImage},
+  year    = {2011},
+  volume  = {56},
+  number  = {4},
+  pages   = {1982--1992},
+  doi     = {10.1016/j.neuroimage.2011.03.045},
+}
+
+@article{sadananthan2010gcut,
+  author  = {Sadananthan, Suresh A. and Zheng, Weili and Chee, Michael W. L. and Zagorodnov, Vitali},
+  title   = {Skull stripping using graph cuts},
+  journal = {NeuroImage},
+  year    = {2010},
+  volume  = {49},
+  number  = {1},
+  pages   = {225--239},
+  doi     = {10.1016/j.neuroimage.2009.08.050},
+}
+
+@article{avants2011ants,
+  author  = {Avants, Brian B. and Tustison, Nicholas J. and Song, Gang and Cook, Philip A. and Klein, Arno and Gee, James C.},
+  title   = {A reproducible evaluation of {ANTs} similarity metric performance in brain image registration},
+  journal = {NeuroImage},
+  year    = {2011},
+  volume  = {54},
+  number  = {3},
+  pages   = {2033--2044},
+  doi     = {10.1016/j.neuroimage.2010.09.025},
+}
+
+@article{tustison2014antsbrainextraction,
+  author  = {Tustison, Nicholas J. and Cook, Philip A. and Klein, Arno and Song, Gang and Das, Sandhitsu R. and Duda, Jeffrey T. and Kandel, Benjamin M. and van Strien, Niels and Stone, James R. and Gee, James C. and Avants, Brian B.},
+  title   = {Large-scale evaluation of {ANTs} and {FreeSurfer} cortical thickness measurements},
+  journal = {NeuroImage},
+  year    = {2014},
+  volume  = {99},
+  pages   = {166--179},
+  doi     = {10.1016/j.neuroimage.2014.05.044},
+}
+
+@article{ashburner2005unified,
+  author  = {Ashburner, John and Friston, Karl J.},
+  title   = {Unified segmentation},
+  journal = {NeuroImage},
+  year    = {2005},
+  volume  = {26},
+  number  = {3},
+  pages   = {839--851},
+  doi     = {10.1016/j.neuroimage.2005.02.018},
+}
+
+@inproceedings{hahn2000watershed,
+  author    = {Hahn, Horst K. and Peitgen, Heinz-Otto},
+  title     = {The skull stripping problem in {MRI} solved by a single {3D} watershed transform},
+  booktitle = {Medical Image Computing and Computer-Assisted Intervention (MICCAI 2000)},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {1935},
+  pages     = {134--143},
+  year      = {2000},
+  doi       = {10.1007/978-3-540-40899-4_14},
+}
+
+@article{pierson2011brains,
+  author  = {Pierson, Ronald and Johnson, Hans J. and Harris, Greg and Keefe, Hope and Paulsen, Jane S. and Andreasen, Nancy C. and Magnotta, Vincent A.},
+  title   = {Fully automated analysis using {BRAINS}: {AutoWorkup}},
+  journal = {NeuroImage},
+  year    = {2011},
+  volume  = {54},
+  number  = {1},
+  pages   = {328--336},
+  doi     = {10.1016/j.neuroimage.2010.06.005},
+}
+
+% =====================================================================
+% METHODS - human skull-stripping (deep learning)
+% =====================================================================
+
+@article{kleesiek2016deepmri,
+  author  = {Kleesiek, Jens and Urban, Gregor and Hubert, Alexander and Schwarz, Daniel and Maier-Hein, Klaus and Bendszus, Martin and Biller, Armin},
+  title   = {Deep {MRI} brain extraction: a {3D} convolutional neural network for skull stripping},
+  journal = {NeuroImage},
+  year    = {2016},
+  volume  = {129},
+  pages   = {460--469},
+  doi     = {10.1016/j.neuroimage.2016.01.024},
+}
+
+@article{isensee2019hdbet,
+  author  = {Isensee, Fabian and Schell, Marianne and Pflueger, Irada and Brugnara, Gianluca and Bonekamp, David and Neuberger, Ulf and Wick, Antje and Schlemmer, Heinz-Peter and Heiland, Sabine and Wick, Wolfgang and Bendszus, Martin and Maier-Hein, Klaus H. and Kickingereder, Philipp},
+  title   = {Automated brain extraction of multisequence {MRI} using artificial neural networks},
+  journal = {Human Brain Mapping},
+  year    = {2019},
+  volume  = {40},
+  number  = {17},
+  pages   = {4952--4964},
+  doi     = {10.1002/hbm.24750},
+}
+
+@article{thakur2020brainmage,
+  author  = {Thakur, Siddhesh and Doshi, Jimit and Pati, Sarthak and Rathore, Saima and Sako, Chiharu and Bilello, Michel and Ha, Sung Min and Shukla, Gaurav and Flanders, Adam and Kotrotsou, Aikaterini and Milchenko, Mikhail and Liem, Franz and Alexander, Gregory S. and Lombardo, Joseph and Palmer, Joshua D. and LaMontagne, Pamela and Nazeri, Arash and Talbar, Sanjay and Kulkarni, Uday and Marcus, Daniel and Colen, Rivka and Davatzikos, Christos and Erus, Guray and Bakas, Spyridon},
+  title   = {Brain extraction on {MRI} scans in presence of diffuse glioma: multi-institutional performance evaluation of deep learning methods and robust modality-agnostic training},
+  journal = {NeuroImage},
+  year    = {2020},
+  volume  = {220},
+  pages   = {117081},
+  doi     = {10.1016/j.neuroimage.2020.117081},
+}
+
+@article{henschel2020fastsurfer,
+  author  = {Henschel, Leonie and Conjeti, Sailesh and Estrada, Santiago and Diers, Kersten and Fischl, Bruce and Reuter, Martin},
+  title   = {{FastSurfer} - a fast and accurate deep learning based neuroimaging pipeline},
+  journal = {NeuroImage},
+  year    = {2020},
+  volume  = {219},
+  pages   = {117012},
+  doi     = {10.1016/j.neuroimage.2020.117012},
+}
+
+@misc{itzcovich2018deepbrain,
+  author       = {Itzcovich, Ivan},
+  title        = {deepbrain: brain extraction and segmentation with deep learning},
+  year         = {2018},
+  howpublished = {\url{https://github.com/iitzco/deepbrain}},
+}
+
+@article{fisch2024deepbet,
+  author  = {Fisch, Lukas and Zumdick, Stefan and Barkhau, Carlotta and Emden, Daniel and Ernsting, Jan and Leenings, Ramona and Sarink, Kelvin and Winter, Nils R. and Risse, Benjamin and Dannlowski, Udo and Hahn, Tim},
+  title   = {deepbet: fast brain extraction of {T1}-weighted {MRI} using convolutional neural networks},
+  journal = {Computers in Biology and Medicine},
+  year    = {2024},
+  volume  = {179},
+  pages   = {108845},
+  doi     = {10.1016/j.compbiomed.2024.108845},
+}
+
+@article{hoopes2022synthstrip,
+  author  = {Hoopes, Andrew and Mora, Jocelyn S. and Dalca, Adrian V. and Fischl, Bruce and Hoffmann, Malte},
+  title   = {{SynthStrip}: skull-stripping for any brain image},
+  journal = {NeuroImage},
+  year    = {2022},
+  volume  = {260},
+  pages   = {119474},
+  doi     = {10.1016/j.neuroimage.2022.119474},
+}
+
+@article{kelley2024dsynthstrip,
+  author  = {Kelley, William and Ngo, Nathan and Dalca, Adrian V. and Fischl, Bruce and Z5llei, Lilla and Hoffmann, Malte},
+  title   = {Boosting skull-stripping performance for pediatric brain images},
+  journal = {arXiv preprint arXiv:2402.16634},
+  year    = {2024},
+  doi     = {10.48550/arXiv.2402.16634},
+}
+
+@article{park2024evac,
+  author  = {Park, Jong Sung and Fadnavis, Shreyas and Garyfallidis, Eleftherios},
+  title   = {Multi-scale {V-net} architecture with deep feature {CRF} layers for brain extraction},
+  journal = {Communications Medicine},
+  year    = {2024},
+  volume  = {4},
+  pages   = {29},
+  doi     = {10.1038/s43856-024-00452-8},
+}
+
+@article{masoud2023brainchop,
+  author  = {Masoud, Mohamed and Hu, Farfalla and Plis, Sergey},
+  title   = {Brainchop: in-browser {MRI} volumetric segmentation and rendering},
+  journal = {Journal of Open Source Software},
+  year    = {2023},
+  volume  = {8},
+  number  = {83},
+  pages   = {5098},
+  doi     = {10.21105/joss.05098},
+}
+
+@article{fani2025mindgrab,
+  author  = {Fani, Armina and Doan, Kevin and Le, Anthony and Fedorov, Alex and Hoffmann, Malte and Rorden, Christopher and Plis, Sergey},
+  title   = {{MindGrab} for {BrainChop}: fast and accurate skull stripping for command line and browser},
+  journal = {arXiv preprint arXiv:2506.11860},
+  year    = {2025},
+  doi     = {10.48550/arXiv.2506.11860},
+}
+
+@article{pei2022ennet,
+  author  = {Pei, Linmin and Ak, Murat and Tahon, Nourel Hoda M. and Zenkin, Serafettin and Alkarawi, Safa and Kamal, Abdallah and Yilmaz, Mahir and Chen, Lingling and Er, Mehmet and Ak, Nursima and Colen, Rivka},
+  title   = {A general skull stripping of multiparametric brain {MRIs} using {3D} convolutional neural network},
+  journal = {Scientific Reports},
+  year    = {2022},
+  volume  = {12},
+  pages   = {10826},
+  doi     = {10.1038/s41598-022-14983-4},
+}
+
+@article{azam2023maskrcnn,
+  author  = {Azam, Humera and Tariq, Hammad and Shehzad, Danish and Akbar, Saad and Shah, Habib and Khan, Zamin Ali},
+  title   = {Fully automated skull stripping from brain magnetic resonance images using {Mask R-CNN}-based deep learning},
+  journal = {Brain Sciences},
+  year    = {2023},
+  volume  = {13},
+  number  = {9},
+  pages   = {1255},
+  doi     = {10.3390/brainsci13091255},
+}
+
+@article{chen2024anubex,
+  author  = {Chen, Joshua V. and Chaudhari, Gunvant and Hess, Christopher P. and Glenn, Orit A. and Sugrue, Leo P. and Rauschecker, Andreas M. and Li, Yi},
+  title   = {Deep learning to predict neonatal and infant brain age from myelination on brain {MRI}},
+  journal = {Scientific Reports},
+  year    = {2024},
+  volume  = {14},
+  pages   = {4583},
+  doi     = {10.1038/s41598-024-54436-8},
+}
+
+@article{wang2025lifespan,
+  author  = {Wang, Limei and Sun, Yue and Seidlitz, Jakob and Bethlehem, Richard A. I. and Alexander-Bloch, Aaron and Li, Gang},
+  title   = {A lifespan-generalizable skull-stripping model for magnetic resonance images that leverages prior knowledge from brain atlases},
+  journal = {Nature Biomedical Engineering},
+  year    = {2025},
+  volume  = {9},
+  pages   = {700--715},
+  doi     = {10.1038/s41551-024-01337-w},
+}
+
+@article{specktorfadida2025singlestrip,
+  author  = {Specktor-Fadida, Bella and Ngo, Nathan and Dalca, Adrian V. and Hoffmann, Malte},
+  title   = {{SingleStrip}: learning skull-stripping from a single labeled example},
+  journal = {arXiv preprint arXiv:2508.10464},
+  year    = {2025},
+  doi     = {10.48550/arXiv.2508.10464},
+}
+
+@article{park2025pumba,
+  author  = {Park, Jong Sung and Ha, Juhyung and Thakur, Siddhesh and Badea, Alexandra and Bakas, Spyridon and Garyfallidis, Eleftherios},
+  title   = {{PUMBA}: skull stripping with purely synthetic data},
+  journal = {arXiv preprint arXiv:2505.07159},
+  year    = {2025},
+  doi     = {10.48550/arXiv.2505.07159},
+}
+
+% =====================================================================
+% METHODS - non-human primate
+% =====================================================================
+
+@article{jung2021animalwarper,
+  author  = {Jung, Benjamin and Taylor, Paul A. and Seidlitz, Jakob and Sponheim, Casey and Perkins, Pierce and Ungerleider, Leslie G. and Glen, Daniel and Messinger, Adam},
+  title   = {A comprehensive macaque {fMRI} pipeline and hierarchical atlas},
+  journal = {NeuroImage},
+  year    = {2021},
+  volume  = {235},
+  pages   = {117997},
+  doi     = {10.1016/j.neuroimage.2021.117997},
+}
+
+@misc{sirmpilatze2020rhemap,
+  author       = {Sirmpilatze, Nikoloz and Klink, P. Christiaan and PRIME-RE Consortium},
+  title        = {{RheMAP}: non-linear warps between common rhesus macaque brain templates},
+  year         = {2020},
+  howpublished = {\url{https://github.com/PRIME-RE/RheMAP}},
+  doi          = {10.5281/zenodo.3668510},
+}
+
+@article{garciasaldivar2021preemacs,
+  author  = {Garcia-Saldivar, Pamela and Garimella, Arun and Garza-Villarreal, Eduardo A. and Mendez, Fernando A. and Concha, Luis and Merchant, Hugo},
+  title   = {{PREEMACS}: pipeline for preprocessing and extraction of the macaque brain surface},
+  journal = {NeuroImage},
+  year    = {2021},
+  volume  = {227},
+  pages   = {117671},
+  doi     = {10.1016/j.neuroimage.2020.117671},
+}
+
+@article{wang2021nhpbrainextraction,
+  author  = {Wang, Xindi and Li, Xin-Hui and Cho, Jae Wook and Russ, Brian E. and Rajamani, Nanditha and Omelchenko, Alisa and Ai, Lei and Korchmaros, Annachiara and Sawiak, Stephen and Benn, R. Austin and Garcia-Saldivar, Pamela and Wang, Zheng and Kalin, Ned H. and Schroeder, Charles E. and Craddock, R. Cameron and Fox, Andrew S. and Evans, Alan C. and Messinger, Adam and Milham, Michael P. and Xu, Ting},
+  title   = {{U-Net} model for brain extraction: trained on humans for transfer to non-human primates},
+  journal = {NeuroImage},
+  year    = {2021},
+  volume  = {235},
+  pages   = {118001},
+  doi     = {10.1016/j.neuroimage.2021.118001},
+}
+
+@article{wang2022restlunet,
+  author  = {Wang, Qianshan and Xu, Junqi and Zhang, Zhenbo and Sun, Yu and Zhang, Jiaojian},
+  title   = {Automatic macaque brain segmentation based on a deep learning model},
+  journal = {Frontiers in Neuroscience},
+  year    = {2022},
+  volume  = {16},
+  pages   = {815058},
+  doi     = {10.3389/fnins.2022.815058},
+}
+
+@article{zhong2021dikanets,
+  author  = {Zhong, Tao and Zhao, Fenqiang and Pei, Yuchen and Ning, Zhenyuan and Liao, Lufan and Wu, Zhengwang and Niu, Yuyu and Ji, Weizhi and Shen, Dinggang and Wang, Li and Li, Gang},
+  title   = {{DIKA-Nets}: domain-invariant knowledge-guided attention networks for brain skull stripping of early developing macaques},
+  journal = {NeuroImage},
+  year    = {2021},
+  volume  = {227},
+  pages   = {117649},
+  doi     = {10.1016/j.neuroimage.2020.117649},
+}
+
+@article{yu2022ben,
+  author  = {Yu, Ziqi and Han, Xiaoyang and Zhang, Shengjie and Feng, Jianfeng and Peng, Tingying and Zhang, Xiao-Yong},
+  title   = {{BEN}: a generalizable brain extraction net for multimodal {MRI} data from rodents, nonhuman primates, and humans},
+  journal = {eLife},
+  year    = {2022},
+  volume  = {11},
+  pages   = {e81217},
+  doi     = {10.7554/eLife.81217},
+}
+
+@article{zhong2024nbest,
+  author  = {Zhong, Tao and Wu, Xueyang and Liang, Shujun and Ning, Zhenyuan and Wang, Li and Niu, Yuyu and Yang, Shihua and Kang, Zhuang and Feng, Qianjin and Li, Gang and Zhang, Yu},
+  title   = {{nBEST}: deep-learning-based non-human primate brain extraction and segmentation toolbox across ages, sites and species},
+  journal = {NeuroImage},
+  year    = {2024},
+  volume  = {295},
+  pages   = {120652},
+  doi     = {10.1016/j.neuroimage.2024.120652},
+}
+
+@article{lohmeier2019atlasbrex,
+  author  = {Lohmeier, Johannes and Kaneko, Tomoki and Hamm, Bernd and Makowski, Marcus R. and Okano, Hideyuki},
+  title   = {{atlasBREX}: automated template-derived brain extraction in animal {MRI}},
+  journal = {Scientific Reports},
+  year    = {2019},
+  volume  = {9},
+  pages   = {12219},
+  doi     = {10.1038/s41598-019-48489-3},
+}
+
+@article{liu2021mbm,
+  author  = {Liu, Cirong and Yen, Cecil Chern-Chyi and Szczupak, Diego and Tian, Xiaoguang and Glen, Daniel and Silva, Afonso C.},
+  title   = {Marmoset {Brain} {Mapping} {V3}: population multi-modal standard volumetric and surface-based templates},
+  journal = {NeuroImage},
+  year    = {2021},
+  volume  = {226},
+  pages   = {117620},
+  doi     = {10.1016/j.neuroimage.2020.117620},
+}
+
+@article{skibbe2026bma,
+  author  = {Skibbe, Henrik and Watakabe, Akiya and Nakae, Ken and Gutierrez, Carlos Enrique and Tsukada, Hiromichi and Hata, Junichi and Kawase, Takashi and Gong, Rui and Woodward, Alexander and Doya, Kenji and Okano, Hideyuki and Yamamori, Tetsuo and Ishii, Shin},
+  title   = {The {Brain/MINDS} {Marmoset} {Brain} {Atlas} {2.0}},
+  journal = {Scientific Data},
+  year    = {2026},
+  doi     = {10.1038/s41597-026-06601-z},
+}
+
+@article{lepage2021civetmacaque,
+  author  = {Lepage, Claude and Wagstyl, Konrad and Jung, Benjamin and Seidlitz, Jakob and Sponheim, Casey and Ungerleider, Leslie and Wang, Xindi and Evans, Alan C. and Messinger, Adam},
+  title   = {{CIVET-macaque}: an automated pipeline for {MRI}-based cortical surface generation and cortical thickness in macaques},
+  journal = {NeuroImage},
+  year    = {2021},
+  volume  = {227},
+  pages   = {117622},
+  doi     = {10.1016/j.neuroimage.2020.117622},
+}
+
+@article{saad2004afni3dskullstrip,
+  author  = {Saad, Ziad S. and Reynolds, Richard C.},
+  title   = {{SUMA}},
+  journal = {NeuroImage},
+  year    = {2012},
+  volume  = {62},
+  number  = {2},
+  pages   = {768--773},
+  doi     = {10.1016/j.neuroimage.2011.09.016},
+}
+
+% =====================================================================
+% METHODS - rodent (mouse / rat)
+% =====================================================================
+
+@article{sawiak2009spmmouse,
+  author  = {Sawiak, Stephen J. and Wood, N. I. and Williams, G. B. and Morton, A. J. and Carpenter, T. A.},
+  title   = {Voxel-based morphometry in the {R6/2} transgenic mouse reveals differences between genotypes not seen with manual {2D} morphometry},
+  journal = {Neurobiology of Disease},
+  year    = {2009},
+  volume  = {33},
+  number  = {1},
+  pages   = {20--27},
+  doi     = {10.1016/j.nbd.2008.09.016},
+}
+
+@article{chou2011pcnn3d,
+  author  = {Chou, Nan and Wu, Jiarong and Bai Bingren, Jordan and Qiu, Anqi and Chuang, Kai-Hsiang},
+  title   = {Robust automatic rodent brain extraction using {3-D} pulse-coupled neural networks ({PCNN})},
+  journal = {IEEE Transactions on Image Processing},
+  year    = {2011},
+  volume  = {20},
+  number  = {9},
+  pages   = {2554--2564},
+  doi     = {10.1109/TIP.2011.2126587},
+}
+
+@article{oguz2014rats,
+  author  = {Oguz, Ipek and Zhang, Honghai and Rumple, Andrew and Sonka, Milan},
+  title   = {{RATS}: rapid automatic tissue segmentation in rodent brain {MRI}},
+  journal = {Journal of Neuroscience Methods},
+  year    = {2014},
+  volume  = {221},
+  pages   = {175--182},
+  doi     = {10.1016/j.jneumeth.2013.09.021},
+}
+
+@inproceedings{wood2013rbet,
+  author    = {Wood, Tobias C. and Simmons, Camilla and Hurley, Samuel A. and Vernon, Anthony C. and Torres, Joel and Dell'Acqua, Flavio and Williams, Steven C. R. and Cash, Diana},
+  title     = {Rat brain extraction from {MRI} using {rBET}},
+  booktitle = {Proceedings of the International Society for Magnetic Resonance in Medicine (ISMRM)},
+  year      = {2013},
+  pages     = {2706},
+}
+
+@article{liu2020sherm,
+  author  = {Liu, Yikang and Unsal, Hasan Sait and Tao, Yuncong and Zhang, Nanyin},
+  title   = {Automatic brain extraction for rodent {MRI} images},
+  journal = {Neuroinformatics},
+  year    = {2020},
+  volume  = {18},
+  number  = {3},
+  pages   = {395--406},
+  doi     = {10.1007/s12021-020-09453-z},
+}
+
+@article{hsu2020unet,
+  author  = {Hsu, Li-Ming and Wang, Shuai and Ranadive, Paridhi and Ban, Woomi and Chao, Tzu-Hao Harry and Song, Sheng and Cerri, Domenic H. and Walton, Lindsay R. and Broadwater, Margaret A. and Lee, Sung-Ho and Shen, Dinggang and Shih, Yen-Yu Ian},
+  title   = {Automatic skull stripping of rat and mouse brain {MRI} data using {U-Net}},
+  journal = {Frontiers in Neuroscience},
+  year    = {2020},
+  volume  = {14},
+  pages   = {568614},
+  doi     = {10.3389/fnins.2020.568614},
+}
+
+@article{defeo2020munet,
+  author  = {De Feo, Riccardo and Shatillo, Artem and Sierra, Alejandra and Valverde, Juan Miguel and Gr{\"o}hn, Olli and Giove, Federico and Tohka, Jussi},
+  title   = {Automated joint skull-stripping and segmentation with {Multi-Task} {U-Net} in large mouse brain {MRI} databases},
+  journal = {NeuroImage},
+  year    = {2020},
+  volume  = {229},
+  pages   = {117734},
+  doi     = {10.1016/j.neuroimage.2021.117734},
+}
+
+@article{pontesfilho2022bidirectional,
+  author  = {Pontes-Filho, Sidney and Dahl, Anis Yazidi and Nichele, Stefano and Mello, Gustavo B. M.},
+  title   = {A deep learning-based tool for automatic brain extraction from functional magnetic resonance images of rodents},
+  journal = {arXiv preprint arXiv:1912.01359},
+  year    = {2022},
+  doi     = {10.48550/arXiv.1912.01359},
+}
+
+@article{kim2024mbe,
+  author  = {Kim, Yeun and Chao, Tzu-Hao Harry and Sawiak, Stephen J. and Shih, Yen-Yu Ian and Shattuck, David W.},
+  title   = {Mouse {Brain} {Extractor}: brain segmentation of mouse {MRI} using convolutional neural networks},
+  journal = {bioRxiv},
+  year    = {2024},
+  doi     = {10.1101/2024.09.03.611106},
+}
+
+@article{soltanpour2025sstdunet,
+  author  = {Soltanpour, Sima and Utama, Rachel and Chang, Arnold and Nasseef, Md Taufiq and Madularu, Dan and Kulkarni, Praveen and Ferris, Craig F. and Joslin, Chris},
+  title   = {{SST-DUNet}: {Smart} {Swin} {Transformer} and {Dense} {UNet} for automated preclinical {fMRI} skull stripping},
+  journal = {Journal of Neuroscience Methods},
+  year    = {2025},
+  volume  = {423},
+  pages   = {110545},
+  doi     = {10.1016/j.jneumeth.2025.110545},
+}
+
+@article{tustison2025antsxmouse,
+  author  = {Tustison, Mia G. and Tustison, Nicholas J. and Avants, Brian B. and Wang, Yongsoo and Gee, James C. and Stone, James R. and Duda, Jeffrey T.},
+  title   = {The {ANTsX} ecosystem for mouse magnetic resonance imaging brain mapping},
+  journal = {Nature Communications},
+  year    = {2025},
+  volume  = {16},
+  doi     = {10.1038/s41467-025-66741-5},
+}
+
+@article{hsu2021isotropic,
+  author  = {Hsu, Li-Ming and Wang, Shuai and Walton, Lindsay R. and Wang, Tzu-Wen Winnie and Lee, Sung-Ho and Shih, Yen-Yu Ian},
+  title   = {{3D} {U-Net} improves automatic brain extraction for isotropic rat brain magnetic resonance imaging data},
+  journal = {Frontiers in Neuroscience},
+  year    = {2021},
+  volume  = {15},
+  pages   = {801008},
+  doi     = {10.3389/fnins.2021.801008},
+}
+
+@article{liang2023u2net,
+  author  = {Liang, Shengxiang and Yin, Xiaolong and Huang, Lingzhan and Huang, Jiayang and Yang, Junchao and Wang, Xiuxiu and Peng, Lianxiang and Zhang, Yusi and Li, Zuanfang and Nie, Binbin and Tao, Jing},
+  title   = {Automatic brain extraction for rat magnetic resonance imaging data using {U2-Net}},
+  journal = {Physics in Medicine and Biology},
+  year    = {2023},
+  volume  = {68},
+  number  = {20},
+  pages   = {205006},
+  doi     = {10.1088/1361-6560/acf641},
+}
+
+@article{chang2023runet,
+  author  = {Chang, Herng-Hua and Yeh, Shin-Joe and Chiang, Ming-Chang and Hsieh, Sung-Tsang},
+  title   = {{RU-Net}: skull stripping in rat brain {MR} images after ischemic stroke with rat {U-Net}},
+  journal = {BMC Medical Imaging},
+  year    = {2023},
+  volume  = {23},
+  pages   = {44},
+  doi     = {10.1186/s12880-023-00994-8},
+}
+
+@article{lin2024rs2net,
+  author  = {Lin, Yongkang and Ding, Yanhui and Chang, Shulei and Ge, Xinting and Sui, Xiaodan and Jiang, Yanyun},
+  title   = {{RS2-Net}: an end-to-end deep learning framework for rodent skull stripping in multi-center brain {MRI}},
+  journal = {NeuroImage},
+  year    = {2024},
+  volume  = {298},
+  pages   = {120769},
+  doi     = {10.1016/j.neuroimage.2024.120769},
+}
+
+@article{panaderosoler2024samson,
+  author  = {Panadero Soler, Daniel and Fern{\'a}ndez-Garc{\'i}a, Sara and Masferrer, Emma and L{\'o}pez-Gil, Xavier and Canals, Santiago},
+  title   = {{SAMson}: a {Segment} {Anything} {Model}-based pipeline for rodent brain extraction},
+  journal = {bioRxiv},
+  year    = {2024},
+  doi     = {10.1101/2024.03.07.583982},
+}
+
+@article{pallast2019aidamri,
+  author  = {Pallast, Niklas and Diedenhofen, Michael and Blaschke, Stefan and Wieters, Frederique and Wiedermann, Dirk and Hoehn, Mathias and Fink, Gereon R. and Aswendt, Markus},
+  title   = {Processing pipeline for atlas-based imaging data analysis of structural and functional mouse brain {MRI} ({AIDAmri})},
+  journal = {Frontiers in Neuroinformatics},
+  year    = {2019},
+  volume  = {13},
+  pages   = {42},
+  doi     = {10.3389/fninf.2019.00042},
+}
+
+% =====================================================================
+% METHODS - large mammals (pig, dog, cat, rabbit) and veterinary
+% =====================================================================
+
+@article{li2025pigbet,
+  author  = {Li, Zimu and Sutkus, Loretta T. and Fil, Joanne E. and Senthil, Pradeep and Lam, Fan and Sutton, Brad P. and Dilger, Ryan N.},
+  title   = {{PigBET}: a {2.5D} deep learning segmentation framework for multimodal and longitudinal domestic pig {MRI} utilizing {ImageNet} pre-trained encoders},
+  journal = {Brain Organoid and Systems Neuroscience Journal},
+  year    = {2025},
+  volume  = {3},
+  pages   = {180--194},
+  doi     = {10.1016/j.bosn.2025.07.001},
+}
+
+@article{stanke2023maskrcnn,
+  author  = {Stanke, Kayla L. and Larsen, Ryan J. and Rund, Laura and Leyshon, Brian J. and Louie, Allison Y. and Steelman, Andrew J.},
+  title   = {Automated segmentation of piglet brain {MRI} using {Mask R-CNN}},
+  journal = {PLOS ONE},
+  year    = {2023},
+  volume  = {18},
+  number  = {5},
+  pages   = {e0284951},
+  doi     = {10.1371/journal.pone.0284951},
+}
+
+@article{coupeau2022patchunet,
+  author  = {Coupeau, Patty and Fasquel, Jean-Baptiste and Mazerand, Edouard and Menei, Philippe and Montero-Menei, Claudia N. and Dinomais, Micka{\"e}l},
+  title   = {Patch-based {3D} {U-Net} and transfer learning for longitudinal piglet brain segmentation on {MRI}},
+  journal = {Computer Methods and Programs in Biomedicine},
+  year    = {2022},
+  volume  = {214},
+  pages   = {106563},
+  doi     = {10.1016/j.cmpb.2021.106563},
+}
+
+@article{gordon2024carss,
+  author  = {Gordon, Stephen G. and Sacco, Amee and Lomber, Stephen G.},
+  title   = {{CARSS}: automated registration-based skull stripping for the domestic cat},
+  journal = {NeuroImage},
+  year    = {2024},
+  volume  = {299},
+  pages   = {120818},
+  doi     = {10.1016/j.neuroimage.2024.120818},
+}
+
+@article{lesta2025canine,
+  author  = {Lesta, Gloria D. and Deserno, Melanie and Abani, Sara and Nessler, Jasmin N.},
+  title   = {Automated brain extraction from canine {MRI} using a {3D} {nnU-Net}},
+  journal = {BMC Veterinary Research},
+  year    = {2025},
+  volume  = {21},
+  pages   = {537},
+  doi     = {10.1186/s12917-025-05003-4},
+}
+
+@article{noureddin2023vibe,
+  author  = {Nour Eddin, Jamil and Dorez, H{\'e}l{\`e}ne and Curcio, Luca},
+  title   = {A veterinary image brain extraction ({VIBE}) atlas-based method for dogs and cats},
+  journal = {Scientific Reports},
+  year    = {2023},
+  volume  = {13},
+  pages   = {6412},
+  doi     = {10.1038/s41598-023-33289-7},
+}
+
+% =====================================================================
+% METHODS - infant / neonatal / fetal pipelines
+% =====================================================================
+
+@article{wang2023ibeat,
+  author  = {Wang, Li and Wu, Zhengwang and Chen, Liangjun and Sun, Yue and Lin, Weili and Li, Gang},
+  title   = {{iBEAT} {V2.0}: a multisite-applicable, deep-learning-based pipeline for infant cerebral cortical surface reconstruction},
+  journal = {Nature Protocols},
+  year    = {2023},
+  volume  = {18},
+  number  = {5},
+  pages   = {1488--1509},
+  doi     = {10.1038/s41596-023-00806-x},
+}
+
+@article{hendrickson2026bibsnet,
+  author  = {Hendrickson, Timothy J. and Reiners, Paul and Moore, Lucille A. and Lundquist, Jacob T. and Fayzullobekova, Barry and Perrone, Anders J. and Lee, Erik G. and Moser, Julia and Day, Trevor K. E. and Alexopoulos, Dimitrios and Styner, Martin and Kardan, Omid and Chamberlain, Timothy A. and Mummaneni, Anurima and Caldas, Henrique A. and Bower, Brendan and Stoyell, Sally and Martin, Taylor and Sung, Sooyeon and Fair, Eric A. and Carter, Kenevan and Uriarte-Lopez, Jamie and Perrone, Amanda J. and Snider, Kathy and Rueter, Amanda R. and Yacoub, Essa and Rosenberg, Monica D. and Smyser, Christopher D. and Elison, Jed T. and Graham, Alice and Fair, Damien A. and Feczko, Eric},
+  title   = {{BIBSnet}: automated segmentation of neonatal and infant brain {MRI}},
+  journal = {Developmental Cognitive Neuroscience},
+  year    = {2026},
+  doi     = {10.1101/2023.03.22.533696},
+}
+
+% =====================================================================
+% DATASETS - human
+% =====================================================================
+
+@article{puccio2016nfbs,
+  author  = {Puccio, Benjamin and Pooley, James P. and Pellman, John S. and Taverna, Elise C. and Craddock, R. Cameron},
+  title   = {The preprocessed {Connectomes} {Project} repository of manually corrected skull-stripped {T1}-weighted anatomical {MRI} data},
+  journal = {GigaScience},
+  year    = {2016},
+  volume  = {5},
+  number  = {1},
+  pages   = {45},
+  doi     = {10.1186/s13742-016-0150-5},
+}
+
+@article{shattuck2008lpba40,
+  author  = {Shattuck, David W. and Mirza, Mubeena and Adisetiyo, Vitria and Hojatkashani, Cornelius and Salamon, Georges and Narr, Katherine L. and Poldrack, Russell A. and Bilder, Robert M. and Toga, Arthur W.},
+  title   = {Construction of a {3D} probabilistic atlas of human cortical structures},
+  journal = {NeuroImage},
+  year    = {2008},
+  volume  = {39},
+  number  = {3},
+  pages   = {1064--1080},
+  doi     = {10.1016/j.neuroimage.2007.09.031},
+}
+
+@article{lamontagne2019oasis3,
+  author  = {LaMontagne, Pamela J. and Benzinger, Tammie L. S. and Morris, John C. and Keefe, Sarah and Hornbeck, Russ and Xiong, Chengjie and Grant, Elizabeth and Hassenstab, Jason and Moulder, Krista and Vlassenko, Andrei G. and Raichle, Marcus E. and Cruchaga, Carlos and Marcus, Daniel},
+  title   = {{OASIS-3}: longitudinal neuroimaging, clinical, and cognitive dataset for normal aging and {Alzheimer} disease},
+  journal = {medRxiv},
+  year    = {2019},
+  doi     = {10.1101/2019.12.13.19014902},
+}
+
+@article{souza2018cc359,
+  author  = {Souza, Roberto and Lucena, Oeslle and Garrafa, Julia and Gobbi, David and Saluzzi, Marina and Appenzeller, Simone and Rittner, Let{\'i}cia and Frayne, Richard and Lotufo, Roberto},
+  title   = {An open, multi-vendor, multi-field-strength brain {MR} dataset and analysis of publicly available skull stripping methods agreement},
+  journal = {NeuroImage},
+  year    = {2018},
+  volume  = {170},
+  pages   = {482--494},
+  doi     = {10.1016/j.neuroimage.2017.08.021},
+}
+
+@article{dimartino2014abide,
+  author  = {Di Martino, Adriana and Yan, Chao-Gan and Li, Qingyang and Denio, Erin and Castellanos, Francisco X. and Alaerts, Kaat and Anderson, Jeffrey S. and Assaf, Michal and Bookheimer, Susan Y. and Dapretto, Mirella and others},
+  title   = {The autism brain imaging data exchange: towards a large-scale evaluation of the intrinsic brain architecture in autism},
+  journal = {Molecular Psychiatry},
+  year    = {2014},
+  volume  = {19},
+  number  = {6},
+  pages   = {659--667},
+  doi     = {10.1038/mp.2013.78},
+}
+
+@article{vanessen2013hcp,
+  author  = {Van Essen, David C. and Smith, Stephen M. and Barch, Deanna M. and Behrens, Timothy E. J. and Yacoub, Essa and Ugurbil, Kamil},
+  title   = {The {WU-Minn} {Human} {Connectome} {Project}: an overview},
+  journal = {NeuroImage},
+  year    = {2013},
+  volume  = {80},
+  pages   = {62--79},
+  doi     = {10.1016/j.neuroimage.2013.05.041},
+}
+
+@article{klein2012mindboggle,
+  author  = {Klein, Arno and Tourville, Jason},
+  title   = {{101} labeled brain images and a consistent human cortical labeling protocol},
+  journal = {Frontiers in Neuroscience},
+  year    = {2012},
+  volume  = {6},
+  pages   = {171},
+  doi     = {10.3389/fnins.2012.00171},
+}
+
+@article{landman2012miccai,
+  author  = {Landman, Bennett A. and Warfield, Simon K.},
+  title   = {{MICCAI} 2012 workshop on multi-atlas labeling},
+  journal = {MICCAI Grand Challenge and Workshop on Multi-Atlas Labeling},
+  year    = {2012},
+}
+
+@article{mendrik2015mrbrains,
+  author  = {Mendrik, Adri{\"e}nne M. and Vincken, Koen L. and Kuijf, Hugo J. and Breeuwer, Marcel and Bouvy, Willem H. and de Bresser, Jeroen and Alansary, Amir and de Bruijne, Marleen and Carass, Aaron and El-Baz, Ayman and others},
+  title   = {{MRBrainS} challenge: online evaluation framework for brain image segmentation in {3T} {MRI} scans},
+  journal = {Computational Intelligence and Neuroscience},
+  year    = {2015},
+  volume  = {2015},
+  pages   = {813696},
+  doi     = {10.1155/2015/813696},
+}
+
+@article{payette2021feta,
+  author  = {Payette, Kelly and de Dumast, Priscille and Kebiri, Hamza and Ezhov, Ivan and Paetzold, Johannes C. and Shit, Suprosanna and Iqbal, Asim and Khan, Romesa and Kottke, Raimund and Grehten, Patrice and others},
+  title   = {An automatic multi-tissue human fetal brain segmentation benchmark using the {Fetal} {Tissue} {Annotation} dataset},
+  journal = {Scientific Data},
+  year    = {2021},
+  volume  = {8},
+  pages   = {167},
+  doi     = {10.1038/s41597-021-00946-3},
+}
+
+@article{evans2006nihpeds,
+  author  = {Evans, Alan C.},
+  title   = {The {NIH} {MRI} study of normal brain development},
+  journal = {NeuroImage},
+  year    = {2006},
+  volume  = {30},
+  number  = {1},
+  pages   = {184--202},
+  doi     = {10.1016/j.neuroimage.2005.09.068},
+}
+
+@article{makropoulos2018dhcp,
+  author  = {Makropoulos, Antonios and Robinson, Emma C. and Schuh, Andreas and Wright, Robert and Fitzgibbon, Sean and Bozek, Jelena and Counsell, Serena J. and Steinweg, Johannes and Vecchiato, Katy and Passerat-Palmbach, Jonathan and others},
+  title   = {The developing {Human} {Connectome} {Project}: a minimal processing pipeline for neonatal cortical surface reconstruction},
+  journal = {NeuroImage},
+  year    = {2018},
+  volume  = {173},
+  pages   = {88--112},
+  doi     = {10.1016/j.neuroimage.2018.01.054},
+}
+
+@article{kennedy2012candishare,
+  author  = {Kennedy, David N. and Haselgrove, Christian and Hodge, Steven M. and Rane, Pallavi S. and Makris, Nikos and Frazier, Jean A.},
+  title   = {{CANDIShare}: a resource for pediatric neuroimaging data},
+  journal = {Neuroinformatics},
+  year    = {2012},
+  volume  = {10},
+  number  = {3},
+  pages   = {319--322},
+  doi     = {10.1007/s12021-011-9133-y},
+}
+
+@article{hammers2003atlas,
+  author  = {Hammers, Alexander and Allom, Richard and Koepp, Matthias J. and Free, Samantha L. and Myers, Ralph and Lemieux, Louis and Mitchell, Tejal N. and Brooks, David J. and Duncan, John S.},
+  title   = {Three-dimensional maximum probability atlas of the human brain, with particular reference to the temporal lobe},
+  journal = {Human Brain Mapping},
+  year    = {2003},
+  volume  = {19},
+  number  = {4},
+  pages   = {224--247},
+  doi     = {10.1002/hbm.10123},
+}
+
+@article{reynolds2020calgarypreschool,
+  author  = {Reynolds, Jess E. and Long, Xiangyu and Paniukov, Dmitrii and Bagshawe, Mercedes and Lebel, Catherine},
+  title   = {Calgary {Preschool} magnetic resonance imaging ({MRI}) dataset},
+  journal = {Data in Brief},
+  year    = {2020},
+  volume  = {29},
+  pages   = {105224},
+  doi     = {10.1016/j.dib.2020.105224},
+}
+
+@article{rohlfing2010ibsr,
+  author  = {Rohlfing, Torsten},
+  title   = {Image similarity and tissue overlaps as surrogates for image registration accuracy: widely used but unreliable},
+  journal = {IEEE Transactions on Medical Imaging},
+  year    = {2012},
+  volume  = {31},
+  number  = {2},
+  pages   = {153--163},
+  doi     = {10.1109/TMI.2011.2163944},
+}
+
+@article{cocosco1997brainweb,
+  author  = {Cocosco, Chris A. and Kollokian, Vasken and Kwan, Remi K.-S. and Pike, G. Bruce and Evans, Alan C.},
+  title   = {{BrainWeb}: online interface to a {3D} {MRI} simulated brain database},
+  journal = {NeuroImage},
+  year    = {1997},
+  volume  = {5},
+  number  = {4},
+  pages   = {S425},
+}
+
+% =====================================================================
+% DATASETS - macaque
+% =====================================================================
+
+@article{balbastre2017macset,
+  author  = {Balbastre, Ya{\"e}l and Rivi{\`e}re, Denis and Souedet, Nicolas and Fischer, C{\'e}dric and Herard, Anne-Sophie and Williams, Susannah and Vandenberghe, Michel E. and Flament, Julien and Aron-Badin, Romina and Hantraye, Philippe and Mangin, Jean-Fran{\c c}ois and Delzescaux, Thierry},
+  title   = {Primatologist: a modular segmentation pipeline for macaque brain morphometry},
+  journal = {NeuroImage},
+  year    = {2017},
+  volume  = {162},
+  pages   = {306--321},
+  doi     = {10.1016/j.neuroimage.2017.09.007},
+}
+
+@article{shen2019tvbmacaque,
+  author  = {Shen, Kelly and Bezgin, Gleb and Schirner, Michael and Ritter, Petra and Everling, Stefan and McIntosh, Anthony R.},
+  title   = {A macaque connectome for large-scale network simulations in {TheVirtualBrain}},
+  journal = {Scientific Data},
+  year    = {2019},
+  volume  = {6},
+  pages   = {123},
+  doi     = {10.1038/s41597-019-0129-z},
+}
+
+@article{saleem2021d99,
+  author  = {Saleem, Kadharbatcha S. and Avants, Brian and Reynolds, Richard C. and Glen, Daniel R.},
+  title   = {A high-resolution digital {3D} atlas of the macaque brain ({D99})},
+  journal = {NeuroImage},
+  year    = {2021},
+  volume  = {235},
+  pages   = {117978},
+  doi     = {10.1016/j.neuroimage.2021.117978},
+}
+
+@article{donahue2016yerkes19,
+  author  = {Donahue, Chad J. and Sotiropoulos, Stamatios N. and Jbabdi, Saad and Hernandez-Fernandez, Moises and Behrens, Timothy E. and Dyrby, Tim B. and Coalson, Timothy and Kennedy, Henry and Knoblauch, Kenneth and Van Essen, David C. and Glasser, Matthew F.},
+  title   = {Using diffusion tractography to predict cortical connection strength and distance: a quantitative comparison with tracers in the monkey},
+  journal = {Journal of Neuroscience},
+  year    = {2016},
+  volume  = {36},
+  number  = {25},
+  pages   = {6758--6770},
+  doi     = {10.1523/JNEUROSCI.0493-16.2016},
+}
+
+@article{rohlfing2012inia19,
+  author  = {Rohlfing, Torsten and Kroenke, Christopher D. and Sullivan, Edith V. and Dubach, Mark F. and Bowden, Douglas M. and Grant, Kathleen A. and Pfefferbaum, Adolf},
+  title   = {The {INIA19} template and {NeuroMaps} atlas for primate brain image parcellation and spatial normalization},
+  journal = {Frontiers in Neuroinformatics},
+  year    = {2012},
+  volume  = {6},
+  pages   = {27},
+  doi     = {10.3389/fninf.2012.00027},
+}
+
+@article{balan2024mebrains,
+  author  = {Balan, Puiu F. and Zhu, Qi and Li, Xiaolian and Niu, Meiqi and Rapan, Lucija and Fang, Ting and Zenker, Manuel and Reichhart, Simone and Amunts, Katrin and Palomero-Gallagher, Nicola and Vanduffel, Wim},
+  title   = {{MEBRAINS} {1.0}: a new population-based macaque atlas},
+  journal = {Imaging Neuroscience},
+  year    = {2024},
+  volume  = {2},
+  pages   = {1--26},
+  doi     = {10.1162/imag_a_00077},
+}
+
+@article{milham2018primede,
+  author  = {Milham, Michael P. and Ai, Lei and Koo, Bonhwang and Xu, Ting and Amiez, C{\'e}line and Balezeau, Fabien and Baxter, Mark G. and Blezer, Erwin L. A. and Brochier, Thomas and Chen, Aihua and others},
+  title   = {An open resource for non-human primate imaging},
+  journal = {Neuron},
+  year    = {2018},
+  volume  = {100},
+  number  = {1},
+  pages   = {61--74},
+  doi     = {10.1016/j.neuron.2018.08.039},
+}
+
+% =====================================================================
+% DATASETS - marmoset
+% =====================================================================
+
+@article{liu2020marmosetwm,
+  author  = {Liu, Cirong and Ye, Frank Q. and Newman, John D. and Szczupak, Diego and Tian, Xiaoguang and Yen, Cecil Chern-Chyi and Majka, Piotr and Glen, Daniel and Rosa, Marcello G. P. and Leopold, David A. and Silva, Afonso C.},
+  title   = {A resource for the detailed {3D} mapping of white matter pathways in the marmoset brain},
+  journal = {Nature Neuroscience},
+  year    = {2020},
+  volume  = {23},
+  number  = {2},
+  pages   = {271--280},
+  doi     = {10.1038/s41593-019-0575-0},
+}
+
+@article{hata2023na216,
+  author  = {Hata, Junichi and Nakae, Ken and Tsukada, Hiromichi and Woodward, Alexander and Haga, Yawara and Iida, Manami and Uematsu, Akiko and Seki, Fumiko and Ichinohe, Noritaka and Gong, Rui and Kaneko, Tomomi and Yoshimaru, Daisuke and Watakabe, Akiya and Abe, Hiroaki and Tani, Toshiki and Hamada, Yuji and Doya, Kenji and Skibbe, Henrik and Ishii, Shin and Okano, Hideyuki},
+  title   = {Multi-modal brain magnetic resonance imaging database covering marmosets with a wide age range},
+  journal = {Scientific Data},
+  year    = {2023},
+  volume  = {10},
+  pages   = {221},
+  doi     = {10.1038/s41597-023-02121-2},
+}
+
+% =====================================================================
+% DATASETS - chimpanzee
+% =====================================================================
+
+@article{vickery2020junachimp,
+  author  = {Vickery, Sam and Hopkins, William D. and Sherwood, Chet C. and Schapiro, Steven J. and Latzman, Robert D. and Caspers, Svenja and Gaser, Christian and Eickhoff, Simon B. and Dahnke, Robert and Hoffstaedter, Felix},
+  title   = {Chimpanzee brain morphometry utilizing standardized {MRI} preprocessing and macroanatomical annotations},
+  journal = {eLife},
+  year    = {2020},
+  volume  = {9},
+  pages   = {e60136},
+  doi     = {10.7554/eLife.60136},
+}
+
+% =====================================================================
+% DATASETS - rat
+% =====================================================================
+
+@article{grandjean2023standardrat,
+  author  = {Grandjean, Joanes and Desrosiers-Gr{\'e}goire, Gabriel and Anckaerts, Cynthia and Angeles-Valdez, Diego and Ayad, Fadi and Barri{\`e}re, David A. and Blockx, Ines and Bortel, Aleksandra and Broadwater, Margaret and Cardoso, Bruno M. and others},
+  title   = {A consensus protocol for functional connectivity analysis in the rat brain},
+  journal = {Nature Neuroscience},
+  year    = {2023},
+  volume  = {26},
+  number  = {4},
+  pages   = {673--681},
+  doi     = {10.1038/s41593-023-01286-8},
+}
+
+@article{barriere2019sigma,
+  author  = {Barri{\`e}re, David A. and Magalh{\~a}es, Rui and Novais, Ashley and Marques, Patr{\'i}cia and Selingue, Etienne and Geffroy, Fran{\c c}oise and Marques, Fernanda and Cerqueira, Jo{\~a}o and Sousa, Jo{\~a}o Carlos and Boumezbeur, Fawzi and M{\'e}riaux, S{\'e}bastien and Marques, Fernanda and Sousa, Nuno and Cachia, Arnaud},
+  title   = {The {SIGMA} rat brain templates and atlases for multimodal {MRI} data analysis and visualization},
+  journal = {Nature Communications},
+  year    = {2019},
+  volume  = {10},
+  pages   = {5699},
+  doi     = {10.1038/s41467-019-13575-7},
+}
+
+@article{papp2014whssd,
+  author  = {Papp, Eszter A. and Leergaard, Trygve B. and Calabrese, Evan and Johnson, G. Allan and Bjaalie, Jan G.},
+  title   = {Waxholm {Space} atlas of the {Sprague} {Dawley} rat brain},
+  journal = {NeuroImage},
+  year    = {2014},
+  volume  = {97},
+  pages   = {374--386},
+  doi     = {10.1016/j.neuroimage.2014.04.001},
+}
+
+@article{calabrese2013ratdti,
+  author  = {Calabrese, Evan and Badea, Alexandra and Watson, Charles and Johnson, G. Allan},
+  title   = {A quantitative magnetic resonance histology atlas of postnatal rat brain development with regional estimates of growth and variability},
+  journal = {NeuroImage},
+  year    = {2013},
+  volume  = {71},
+  pages   = {196--206},
+  doi     = {10.1016/j.neuroimage.2013.01.017},
+}
+
+% =====================================================================
+% DATASETS - mouse
+% =====================================================================
+
+@article{janke2015ambmc,
+  author  = {Janke, Andrew L. and Ullmann, Jeremy F. P.},
+  title   = {Robust methods to create ex vivo minimum deformation atlases for brain mapping},
+  journal = {Methods},
+  year    = {2015},
+  volume  = {73},
+  pages   = {18--26},
+  doi     = {10.1016/j.ymeth.2015.01.005},
+}
+
+@article{wang2020ccfv3,
+  author  = {Wang, Quanxin and Ding, Song-Lin and Li, Yang and Royall, Josh and Feng, David and Lesnar, Phil and Graddis, Nile and Naeemi, Maitham and Facer, Benjamin and Ho, Anh and others},
+  title   = {The {Allen} {Mouse} {Brain} {Common} {Coordinate} {Framework}: a {3D} reference atlas},
+  journal = {Cell},
+  year    = {2020},
+  volume  = {181},
+  number  = {4},
+  pages   = {936--953},
+  doi     = {10.1016/j.cell.2020.04.007},
+}
+
+@article{sawiak2014mortimer,
+  author  = {Sawiak, Stephen J. and Picq, Jean-Luc and Dhenain, Marc},
+  title   = {Voxel-based morphometry analyses of in vivo {MRI} in the aging mouse lemur primate},
+  journal = {Frontiers in Aging Neuroscience},
+  year    = {2014},
+  volume  = {6},
+  pages   = {82},
+  doi     = {10.3389/fnagi.2014.00082},
+}
+
+% =====================================================================
+% DATASETS - pig
+% =====================================================================
+
+@article{larsen2023pigletdata,
+  author  = {Larsen, Ryan J. and Stanke, Kayla L. and Rund, Laura and Leyshon, Brian J. and Louie, Allison Y. and Steelman, Andrew J.},
+  title   = {Piglet brain {MRI} dataset with manual brain masks},
+  journal = {Illinois Data Bank},
+  year    = {2023},
+  doi     = {10.13012/B2IDB-5784165_V1},
+}
+
+@article{conrad2014pigletatlas,
+  author  = {Conrad, Matthew S. and Sutton, Bradley P. and Dilger, Ryan N. and Johnson, Rodney W.},
+  title   = {An in vivo three-dimensional magnetic resonance imaging-based averaged brain collection of the neonatal piglet ({Sus} {scrofa})},
+  journal = {PLOS ONE},
+  year    = {2014},
+  volume  = {9},
+  number  = {9},
+  pages   = {e107650},
+  doi     = {10.1371/journal.pone.0107650},
+}
+
+@article{saikali2010pigatlas,
+  author  = {Saikali, Stephan and Meurice, Pierre and Sauleau, Paul and Eliat, Pierre-Antoine and B{\'e}llaud, Pascale and Randuineau, Gwena{\"e}lle and Verin, Marc and Malbert, Charles-Henri},
+  title   = {A three-dimensional digital segmented and deformable brain atlas of the domestic pig},
+  journal = {Journal of Neuroscience Methods},
+  year    = {2010},
+  volume  = {192},
+  number  = {1},
+  pages   = {102--109},
+  doi     = {10.1016/j.jneumeth.2010.07.041},
+}
+
+% =====================================================================
+% DATASETS - dog
+% =====================================================================
+
+@article{datta2012canineatlas,
+  author  = {Datta, Ritobrato and Lee, Jongho and Duda, Jeffrey and Avants, Brian B. and Vite, Charles H. and Tseng, Ben and Gee, James C. and Aguirre, Gervais A. and Aguirre, Geoffrey K.},
+  title   = {A digital atlas of the dog brain},
+  journal = {PLOS ONE},
+  year    = {2012},
+  volume  = {7},
+  number  = {12},
+  pages   = {e52140},
+  doi     = {10.1371/journal.pone.0052140},
+}
+
+@article{czeibert2019caninelabel,
+  author  = {Czeibert, K{\'a}lm{\'a}n and Andics, Attila and Petneh{\'a}zy, {\"O}rs and Kubinyi, Enik{\H o}},
+  title   = {A detailed canine brain label map for neuroimaging analysis},
+  journal = {Biologia Futura},
+  year    = {2019},
+  volume  = {70},
+  number  = {2},
+  pages   = {112--120},
+  doi     = {10.1556/019.70.2019.14},
+}
+
+@article{czeibert2019beagle,
+  author  = {Czeibert, K{\'a}lm{\'a}n and Baksa, G{\'a}bor and Grimm, Alexandra and Nagy, S{\'a}ndor A. and Kubinyi, Enik{\H o} and Petneh{\'a}zy, {\"O}rs},
+  title   = {{MRI}, {CT} and high resolution macro-anatomical images with cryosectioning of a {Beagle} brain: creating the base of a multimodal imaging atlas},
+  journal = {PLOS ONE},
+  year    = {2019},
+  volume  = {14},
+  number  = {3},
+  pages   = {e0213458},
+  doi     = {10.1371/journal.pone.0213458},
+}
+
+% =====================================================================
+% DATASETS - sheep / ferret / rabbit / cat
+% =====================================================================
+
+@article{nitzsche2015sheep,
+  author  = {Nitzsche, Bj{\"o}rn and Frey, Stephen and Collins, Louis D. and Seeger, Johannes and Lobsien, Donald and Dreyer, Antje and Kirsten, Holger and Stoffel, Michael H. and Fonov, Vladimir S. and Boltze, Johannes},
+  title   = {A stereotaxic, population-averaged {T1w} ovine brain atlas including cerebral morphology and tissue priors},
+  journal = {Frontiers in Neuroanatomy},
+  year    = {2015},
+  volume  = {9},
+  pages   = {69},
+  doi     = {10.3389/fnana.2015.00069},
+}
+
+@article{ella2024turone,
+  author  = {Ella, Ars{\`e}ne and Barri{\`e}re, David A. and Adriaensen, Hans and Palmer, Vera L. and Chami, Rana and Cortes-Martinez, Roberto and Delaunay, C{\'e}line and Kessler, Pierre and Meurice, Pierre and Ferreira, Guillaume and Louveau, Isabelle and Roselli, Charles E. and Bard, Cyril and Boissy, Alain and Charri{\`e}re, C{\'e}sar and Chaillou, Elodie and Keller, Matthieu},
+  title   = {The {Turone} {Sheep} {Brain} {Template} and {Atlas} ({TSBTA})},
+  journal = {Zenodo},
+  year    = {2024},
+  doi     = {10.5281/zenodo.10730961},
+}
+
+@article{hutchinson2017ferret,
+  author  = {Hutchinson, Elizabeth B. and Schwerin, Susan C. and Radomski, Kryslaine L. and Sadeghi, Neda and Jenkins, Jeromy and Komlosh, Michal E. and Irfanoglu, M. Okan and Juliano, Sharon L. and Pierpaoli, Carlo},
+  title   = {Population based {MRI} and {DTI} templates of the adult ferret brain and tools for voxelwise analysis},
+  journal = {NeuroImage},
+  year    = {2017},
+  volume  = {152},
+  pages   = {575--589},
+  doi     = {10.1016/j.neuroimage.2017.03.009},
+}
+
+@article{ferraris2018rabbit,
+  author  = {Ferraris, Sebastiano and Shakir, Dzhoshkun I. and Van Der Merwe, Johannes and Gsell, Willy and Deprest, Jan and Vercauteren, Tom},
+  title   = {Accurate multimodal probabilistic assessment of the ex vivo template-based segmentation of the neonatal rabbit brain},
+  journal = {NeuroImage},
+  year    = {2018},
+  volume  = {179},
+  pages   = {187--198},
+  doi     = {10.1016/j.neuroimage.2018.06.018},
+}
+
+@article{munozmoreno2013rabbit,
+  author  = {Mu{\~n}oz-Moreno, Emma and Arbat-Plana, Ariadna and Batalle, Dafnis and Soria, Guadalupe and Illa, Miriam and Prats-Galino, Alberto and Eixarch, Elisenda and Gratac{\'o}s, Eduard},
+  title   = {A magnetic resonance image based atlas of the rabbit brain for automatic parcellation},
+  journal = {PLOS ONE},
+  year    = {2013},
+  volume  = {8},
+  number  = {7},
+  pages   = {e67418},
+  doi     = {10.1371/journal.pone.0067418},
+}
+
+@article{stolzberg2017catlas,
+  author  = {Stolzberg, Daniel and Wong, Cynthia and Butler, Blake E. and Lomber, Stephen G.},
+  title   = {Catlas: an magnetic resonance imaging-based three-dimensional cortical atlas and tissue probability maps for the domestic cat ({Felis} {catus})},
+  journal = {Journal of Comparative Neurology},
+  year    = {2017},
+  volume  = {525},
+  number  = {15},
+  pages   = {3190--3206},
+  doi     = {10.1002/cne.24271},
+}
+
+@article{johnson2020cat,
+  author  = {Johnson, Philippa J. and Luh, Wen-Ming and Rivard, Bethany C. and Graham, Kristen L. and White, Ashley and FitzMaurice, Marnie and Loftus, John P. and Barry, Erica F.},
+  title   = {Stereotactic cortical atlas of the domestic canine brain and feline {DTI} white matter atlas},
+  journal = {Frontiers in Neuroanatomy},
+  year    = {2020},
+  volume  = {14},
+  pages   = {15},
+  doi     = {10.3389/fnana.2020.00015},
+}
+
+% =====================================================================
+% FOUNDATIONAL - segmentation architectures and cross-species registration
+% =====================================================================
+
+@inproceedings{ronneberger2015unet,
+  author    = {Ronneberger, Olaf and Fischer, Philipp and Brox, Thomas},
+  title     = {{U-Net}: convolutional networks for biomedical image segmentation},
+  booktitle = {Medical Image Computing and Computer-Assisted Intervention (MICCAI 2015)},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {9351},
+  pages     = {234--241},
+  year      = {2015},
+  doi       = {10.1007/978-3-319-24574-4_28},
+}
+
+@inproceedings{cicek20163dunet,
+  author    = {{\c C}i{\c c}ek, {\"O}zg{\"u}n and Abdulkadir, Ahmed and Lienkamp, Soeren S. and Brox, Thomas and Ronneberger, Olaf},
+  title     = {{3D} {U-Net}: learning dense volumetric segmentation from sparse annotation},
+  booktitle = {Medical Image Computing and Computer-Assisted Intervention (MICCAI 2016)},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {9901},
+  pages     = {424--432},
+  year      = {2016},
+  doi       = {10.1007/978-3-319-46723-8_49},
+}
+
+@inproceedings{milletari2016vnet,
+  author    = {Milletari, Fausto and Navab, Nassir and Ahmadi, Seyed-Ahmad},
+  title     = {{V-Net}: fully convolutional neural networks for volumetric medical image segmentation},
+  booktitle = {2016 Fourth International Conference on 3D Vision (3DV)},
+  pages     = {565--571},
+  year      = {2016},
+  doi       = {10.1109/3DV.2016.79},
+}
+
+@article{isensee2021nnunet,
+  author  = {Isensee, Fabian and Jaeger, Paul F. and Kohl, Simon A. A. and Petersen, Jens and Maier-Hein, Klaus H.},
+  title   = {{nnU-Net}: a self-configuring method for deep learning-based biomedical image segmentation},
+  journal = {Nature Methods},
+  year    = {2021},
+  volume  = {18},
+  number  = {2},
+  pages   = {203--211},
+  doi     = {10.1038/s41592-020-01008-z},
+}
+
+@inproceedings{he2017maskrcnn,
+  author    = {He, Kaiming and Gkioxari, Georgia and Doll{\'a}r, Piotr and Girshick, Ross},
+  title     = {{Mask R-CNN}},
+  booktitle = {Proceedings of the IEEE International Conference on Computer Vision (ICCV)},
+  pages     = {2961--2969},
+  year      = {2017},
+  doi       = {10.1109/ICCV.2017.322},
+}
+
+@inproceedings{kirillov2023sam,
+  author    = {Kirillov, Alexander and Mintun, Eric and Ravi, Nikhila and Mao, Hanzi and Rolland, Chloe and Gustafson, Laura and Xiao, Tete and Whitehead, Spencer and Berg, Alexander C. and Lo, Wan-Yen and Doll{\'a}r, Piotr and Girshick, Ross},
+  title     = {Segment {Anything}},
+  booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},
+  pages     = {4015--4026},
+  year      = {2023},
+  doi       = {10.1109/ICCV51070.2023.00371},
+}
+
+@inproceedings{hatamizadeh2022unetr,
+  author    = {Hatamizadeh, Ali and Tang, Yucheng and Nath, Vishwesh and Yang, Dong and Myronenko, Andriy and Landman, Bennett and Roth, Holger R. and Xu, Daguang},
+  title     = {{UNETR}: transformers for {3D} medical image segmentation},
+  booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+  pages     = {574--584},
+  year      = {2022},
+  doi       = {10.1109/WACV51458.2022.00181},
+}
+
+@article{billot2023synthseg,
+  author  = {Billot, Benjamin and Greve, Douglas N. and Puonti, Oula and Thielscher, Axel and Van Leemput, Koen and Fischl, Bruce and Dalca, Adrian V. and Iglesias, Juan Eugenio},
+  title   = {{SynthSeg}: segmentation of brain {MRI} scans of any contrast and resolution without retraining},
+  journal = {Medical Image Analysis},
+  year    = {2023},
+  volume  = {86},
+  pages   = {102789},
+  doi     = {10.1016/j.media.2023.102789},
+}
+
+@article{hoffmann2021synthmorph,
+  author  = {Hoffmann, Malte and Billot, Benjamin and Greve, Douglas N. and Iglesias, Juan Eugenio and Fischl, Bruce and Dalca, Adrian V.},
+  title   = {{SynthMorph}: learning contrast-invariant registration without acquired images},
+  journal = {IEEE Transactions on Medical Imaging},
+  year    = {2022},
+  volume  = {41},
+  number  = {3},
+  pages   = {543--558},
+  doi     = {10.1109/TMI.2021.3116999},
+}
+
+@article{avants2008syn,
+  author  = {Avants, Brian B. and Epstein, Charles L. and Grossman, Murray and Gee, James C.},
+  title   = {Symmetric diffeomorphic image registration with cross-correlation: evaluating automated labeling of elderly and neurodegenerative brain},
+  journal = {Medical Image Analysis},
+  year    = {2008},
+  volume  = {12},
+  number  = {1},
+  pages   = {26--41},
+  doi     = {10.1016/j.media.2007.06.004},
+}
+
+@article{jenkinson2012fsl,
+  author  = {Jenkinson, Mark and Beckmann, Christian F. and Behrens, Timothy E. J. and Woolrich, Mark W. and Smith, Stephen M.},
+  title   = {{FSL}},
+  journal = {NeuroImage},
+  year    = {2012},
+  volume  = {62},
+  number  = {2},
+  pages   = {782--790},
+  doi     = {10.1016/j.neuroimage.2011.09.015},
+}
+
+@article{fonov2011mni152,
+  author  = {Fonov, Vladimir and Evans, Alan C. and Botteron, Kelly and Almli, C. Robert and McKinstry, Robert C. and Collins, D. Louis},
+  title   = {Unbiased average age-appropriate atlases for pediatric studies},
+  journal = {NeuroImage},
+  year    = {2011},
+  volume  = {54},
+  number  = {1},
+  pages   = {313--327},
+  doi     = {10.1016/j.neuroimage.2010.07.033},
+}
+
+@article{klein2009evaluation,
+  author  = {Klein, Arno and Andersson, Jesper and Ardekani, Babak A. and Ashburner, John and Avants, Brian and Chiang, Ming-Chang and Christensen, Gary E. and Collins, D. Louis and Gee, James and Hellier, Pierre and others},
+  title   = {Evaluation of 14 nonlinear deformation algorithms applied to human brain {MRI} registration},
+  journal = {NeuroImage},
+  year    = {2009},
+  volume  = {46},
+  number  = {3},
+  pages   = {786--802},
+  doi     = {10.1016/j.neuroimage.2008.12.037},
+}
+
+@article{dice1945coefficient,
+  author  = {Dice, Lee R.},
+  title   = {Measures of the amount of ecologic association between species},
+  journal = {Ecology},
+  year    = {1945},
+  volume  = {26},
+  number  = {3},
+  pages   = {297--302},
+  doi     = {10.2307/1932409},
+}
+
+@article{warfield2004staple,
+  author  = {Warfield, Simon K. and Zou, Kelly H. and Wells, William M.},
+  title   = {Simultaneous truth and performance level estimation ({STAPLE}): an algorithm for the validation of image segmentation},
+  journal = {IEEE Transactions on Medical Imaging},
+  year    = {2004},
+  volume  = {23},
+  number  = {7},
+  pages   = {903--921},
+  doi     = {10.1109/TMI.2004.828354},
+}
+
+@article{tustison2010n4,
+  author  = {Tustison, Nicholas J. and Avants, Brian B. and Cook, Philip A. and Zheng, Yuanjie and Egan, Alexander and Yushkevich, Paul A. and Gee, James C.},
+  title   = {{N4ITK}: improved {N3} bias correction},
+  journal = {IEEE Transactions on Medical Imaging},
+  year    = {2010},
+  volume  = {29},
+  number  = {6},
+  pages   = {1310--1320},
+  doi     = {10.1109/TMI.2010.2046908},
+}
+
+@article{smith2004fsloverview,
+  author  = {Smith, Stephen M. and Jenkinson, Mark and Woolrich, Mark W. and Beckmann, Christian F. and Behrens, Timothy E. J. and Johansen-Berg, Heidi and Bannister, Peter R. and De Luca, Marilena and Drobnjak, Ivana and Flitney, David E. and others},
+  title   = {Advances in functional and structural {MR} image analysis and implementation as {FSL}},
+  journal = {NeuroImage},
+  year    = {2004},
+  volume  = {23},
+  pages   = {S208--S219},
+  doi     = {10.1016/j.neuroimage.2004.07.051},
+}
+
+@article{fischl2002wholebrain,
+  author  = {Fischl, Bruce and Salat, David H. and Busa, Evelina and Albert, Marilyn and Dieterich, Megan and Haselgrove, Christian and van der Kouwe, Andre and Killiany, Ron and Kennedy, David and Klaveness, Shuna and Montillo, Albert and Makris, Nikos and Rosen, Bruce and Dale, Anders M.},
+  title   = {Whole brain segmentation: automated labeling of neuroanatomical structures in the human brain},
+  journal = {Neuron},
+  year    = {2002},
+  volume  = {33},
+  number  = {3},
+  pages   = {341--355},
+  doi     = {10.1016/S0896-6273(02)00569-X},
+}
+
+@article{shattuck2002brainsuite,
+  author  = {Shattuck, David W. and Leahy, Richard M.},
+  title   = {{BrainSuite}: an automated cortical surface identification tool},
+  journal = {Medical Image Analysis},
+  year    = {2002},
+  volume  = {6},
+  number  = {2},
+  pages   = {129--142},
+  doi     = {10.1016/S1361-8415(02)00054-3},
+}
+
+@article{kalavathi2016review,
+  author  = {Kalavathi, P. and Prasath, V. B. Surya},
+  title   = {Methods on skull stripping of {MRI} head scan images - a review},
+  journal = {Journal of Digital Imaging},
+  year    = {2016},
+  volume  = {29},
+  number  = {3},
+  pages   = {365--379},
+  doi     = {10.1007/s10278-015-9847-8},
+}
+
+@article{fatima2020review,
+  author  = {Fatima, Anam and Shahid, Ahmad Raza and Raza, Basit and Madni, Tahir Mustafa and Janjua, Uzair Iqbal},
+  title   = {State-of-the-art traditional to the machine- and deep-learning-based skull stripping techniques, models, and algorithms},
+  journal = {Journal of Digital Imaging},
+  year    = {2020},
+  volume  = {33},
+  number  = {6},
+  pages   = {1443--1464},
+  doi     = {10.1007/s10278-020-00367-5},
+}
+
+@article{thompson2020enigma,
+  author  = {Thompson, Paul M. and Jahanshad, Neda and Ching, Christopher R. K. and Salminen, Lauren E. and Thomopoulos, Sophia I. and Bright, Joanna and others},
+  title   = {{ENIGMA} and global neuroscience: a decade of large-scale studies of the brain in health and disease across more than 40 countries},
+  journal = {Translational Psychiatry},
+  year    = {2020},
+  volume  = {10},
+  pages   = {100},
+  doi     = {10.1038/s41398-020-0705-1},
+}
+
+@article{gorgolewski2016bids,
+  author  = {Gorgolewski, Krzysztof J. and Auer, Tibor and Calhoun, Vince D. and Craddock, R. Cameron and Das, Samir and Duff, Eugene P. and Flandin, Guillaume and Ghosh, Satrajit S. and Glatard, Tristan and Halchenko, Yaroslav O. and others},
+  title   = {The brain imaging data structure, a format for organizing and describing outputs of neuroimaging experiments},
+  journal = {Scientific Data},
+  year    = {2016},
+  volume  = {3},
+  pages   = {160044},
+  doi     = {10.1038/sdata.2016.44},
+}
+
+@article{poldrack2017openneuro,
+  author  = {Poldrack, Russell A. and Gorgolewski, Krzysztof J.},
+  title   = {{OpenfMRI}: open sharing of task {fMRI} data},
+  journal = {NeuroImage},
+  year    = {2017},
+  volume  = {144},
+  pages   = {259--261},
+  doi     = {10.1016/j.neuroimage.2015.05.073},
+}
+
+% =====================================================================
+% ADDITIONAL DATASETS and atlases
+% =====================================================================
+
+@article{marcus2007oasis,
+  author  = {Marcus, Daniel S. and Wang, Tracy H. and Parker, Jamie and Csernansky, John G. and Morris, John C. and Buckner, Randy L.},
+  title   = {Open {Access} {Series} of {Imaging} {Studies} ({OASIS}): cross-sectional {MRI} data in young, middle aged, nondemented, and demented older adults},
+  journal = {Journal of Cognitive Neuroscience},
+  year    = {2007},
+  volume  = {19},
+  number  = {9},
+  pages   = {1498--1507},
+  doi     = {10.1162/jocn.2007.19.9.1498},
+}
+
+@article{jack2008adni,
+  author  = {Jack, Clifford R. and Bernstein, Matt A. and Fox, Nick C. and Thompson, Paul and Alexander, Gene and Harvey, Danielle and Borowski, Bret and Britson, Paula J. and Whitwell, Jennifer L. and Ward, Chadwick and others},
+  title   = {The {Alzheimer's} {Disease} {Neuroimaging} {Initiative} ({ADNI}): {MRI} methods},
+  journal = {Journal of Magnetic Resonance Imaging},
+  year    = {2008},
+  volume  = {27},
+  number  = {4},
+  pages   = {685--691},
+  doi     = {10.1002/jmri.21049},
+}
+
+@article{kovacevic2005mouseatlas,
+  author  = {Kovacevic, N. and Henderson, J. T. and Chan, E. and Lifshitz, N. and Bishop, J. and Evans, A. C. and Henkelman, R. M. and Chen, X. J.},
+  title   = {A three-dimensional {MRI} atlas of the mouse brain with estimates of the average and variability},
+  journal = {Cerebral Cortex},
+  year    = {2005},
+  volume  = {15},
+  number  = {5},
+  pages   = {639--645},
+  doi     = {10.1093/cercor/bhh165},
+}
+
+@article{ullmann2013mousecortex,
+  author  = {Ullmann, Jeremy F. P. and Watson, Charles and Janke, Andrew L. and Kurniawan, Nyoman D. and Reutens, David C.},
+  title   = {A segmentation protocol and {MRI} atlas of the {C57BL/6J} mouse neocortex},
+  journal = {NeuroImage},
+  year    = {2013},
+  volume  = {78},
+  pages   = {196--203},
+  doi     = {10.1016/j.neuroimage.2013.04.008},
+}
+
+@article{johnson2010whsmouse,
+  author  = {Johnson, G. Allan and Badea, Alexandra and Brandenburg, Jeffrey and Cofer, Gary and Fubara, Boma and Liu, Song and Nissanov, Jonathan},
+  title   = {Waxholm {Space}: an image-based reference for coordinating mouse brain research},
+  journal = {NeuroImage},
+  year    = {2010},
+  volume  = {53},
+  number  = {2},
+  pages   = {365--372},
+  doi     = {10.1016/j.neuroimage.2010.06.067},
+}
+
+@article{ma2005c57bl6,
+  author  = {Ma, Yu and Hof, P. R. and Grant, S. C. and Blackband, S. J. and Bennett, R. and Slatest, L. and McGuigan, M. D. and Benveniste, H.},
+  title   = {A three-dimensional digital atlas database of the adult {C57BL/6J} mouse brain by magnetic resonance microscopy},
+  journal = {Neuroscience},
+  year    = {2005},
+  volume  = {135},
+  number  = {4},
+  pages   = {1203--1215},
+  doi     = {10.1016/j.neuroscience.2005.07.014},
+}
+
+@article{dorr2008mouseatlas,
+  author  = {Dorr, A. E. and Lerch, J. P. and Spring, S. and Kabani, N. and Henkelman, R. M.},
+  title   = {High resolution three-dimensional brain atlas using an average magnetic resonance image of 40 adult {C57Bl/6J} mice},
+  journal = {NeuroImage},
+  year    = {2008},
+  volume  = {42},
+  number  = {1},
+  pages   = {60--69},
+  doi     = {10.1016/j.neuroimage.2008.03.037},
+}
+
+@article{calabrese2015macaque,
+  author  = {Calabrese, Evan and Badea, Alexandra and Coe, Christopher L. and Lubach, Gabriele R. and Shi, Yundi and Styner, Martin A. and Johnson, G. Allan},
+  title   = {A diffusion tensor {MRI} atlas of the postmortem rhesus macaque brain},
+  journal = {NeuroImage},
+  year    = {2015},
+  volume  = {117},
+  pages   = {408--416},
+  doi     = {10.1016/j.neuroimage.2015.05.072},
+}
+
+@article{seidlitz2018macaque,
+  author  = {Seidlitz, Jakob and Sponheim, Caleb and Glen, Daniel and Ye, Frank Q. and Saleem, Kadharbatcha S. and Leopold, David A. and Ungerleider, Leslie and Messinger, Adam},
+  title   = {A population {MRI} brain template and analysis tools for the macaque},
+  journal = {NeuroImage},
+  year    = {2018},
+  volume  = {170},
+  pages   = {121--131},
+  doi     = {10.1016/j.neuroimage.2017.04.063},
+}
+
+@article{hikishima2011marmoset,
+  author  = {Hikishima, Keigo and Quallo, Marsha M. and Komaki, Yuji and Yamada, Masayuki and Kawai, Kazuhisa and Momoshima, Satoshi and Okano, Hirotaka J. and Sasaki, Erika and Tamaoki, Norikazu and Lemon, Roger N. and Iriki, Atsushi and Okano, Hideyuki},
+  title   = {Population-averaged standard template brain atlas for the common marmoset ({Callithrix} {jacchus})},
+  journal = {NeuroImage},
+  year    = {2011},
+  volume  = {54},
+  number  = {4},
+  pages   = {2741--2749},
+  doi     = {10.1016/j.neuroimage.2010.10.061},
+}
+
+% =====================================================================
+% ADDITIONAL FOUNDATIONAL - deep learning, transfer, evaluation
+% =====================================================================
+
+@article{lecun2015deeplearning,
+  author  = {LeCun, Yann and Bengio, Yoshua and Hinton, Geoffrey},
+  title   = {Deep learning},
+  journal = {Nature},
+  year    = {2015},
+  volume  = {521},
+  number  = {7553},
+  pages   = {436--444},
+  doi     = {10.1038/nature14539},
+}
+
+@article{litjens2017survey,
+  author  = {Litjens, Geert and Kooi, Thijs and Bejnordi, Babak Ehteshami and Setio, Arnaud Arindra Adiyoso and Ciompi, Francesco and Ghafoorian, Mohsen and van der Laak, Jeroen A. W. M. and van Ginneken, Bram and S{\'a}nchez, Clara I.},
+  title   = {A survey on deep learning in medical image analysis},
+  journal = {Medical Image Analysis},
+  year    = {2017},
+  volume  = {42},
+  pages   = {60--88},
+  doi     = {10.1016/j.media.2017.07.005},
+}
+
+@inproceedings{simonyan2015vgg,
+  author    = {Simonyan, Karen and Zisserman, Andrew},
+  title     = {Very deep convolutional networks for large-scale image recognition},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2015},
+}
+
+@inproceedings{he2016resnet,
+  author    = {He, Kaiming and Zhang, Xiangyu and Ren, Shaoqing and Sun, Jian},
+  title     = {Deep residual learning for image recognition},
+  booktitle = {Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)},
+  pages     = {770--778},
+  year      = {2016},
+  doi       = {10.1109/CVPR.2016.90},
+}
+
+@inproceedings{tan2019efficientnet,
+  author    = {Tan, Mingxing and Le, Quoc V.},
+  title     = {{EfficientNet}: rethinking model scaling for convolutional neural networks},
+  booktitle = {Proceedings of the 36th International Conference on Machine Learning (ICML)},
+  pages     = {6105--6114},
+  year      = {2019},
+}
+
+@inproceedings{lin2017focalloss,
+  author    = {Lin, Tsung-Yi and Goyal, Priya and Girshick, Ross and He, Kaiming and Doll{\'a}r, Piotr},
+  title     = {Focal loss for dense object detection},
+  booktitle = {Proceedings of the IEEE International Conference on Computer Vision (ICCV)},
+  pages     = {2980--2988},
+  year      = {2017},
+  doi       = {10.1109/ICCV.2017.324},
+}
+
+@inproceedings{sudre2017generalized,
+  author    = {Sudre, Carole H. and Li, Wenqi and Vercauteren, Tom and Ourselin, Sebastien and Cardoso, M. Jorge},
+  title     = {Generalised {Dice} overlap as a deep learning loss function for highly unbalanced segmentations},
+  booktitle = {Deep Learning in Medical Image Analysis and Multimodal Learning for Clinical Decision Support (DLMIA/ML-CDS 2017)},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {10553},
+  pages     = {240--248},
+  year      = {2017},
+  doi       = {10.1007/978-3-319-67558-9_28},
+}
+
+@article{tajbakhsh2016transfer,
+  author  = {Tajbakhsh, Nima and Shin, Jae Y. and Gurudu, Suryakanth R. and Hurst, R. Todd and Kendall, Christopher B. and Gotway, Michael B. and Liang, Jianming},
+  title   = {Convolutional neural networks for medical image analysis: full training or fine tuning?},
+  journal = {IEEE Transactions on Medical Imaging},
+  year    = {2016},
+  volume  = {35},
+  number  = {5},
+  pages   = {1299--1312},
+  doi     = {10.1109/TMI.2016.2535302},
+}
+
+@article{taha2015metrics,
+  author  = {Taha, Abdel Aziz and Hanbury, Allan},
+  title   = {Metrics for evaluating {3D} medical image segmentation: analysis, selection, and tool},
+  journal = {BMC Medical Imaging},
+  year    = {2015},
+  volume  = {15},
+  pages   = {29},
+  doi     = {10.1186/s12880-015-0068-x},
+}
+
+@article{maierhein2018challenges,
+  author  = {Maier-Hein, Lena and Eisenmann, Matthias and Reinke, Annika and Onogur, Sinan and Stankovic, Marko and Scholz, Patrick and Arbel, Tal and Bogunovic, Hrvoje and Bradley, Andrew P. and Carass, Aaron and others},
+  title   = {Why rankings of biomedical image analysis competitions should be interpreted with care},
+  journal = {Nature Communications},
+  year    = {2018},
+  volume  = {9},
+  pages   = {5217},
+  doi     = {10.1038/s41467-018-07619-7},
+}
+
+@article{fischl1999inflating,
+  author  = {Fischl, Bruce and Sereno, Martin I. and Dale, Anders M.},
+  title   = {Cortical surface-based analysis: {II}. Inflation, flattening, and a surface-based coordinate system},
+  journal = {NeuroImage},
+  year    = {1999},
+  volume  = {9},
+  number  = {2},
+  pages   = {195--207},
+  doi     = {10.1006/nimg.1998.0396},
+}
+
+@article{smith2002normalization,
+  author  = {Smith, Stephen M. and Zhang, Yongyue and Jenkinson, Mark and Chen, Jacqueline and Matthews, P. M. and Federico, Antonio and De Stefano, Nicola},
+  title   = {Accurate, robust, and automated longitudinal and cross-sectional brain change analysis},
+  journal = {NeuroImage},
+  year    = {2002},
+  volume  = {17},
+  number  = {1},
+  pages   = {479--489},
+  doi     = {10.1006/nimg.2002.1040},
+}
+
+@article{zhang2001fast,
+  author  = {Zhang, Yongyue and Brady, Michael and Smith, Stephen},
+  title   = {Segmentation of brain {MR} images through a hidden {Markov} random field model and the expectation-maximization algorithm},
+  journal = {IEEE Transactions on Medical Imaging},
+  year    = {2001},
+  volume  = {20},
+  number  = {1},
+  pages   = {45--57},
+  doi     = {10.1109/42.906424},
+}
+
+@article{sled1998n3,
+  author  = {Sled, John G. and Zijdenbos, Alex P. and Evans, Alan C.},
+  title   = {A nonparametric method for automatic correction of intensity nonuniformity in {MRI} data},
+  journal = {IEEE Transactions on Medical Imaging},
+  year    = {1998},
+  volume  = {17},
+  number  = {1},
+  pages   = {87--97},
+  doi     = {10.1109/42.668698},
+}
+
+@article{ashburner2007dartel,
+  author  = {Ashburner, John},
+  title   = {A fast diffeomorphic image registration algorithm},
+  journal = {NeuroImage},
+  year    = {2007},
+  volume  = {38},
+  number  = {1},
+  pages   = {95--113},
+  doi     = {10.1016/j.neuroimage.2007.07.007},
+}
+
+@article{jenkinson2002flirt,
+  author  = {Jenkinson, Mark and Bannister, Peter and Brady, Michael and Smith, Stephen},
+  title   = {Improved optimization for the robust and accurate linear registration and motion correction of brain images},
+  journal = {NeuroImage},
+  year    = {2002},
+  volume  = {17},
+  number  = {2},
+  pages   = {825--841},
+  doi     = {10.1006/nimg.2002.1132},
+}
+
+@article{klein2010elastix,
+  author  = {Klein, Stefan and Staring, Marius and Murphy, Keelin and Viergever, Max A. and Pluim, Josien P. W.},
+  title   = {elastix: a toolbox for intensity-based medical image registration},
+  journal = {IEEE Transactions on Medical Imaging},
+  year    = {2010},
+  volume  = {29},
+  number  = {1},
+  pages   = {196--205},
+  doi     = {10.1109/TMI.2009.2035616},
+}
+
+@article{balakrishnan2019voxelmorph,
+  author  = {Balakrishnan, Guha and Zhao, Amy and Sabuncu, Mert R. and Guttag, John and Dalca, Adrian V.},
+  title   = {{VoxelMorph}: a learning framework for deformable medical image registration},
+  journal = {IEEE Transactions on Medical Imaging},
+  year    = {2019},
+  volume  = {38},
+  number  = {8},
+  pages   = {1788--1800},
+  doi     = {10.1109/TMI.2019.2897538},
+}
+
+@article{iglesias2015review,
+  author  = {Iglesias, Juan Eugenio and Sabuncu, Mert R.},
+  title   = {Multi-atlas segmentation of biomedical images: a survey},
+  journal = {Medical Image Analysis},
+  year    = {2015},
+  volume  = {24},
+  number  = {1},
+  pages   = {205--219},
+  doi     = {10.1016/j.media.2015.06.012},
+}
+
+@inproceedings{oktay2018attentionunet,
+  author    = {Oktay, Ozan and Schlemper, Jo and Folgoc, Loic Le and Lee, Matthew and Heinrich, Mattias and Misawa, Kazunari and Mori, Kensaku and McDonagh, Steven and Hammerla, Nils Y. and Kainz, Bernhard and Glocker, Ben and Rueckert, Daniel},
+  title     = {Attention {U-Net}: learning where to look for the pancreas},
+  booktitle = {Medical Imaging with Deep Learning (MIDL)},
+  year      = {2018},
+}
+
+@inproceedings{liu2021swin,
+  author    = {Liu, Ze and Lin, Yutong and Cao, Yue and Hu, Han and Wei, Yixuan and Zhang, Zheng and Lin, Stephen and Guo, Baining},
+  title     = {{Swin} {Transformer}: hierarchical vision transformer using shifted windows},
+  booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},
+  pages     = {10012--10022},
+  year      = {2021},
+  doi       = {10.1109/ICCV48922.2021.00986},
+}
+
+@article{ravi2024sam2,
+  author  = {Ravi, Nikhila and Gabeur, Valentin and Hu, Yuan-Ting and Hu, Ronghang and Ryali, Chaitanya and Ma, Tengyu and Khedr, Haitham and R{\"a}dle, Roman and Rolland, Chloe and Gustafson, Laura and others},
+  title   = {{SAM} 2: segment anything in images and videos},
+  journal = {arXiv preprint arXiv:2408.00714},
+  year    = {2024},
+  doi     = {10.48550/arXiv.2408.00714},
+}
+
+@article{billot2020partial,
+  author  = {Billot, Benjamin and Robinson, Eleanor and Dalca, Adrian V. and Iglesias, Juan Eugenio},
+  title   = {Partial volume segmentation of brain {MRI} scans of any resolution and contrast},
+  journal = {Medical Image Computing and Computer Assisted Intervention (MICCAI 2020)},
+  year    = {2020},
+  volume  = {12267},
+  pages   = {177--187},
+  doi     = {10.1007/978-3-030-59728-3_18},
+}
+
+@article{kamnitsas2017deepmedic,
+  author  = {Kamnitsas, Konstantinos and Ledig, Christian and Newcombe, Virginia F. J. and Simpson, Joanna P. and Kane, Andrew D. and Menon, David K. and Rueckert, Daniel and Glocker, Ben},
+  title   = {Efficient multi-scale {3D} {CNN} with fully connected {CRF} for accurate brain lesion segmentation},
+  journal = {Medical Image Analysis},
+  year    = {2017},
+  volume  = {36},
+  pages   = {61--78},
+  doi     = {10.1016/j.media.2016.10.004},
+}
+
+@article{segonne2007geometrically,
+  author  = {S{\'e}gonne, Florent and Pacheco, J. and Fischl, Bruce},
+  title   = {Geometrically accurate topology-correction of cortical surfaces using nonseparating loops},
+  journal = {IEEE Transactions on Medical Imaging},
+  year    = {2007},
+  volume  = {26},
+  number  = {4},
+  pages   = {518--529},
+  doi     = {10.1109/TMI.2006.887364},
+}
+
+@article{smith2019nhpprimatede,
+  author  = {Xu, Ting and Nenning, Karl-Heinz and Schwartz, Ernst and Hong, Seok-Jun and Vogelstein, Joshua T. and Goulas, Alexandros and Fair, Damien A. and Schroeder, Charles E. and Margulies, Daniel S. and Smallwood, Jonathan and Milham, Michael P. and Langs, Georg},
+  title   = {Cross-species functional alignment reveals evolutionary hierarchy within the connectome},
+  journal = {NeuroImage},
+  year    = {2020},
+  volume  = {223},
+  pages   = {117346},
+  doi     = {10.1016/j.neuroimage.2020.117346},
+}
+
+@article{mars2018crossspecies,
+  author  = {Mars, Rogier B. and Sotiropoulos, Stamatios N. and Passingham, Richard E. and Sallet, Jerome and Verhagen, Lennart and Khrapitchev, Alexandre A. and Sibson, Nicola and Jbabdi, Saad},
+  title   = {Whole brain comparative anatomy using connectivity blueprints},
+  journal = {eLife},
+  year    = {2018},
+  volume  = {7},
+  pages   = {e35237},
+  doi     = {10.7554/eLife.35237},
+}
+
+@article{ashburner2000vbm,
+  author  = {Ashburner, John and Friston, Karl J.},
+  title   = {Voxel-based morphometry: the methods},
+  journal = {NeuroImage},
+  year    = {2000},
+  volume  = {11},
+  number  = {6},
+  pages   = {805--821},
+  doi     = {10.1006/nimg.2000.0582},
+}
+
+@article{avants2010ants,
+  author  = {Avants, Brian B. and Yushkevich, Paul and Pluta, John and Minkoff, David and Korczykowski, Marc and Detre, John and Gee, James C.},
+  title   = {The optimal template effect in hippocampus studies of diseased populations},
+  journal = {NeuroImage},
+  year    = {2010},
+  volume  = {49},
+  number  = {3},
+  pages   = {2457--2466},
+  doi     = {10.1016/j.neuroimage.2009.09.062},
+}
+
+@article{gousias2008infant,
+  author  = {Gousias, Ioannis S. and Rueckert, Daniel and Heckemann, Rolf A. and Dyet, Leigh E. and Boardman, James P. and Edwards, A. David and Hammers, Alexander},
+  title   = {Automatic segmentation of brain {MRIs} of 2-year-olds into 83 regions of interest},
+  journal = {NeuroImage},
+  year    = {2008},
+  volume  = {40},
+  number  = {2},
+  pages   = {672--684},
+  doi     = {10.1016/j.neuroimage.2007.11.034},
+}
+
+@article{beare2013rodentn,
+  author  = {Beare, Richard and Chen, Jian and Kelly, Claire E. and Alexopoulos, Dimitrios and Smyser, Christopher D. and Rogers, Cynthia E. and Loh, Wai Yen and Matthews, Lillian G. and Cheong, Jeanie L. Y. and Spittle, Alicia J. and Anderson, Peter J. and Doyle, Lex W. and Inder, Terrie E. and Thompson, Deanne K. and Seal, Marc L.},
+  title   = {Neonatal brain tissue classification with morphological adaptation and unified segmentation},
+  journal = {Frontiers in Neuroinformatics},
+  year    = {2016},
+  volume  = {10},
+  pages   = {12},
+  doi     = {10.3389/fninf.2016.00012},
+}
+
+@article{shattuck2009lpbacomparison,
+  author  = {Shattuck, David W. and Prasad, Gautam and Mirza, Mubeena and Narr, Katherine L. and Toga, Arthur W.},
+  title   = {Online resource for validation of brain segmentation methods},
+  journal = {NeuroImage},
+  year    = {2009},
+  volume  = {45},
+  number  = {2},
+  pages   = {431--439},
+  doi     = {10.1016/j.neuroimage.2008.10.066},
+}
+
+@article{fennema2006review,
+  author  = {Fennema-Notestine, Christine and Ozyurt, I. Burak and Clark, Camellia P. and Morris, Shaunna and Bischoff-Grethe, Amanda and Bondi, Mark W. and Jernigan, Terry L. and Fischl, Bruce and S{\'e}gonne, Florent and Shattuck, David W. and Leahy, Richard M. and Rex, David E. and Toga, Arthur W. and Zou, Kelly H. and Brown, Gregory G.},
+  title   = {Quantitative evaluation of automated skull-stripping methods applied to contemporary and legacy images: effects of diagnosis, bias correction, and slice location},
+  journal = {Human Brain Mapping},
+  year    = {2006},
+  volume  = {27},
+  number  = {2},
+  pages   = {99--113},
+  doi     = {10.1002/hbm.20161},
+}
+
+@article{boesen2004bse,
+  author  = {Boesen, Kristi and Rehm, Kelly and Schaper, Kirt and Stoltzner, Sarah and Woods, Roger and Luders, Eileen and Rottenberg, David},
+  title   = {Quantitative comparison of four brain extraction algorithms},
+  journal = {NeuroImage},
+  year    = {2004},
+  volume  = {22},
+  number  = {3},
+  pages   = {1255--1261},
+  doi     = {10.1016/j.neuroimage.2004.03.010},
+}
+
+@article{holm1979,
+  author = {Holm, Sture},
+  title = {A simple sequentially rejective multiple test procedure},
+  journal = {Scandinavian Journal of Statistics},
+  volume = {6},
+  number = {2},
+  pages = {65--70},
+  year = {1979}
+}
+
+@article{kumar2022timetree,
+  author = {Kumar, Sudhir and Suleski, Michael and Craig, Jack M. and Kasprowicz, Adrienne E. and Sanderford, Maxwell and Li, Michael and Stecher, Glen and Hedges, S. Blair},
+  title = {{TimeTree} 5: an expanded resource for species divergence times},
+  journal = {Molecular Biology and Evolution},
+  volume = {39},
+  number = {8},
+  pages = {msac174},
+  year = {2022},
+  doi = {10.1093/molbev/msac174}
+}
+
+@article{nikolov2021nsd,
+  author = {Nikolov, Stanislav and Blackwell, Sam and Zverovitch, Alexei and Mendes, Ruheena and Livne, Michelle and De Fauw, Jeffrey and others},
+  title = {Clinically applicable segmentation of head and neck anatomy for radiotherapy: deep learning algorithm development and validation study},
+  journal = {Journal of Medical Internet Research},
+  volume = {23},
+  number = {7},
+  pages = {e26151},
+  year = {2021},
+  doi = {10.2196/26151}
+}
+
+@article{ma2008invivo,
+  author = {Ma, Yu and Smith, David and Hof, Patrick R. and Foerster, Bernd and Hamilton, Scott and Blackband, Stephen J. and Yu, Mei and Benveniste, Helene},
+  title = {In vivo {3D} digital atlas database of the adult {C57BL/6J} mouse brain by magnetic resonance microscopy},
+  journal = {Frontiers in Neuroanatomy},
+  volume = {2},
+  pages = {1},
+  year = {2008},
+  doi = {10.3389/neuro.05.001.2008}
+}

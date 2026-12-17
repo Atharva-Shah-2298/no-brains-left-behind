@@ -1,0 +1,302 @@
+{
+ "note": "Stage order = priority (scheduler backfills free slots down the list). All stages run in PROTOCOL §3 standard orientation (closest RAS, run_method --standard ras; Main decision 2026-12-10). Canonical rows: 2 for the human re-run (v1 layout: axis_00 + SO(3) identity), 1 (axis_00 only) elsewhere. Masks (input grid): ~/bex_results/masks/<species>/<dataset>/<method>/<subject>.nii.gz.",
+ "slow_methods_file": "slow_methods.txt",
+ "slurm_cpu_stages": [
+  "S3_human_in_domain",
+  "S5_ood_10perdataset",
+  "S6_battery36_5perdataset",
+  "S7_battery36_3perdataset_slow"
+ ],
+ "slurm_gpu_stages": [
+  "S3_macaque_in_domain",
+  "S3_human_in_domain",
+  "S4_marmoset_candidates",
+  "S5_ood_10perdataset",
+  "S6_battery36_5perdataset",
+  "S7_battery36_3perdataset_slow"
+ ],
+ "slurm_gpu_methods": {
+  "hdbet": [
+   "a100",
+   "h100"
+  ],
+  "deepbet": [
+   "a100",
+   "h100"
+  ],
+  "synthstrip": [
+   "a100",
+   "h100"
+  ],
+  "fastsurfer": [
+   "a100",
+   "h100"
+  ],
+  "brainmage": [
+   "a100",
+   "h100"
+  ],
+  "nhp": [
+   "a100",
+   "h100"
+  ],
+  "bidirectional": [
+   "a100",
+   "h100"
+  ],
+  "mbe": [
+   "a100",
+   "h100"
+  ],
+  "munet": [
+   "h100"
+  ],
+  "ben": [
+   "a100",
+   "h100"
+  ],
+  "samson": [
+   "a100",
+   "h100"
+  ],
+  "pigbet": [
+   "a100",
+   "h100"
+  ],
+  "camri": [
+   "a100",
+   "h100"
+  ],
+  "rs2net": [
+   "a100",
+   "h100"
+  ]
+ },
+ "stages": [
+  {
+   "name": "S0_pilot_animals",
+   "manifest": "manifests/pilot_animals.tsv",
+   "methods": "in_domain_or_generalist",
+   "mode": "canonical",
+   "canonical_rows": 1,
+   "standard": "ras",
+   "raw_dir": "~/bex_results/raw_grg1/canonical",
+   "save_mask": "~/bex_results/masks"
+  },
+  {
+   "name": "S0_pilot_marmoset",
+   "manifest": "manifests/pilot_marmoset.tsv",
+   "methods": "all",
+   "mode": "canonical",
+   "canonical_rows": 1,
+   "standard": "ras",
+   "raw_dir": "~/bex_results/raw_grg1/canonical",
+   "save_mask": "~/bex_results/masks"
+  },
+  {
+   "name": "S1a_human_rerun_cc359_first40",
+   "manifest": "manifests/human_v2.tsv",
+   "subjects": "manifests/s1a_cc359_first40.tsv",
+   "methods": [
+    "fsl_bet",
+    "bet2",
+    "fs_watershed",
+    "robex",
+    "evac",
+    "pumba",
+    "synthstrip",
+    "deepbet",
+    "hdbet",
+    "mindgrab"
+   ],
+   "mode": "canonical",
+   "canonical_rows": 2,
+   "standard": "ras",
+   "raw_dir": "~/bex_results/raw_grg1/canonical",
+   "save_mask": "~/bex_results/masks"
+  },
+  {
+   "name": "S2_ants_human_T1w",
+   "manifest": "manifests/human_T1w.tsv",
+   "methods": [
+    "ants"
+   ],
+   "mode": "canonical",
+   "canonical_rows": 1,
+   "standard": "ras",
+   "raw_dir": "~/bex_results/raw_grg1/canonical",
+   "save_mask": "~/bex_results/masks"
+  },
+  {
+   "name": "S2b_ants_human_all_modalities",
+   "note": "ANTs on the human subjects S2 left out (SynthStrip non-T1w contrasts, dHCP T2w neonates; 421 cells): every method on every subject, as for ROBEX/T1-template tools (Main 2026-12-11). Cells already done in S2 are shared (same raw CSV). ANTs is a slow method -> Slurm.",
+   "manifest": "manifests/human_v2.tsv",
+   "methods": [
+    "ants"
+   ],
+   "mode": "canonical",
+   "canonical_rows": 1,
+   "standard": "ras",
+   "raw_dir": "~/bex_results/raw_grg1/canonical",
+   "save_mask": "~/bex_results/masks"
+  },
+  {
+   "name": "S1_human_rerun",
+   "manifest": "manifests/human_v2.tsv",
+   "methods": [
+    "fsl_bet",
+    "bet2",
+    "fs_watershed",
+    "robex",
+    "evac",
+    "pumba",
+    "synthstrip",
+    "deepbet",
+    "hdbet",
+    "mindgrab"
+   ],
+   "mode": "canonical",
+   "canonical_rows": 2,
+   "standard": "ras",
+   "raw_dir": "~/bex_results/raw_grg1/canonical",
+   "save_mask": "~/bex_results/masks"
+  },
+  {
+   "name": "S3_rat_in_domain",
+   "manifest": "manifests/rat.tsv",
+   "methods": "in_domain_or_generalist",
+   "mode": "canonical",
+   "canonical_rows": 1,
+   "standard": "ras",
+   "raw_dir": "~/bex_results/raw_grg1/canonical",
+   "save_mask": "~/bex_results/masks"
+  },
+  {
+   "name": "S3_mouse_in_domain",
+   "manifest": "manifests/mouse.tsv",
+   "methods": "in_domain_or_generalist",
+   "mode": "canonical",
+   "canonical_rows": 1,
+   "standard": "ras",
+   "raw_dir": "~/bex_results/raw_grg1/canonical",
+   "save_mask": "~/bex_results/masks"
+  },
+  {
+   "name": "S3_pig_in_domain",
+   "manifest": "manifests/pig.tsv",
+   "methods": "in_domain_or_generalist",
+   "mode": "canonical",
+   "canonical_rows": 1,
+   "standard": "ras",
+   "raw_dir": "~/bex_results/raw_grg1/canonical",
+   "save_mask": "~/bex_results/masks"
+  },
+  {
+   "name": "S3_rabbit_in_domain",
+   "manifest": "manifests/rabbit.tsv",
+   "methods": "in_domain_or_generalist",
+   "mode": "canonical",
+   "canonical_rows": 1,
+   "standard": "ras",
+   "raw_dir": "~/bex_results/raw_grg1/canonical",
+   "save_mask": "~/bex_results/masks"
+  },
+  {
+   "name": "S3_dog_in_domain",
+   "manifest": "manifests/dog.tsv",
+   "methods": "in_domain_or_generalist",
+   "mode": "canonical",
+   "canonical_rows": 1,
+   "standard": "ras",
+   "raw_dir": "~/bex_results/raw_grg1/canonical",
+   "save_mask": "~/bex_results/masks"
+  },
+  {
+   "name": "S3_macaque_in_domain",
+   "manifest": "manifests/macaque.tsv",
+   "methods": "in_domain_or_generalist",
+   "mode": "canonical",
+   "canonical_rows": 1,
+   "standard": "ras",
+   "raw_dir": "~/bex_results/raw_grg1/canonical",
+   "save_mask": "~/bex_results/masks"
+  },
+  {
+   "name": "S3_human_in_domain",
+   "manifest": "manifests/human_v2.tsv",
+   "methods": [
+    "fastsurfer",
+    "brainmage",
+    "ben",
+    "antspynet_human",
+    "deepbrain",
+    "deepmri",
+    "afni_3dskullstrip",
+    "fsl_bet4animal"
+   ],
+   "mode": "canonical",
+   "canonical_rows": 1,
+   "standard": "ras",
+   "raw_dir": "~/bex_results/raw_grg1/canonical",
+   "save_mask": "~/bex_results/masks"
+  },
+  {
+   "name": "S4_marmoset_candidates",
+   "manifest": "manifests/marmoset_cand.tsv",
+   "methods": "all",
+   "mode": "canonical",
+   "canonical_rows": 1,
+   "standard": "ras",
+   "raw_dir": "~/bex_results/raw_grg1/canonical",
+   "save_mask": "~/bex_results/masks"
+  },
+  {
+   "name": "S5_ood_10perdataset",
+   "manifest": "manifests/all_v2.tsv",
+   "subjects": "../protocol/ood_subjects.tsv",
+   "methods": "out_of_domain",
+   "mode": "canonical",
+   "canonical_rows": 1,
+   "standard": "ras",
+   "raw_dir": "~/bex_results/raw_grg1/canonical",
+   "save_mask": "~/bex_results/masks",
+   "grg1_pinned": [
+    "robex"
+   ]
+  },
+  {
+   "name": "S6_battery36_5perdataset",
+   "manifest": "manifests/all_v2.tsv",
+   "subjects": "../protocol/battery5_subjects.tsv",
+   "methods": "all",
+   "slurm": false,
+   "mode": "battery",
+   "axis_set": "proper",
+   "so3": 12,
+   "standard": "ras",
+   "raw_dir": "~/bex_results/raw_grg1/battery36",
+   "save_mask": null,
+   "grg1_pinned": [
+    "robex"
+   ]
+  },
+  {
+   "name": "S7_battery36_3perdataset_slow",
+   "manifest": "manifests/all_v2.tsv",
+   "subjects": "../protocol/battery3_subjects.tsv",
+   "methods": "all",
+   "mode": "battery",
+   "axis_set": "proper",
+   "so3": 12,
+   "standard": "ras",
+   "raw_dir": "~/bex_results/raw_grg1/battery36",
+   "save_mask": null
+  }
+ ],
+ "slurm_gpu_keep_grg1": {
+  "rs2net": [
+   "S6_battery36_5perdataset",
+   "S7_battery36_3perdataset_slow"
+  ]
+ }
+}

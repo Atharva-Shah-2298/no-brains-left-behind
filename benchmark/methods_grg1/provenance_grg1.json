@@ -1,0 +1,1121 @@
+{
+ "afni_3dskullstrip": {
+  "container": null,
+  "container_source": "",
+  "env": "AFNI 26.3.16 linux_rocky_8 + afni_libs (libGLw/libXm debs)",
+  "generated": "2026-12-10 04:41",
+  "lockfile": {
+   "path": "locks/afni_rocky8.txt",
+   "sha256": "bfc55cf643fcf43a3569fcb2fad89b6d2744ec4033203fcf6d91b408b63f2ac2"
+  },
+  "version": "",
+  "weights": [],
+  "wrapper_sha256": "620c18ebd824e74daff3460fdef265f67dcfa26129ca37e66475982c7de06090"
+ },
+ "aidamri": {
+  "container": null,
+  "container_source": "",
+  "env": "envs/aidamri + bex-fsl bet",
+  "generated": "2026-12-10 04:41",
+  "lockfile": {
+   "path": "locks/aidamri.txt",
+   "sha256": "82c04e75d99db95d468c92db6fddefd8f5f3cdfcf9f3f84d57ede193e0800295"
+  },
+  "version": "aswendtlab/AIDAmri preProcessing_T2 defaults",
+  "weights": [],
+  "wrapper_sha256": "76e3733650ba17d8469db87b1e59aad43372eb5f888edeab3e296f34d11dbd00"
+ },
+ "animalwarper": {
+  "container": null,
+  "container_source": "",
+  "env": "AFNI 26.3.16 linux_rocky_8 + afni_libs",
+  "generated": "2026-12-10 04:41",
+  "lockfile": {
+   "path": "locks/afni_rocky8.txt",
+   "sha256": "bfc55cf643fcf43a3569fcb2fad89b6d2744ec4033203fcf6d91b408b63f2ac2"
+  },
+  "version": "",
+  "weights": [
+   {
+    "combined_sha256": "4e0c643eb4be5402d2878ac5a80fc17f5caeb947bca2d60f7fc9be767a1a51da",
+    "files": {
+     "_dl/ARCHIVES.sha256": "f4c2480f24dd6df6f5330740a1dd545f6222b251568cbd9c60dc883c80a1b314",
+     "_dl/datta/InvivoTemplate/.DS_Store": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+     "_dl/datta/InvivoTemplate/invivoTemplate-WithSkull.nii.gz": "b35768a7a508a30fe87297e224c90112816bff8fa8aaa3f4284c01801931b3ee",
+     "_dl/datta/InvivoTemplate/invivoTemplate.nii.gz": "df4578855b0262d7d124d5ad07b6cba5c99f59a260da8af0fd231e9dbce1af92",
+     "_dl/mbm/MBMv3_dist/._mask_brain.nii.gz": "65d1b7debf63ae33bda700b6cb33e0b64545b1579ed705c651683471884584f9",
+     "_dl/mbm/MBMv3_dist/._mask_brain_largeFOV.nii.gz": "56b599749532417a851ee61f8f8568796f8c3ad0580ce6b7d18cbc857fc87b71",
+     "_dl/mbm/MBMv3_dist/._mask_brain_right.nii.gz": "56b599749532417a851ee61f8f8568796f8c3ad0580ce6b7d18cbc857fc87b71",
+     "_dl/mbm/MBMv3_dist/mask_brain.nii.gz": "fd5f23f7b278579354cc9b9f96d7bd04ed59a5aa26d9224ebd07d8870dc4c8ea",
+     "_dl/mbm/MBMv3_dist/mask_brain_largeFOV.nii.gz": "d5db04bbf2d8b39ac867bb888bc5f7d703e16a767164fd738f4211ecf9b7bf9b",
+     "_dl/mbm/MBMv3_dist/mask_brain_right.nii.gz": "705dbad4ff3215416730d6e31bcf6e43090c527a780ee89a1a5f8366901d221c",
+     "_dl/mbm/MBMv3_dist/template_T2w.nii.gz": "fdd863fc933620c2e9e47f47edd572de117e29da0e2be8426b815f0e809eca27",
+     "_dl/mbm/MBMv3_dist/template_T2w_brain.nii.gz": "fdfffd81a459611130b19929d4fdbbe86ec11d8069012775489f1cf0a6b49f25",
+     "_dl/mbm/MBMv3_dist/template_T2w_nosharp.nii.gz": "8f69be3e40ca9d773c03adba355b7e043cec3c5fc58cf67db5625492a2af32fc",
+     "_dl/mbm/MBMv3_dist/template_largeFOV_CT_skullmask.nii.gz": "bcd3799e2bdd4b7873517e7395c0fb1dca231f00899fe182c230b39a65135893",
+     "_dl/mbm/MBMv3_dist/template_largeFOV_MRI.nii.gz": "0c1ed09f2750ca583551897020add53c9e6cfb98af0f50956795a706d88746be",
+     "_dl/nmt/NMT_v2.0_sym/CustomAtlases.niml": "fa6fd07f2f60df008f1f15800ebd6e3211de44aeb22e74fc6ffc3a164319f73b",
+     "_dl/nmt/NMT_v2.0_sym/NMT_changelog.txt": "6f94f4c27e15dbf93e6c0267575797e9dbef624aff1cc38b876da10c8d852dfc",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/CHARM_in_NMT_v2.0_sym_05mm.nii.gz": "9915f1e955fcd82540047d0d00db3c4603feae83928d5503686058506126047d",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/D99_atlas_in_NMT_v2.0_sym_05mm.nii.gz": "1e8f10e1329dc298c0763ad3c830b6279220c7e6793d4143d5d176ca2df52dbe",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/NMT_v2.0_sym_05mm.nii.gz": "f5b3adfa6e2b2b563a0f65901e32885af65867c7d936058f8778d2f25d3ad3f7",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/NMT_v2.0_sym_05mm_GM_cortical_mask.nii.gz": "f0397dcadcf03dc5798a9093788f2a17be49c7249fd3bb574d50fcd348df5e58",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/NMT_v2.0_sym_05mm_SS.nii.gz": "56cb0c93bdfcdd3fb773d6332e7f2a588bead32d7778212063334a1dec0fcc9a",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/NMT_v2.0_sym_05mm_brainmask.nii.gz": "95a467bde9ae7f6099c28c5627c514b9b0ec89b037ba7bb5bf9e8beec23f1007",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/NMT_v2.0_sym_05mm_segmentation.nii.gz": "2cc134ebc263bfe487972dc6803fec9522ce0296ed52882d66e7051efddf30fe",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/SARM_in_NMT_v2.0_sym_05mm.nii.gz": "6496df4b55216b8d57667a722f358781ed5fda605661cc101feb1ed1c7bf872e",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_CHARM/CHARM_1_in_NMT_v2.0_sym_05mm.nii.gz": "20ab66751d820907d0fa02948bdd6c56188c83d040651326c8baac1e05395edc",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_CHARM/CHARM_2_in_NMT_v2.0_sym_05mm.nii.gz": "3b3bb43d9d8eb791f9ec3f09ad4359d3f189b4f3325e092ba91dd0432a546d58",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_CHARM/CHARM_3_in_NMT_v2.0_sym_05mm.nii.gz": "9ebb362f9779dff7b0bea15e2bba7159308bbcff55c6a0fa242062618d15b096",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_CHARM/CHARM_4_in_NMT_v2.0_sym_05mm.nii.gz": "f2a0f236ae04bb47209d10192437f5329686a83846bfba015abee3a528dda6cc",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_CHARM/CHARM_5_in_NMT_v2.0_sym_05mm.nii.gz": "f39d53a2bff662c22869f1708289eac04bec2ff5b2bab61409936d44fab6403f",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_CHARM/CHARM_6_in_NMT_v2.0_sym_05mm.nii.gz": "5d8c1757b8c297fa1d753a93eb99bb19766789e74918495bf4f21c063cc7d738",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_SARM/SARM_1_in_NMT_v2.0_sym_05mm.nii.gz": "c2425de46f03d4e37e92dace28af1a10086eeb89f1b839b32c976f1c85faf2ba",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_SARM/SARM_2_in_NMT_v2.0_sym_05mm.nii.gz": "097a6b4ec97be2013f4c5f43a0455140a1e17baf1a616ed8c3dca5a22150a0fb",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_SARM/SARM_3_in_NMT_v2.0_sym_05mm.nii.gz": "15aec3a1932c82b7b4975f6defc3f5b7e6e0dd1a9d41ffdbbaa11014f1278d9c",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_SARM/SARM_4_in_NMT_v2.0_sym_05mm.nii.gz": "c83da3c0300831876cfc6c580572c9dfd6b0ed5d9ad23626b794301f6357386f",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_SARM/SARM_5_in_NMT_v2.0_sym_05mm.nii.gz": "e7077ec853e40b54f2318913dcec723683a23f76ba4f0c6879c6a0ea939d3ecc",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_SARM/SARM_6_in_NMT_v2.0_sym_05mm.nii.gz": "d2652faf70334a0dc55bcdfc6596518b3f766934a98c35b027286a8bc30badd3",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_masks/NMT_v2.0_sym_05mm_LR_brainmask.nii.gz": "bc2edc4c6d974b3067294db10c2a8df0bbc913bc45b99d8b2fb02067f7d8b856",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_masks/NMT_v2.0_sym_05mm_cerebellum_mask.nii.gz": "794f2d78d210bf8a240e282e65b3be8d0e96b8052f5d39a0a62af4212b75b556",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_masks/NMT_v2.0_sym_05mm_ventricles.nii.gz": "3fdf252478eb89d1e4d46888776fc802d977581a901b23d95316014663c6d63e",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_env.csh": "f584392c3a01519aacabfc0d4abbfa64a4e1c16c78f41a2b93afb91a779c04f2",
+     "_dl/nmt/NMT_v2.0_sym/readme.md": "a5f433065544cac1e986375de17e0b00cecec3685e68d03d31c58704898c5bda",
+     "_dl/nmt/NMT_v2.0_sym/tables_CHARM/CHARM_key_1.txt": "94a524d50eedabe03642756abeaa402f8265631eb1c58c6164a327fe512adcf7",
+     "_dl/nmt/NMT_v2.0_sym/tables_CHARM/CHARM_key_2.txt": "99ef7caad7ff117e64c7ae7e3bfb672ddfced95f8e5d1ef7600adc12469e5de2",
+     "_dl/nmt/NMT_v2.0_sym/tables_CHARM/CHARM_key_3.txt": "6e4e5aa29b5e4146fdfe575f3606344ace6b208748b21444af41627f2f874025",
+     "_dl/nmt/NMT_v2.0_sym/tables_CHARM/CHARM_key_4.txt": "fd437490e903e841166ce1345d09ad25127609501af4260ac4a876757e351147",
+     "_dl/nmt/NMT_v2.0_sym/tables_CHARM/CHARM_key_5.txt": "65b06dc286b0320ca20e5fcfbd22884ff91470292f283e5bab540790a6089275",
+     "_dl/nmt/NMT_v2.0_sym/tables_CHARM/CHARM_key_6.txt": "c038c9b1daf17a022768adc263f29bdfcf67020e21e3b0bb43ee349360845342",
+     "_dl/nmt/NMT_v2.0_sym/tables_CHARM/CHARM_key_all.txt": "bbfe112ace31a1fc04c6659f3fb9fd4bd9c66e58bc6755e4998ade3b0fe4fd68",
+     "_dl/nmt/NMT_v2.0_sym/tables_CHARM/CHARM_key_table.csv": "09b536187726d17ab8496d1744e31f695abdec5ec50dc4de8083ec291a80b85c",
+     "_dl/nmt/NMT_v2.0_sym/tables_CHARM/hue_CHARM_cmap.pal": "e92e3c9e12d0b0fc764d61e08bc93a91b2e0f39516dee3c07fd6a3886f31db19",
+     "_dl/nmt/NMT_v2.0_sym/tables_D99/D99_labeltable.txt": "acb2ce18e78684f861da61f1590bef58b665a4abfb97e668a407eaf976c4e7a9",
+     "_dl/nmt/NMT_v2.0_sym/tables_SARM/SARM_key_1.txt": "0ba001b7b7e33e5aa6ac1d9a65f08f24618d7d66d0e060deeb185fa67b5f19f6",
+     "_dl/nmt/NMT_v2.0_sym/tables_SARM/SARM_key_2.txt": "e4339379c0daa9d702359ef602c63e7f7958186f6bb8e7b305a31bea48b1d733",
+     "_dl/nmt/NMT_v2.0_sym/tables_SARM/SARM_key_3.txt": "16b2ee226e35b0160a6558f6da3c64a06f9ce2ddde226063aabbc34bdc8755ed",
+     "_dl/nmt/NMT_v2.0_sym/tables_SARM/SARM_key_4.txt": "198e5e548b3398651af0d4dfb7b07f8b0ab5da862dab0f1375181e17565ca826",
+     "_dl/nmt/NMT_v2.0_sym/tables_SARM/SARM_key_5.txt": "5cf7b821d5459e1616eb4b13cef1a706ac522c14df3a8e5b42a9040bf34a3910",
+     "_dl/nmt/NMT_v2.0_sym/tables_SARM/SARM_key_6.txt": "7386338d4c4915194afe410d11275577e39d66103050fc044d2120efd0695370",
+     "_dl/nmt/NMT_v2.0_sym/tables_SARM/SARM_key_all.txt": "dd42080bcaf1c09a5e94e63b9372d85d108c8f575417e1b7fbc6ec705ae9ba77",
+     "_dl/nmt/NMT_v2.0_sym/tables_SARM/SARM_key_table.csv": "10733ba960b7cdd75ca3768c96e61cc946d6b816f128e9cb2a34475502fb63ba",
+     "_dl/pig/T1_template.nii.gz": "a0dedf1015809a5ae907a3a95bbdd6d3319c2c0ef13fc9b5382ca6760058ea01",
+     "_dl/pig/T2_template.nii.gz": "cae7306d6a826027c8f3d7e428ad361cd5eee23546e5b5848c1bc656e4522cd9",
+     "_dl/pig/TPM_CSF_v2.nii.gz": "c2764d9e99e3fc79459fd4d9102f7a593a1bba68855ab43f97ad5193d58539c4",
+     "_dl/pig/TPM_GM_v2.nii.gz": "40cf9950576d7f5a893eb0f3cce58a666dd8b5ea33d6d274a2e8e57dde32b2f1",
+     "_dl/pig/TPM_WM_v2.nii.gz": "92e34e6ba68d0ece252c26ce27b8e886649c72edfff91efd501a3f4775c64a35",
+     "_dl/rbt/tpl-RBTV1_res-033_T1w.nii.gz": "a7d770357389f6034ac383e26aeb0015e48a4405497c7230059004c9bfb2f6bc",
+     "_dl/rbt/tpl-RBTV1_res-033_T2w.nii.gz": "53acf4867fa08a15e770259f5b102a1f73efc8e18efe5489d9597de9fef4c415",
+     "_dl/rbt/tpl-RBTV1_res-033_desc-BilateralAtlas_dseg.nii.gz": "985dfb7a442279b31dd33336700d100c51942869d930e2ae9314251548e880dc",
+     "_dl/sigma/SIGMA_InVivo_Anatomical_Brain_mask.nii.gz": "96d02bd8349ca2f8ef3fb88d0de56097e72de592a76ccd77f7f033ef38809552",
+     "_dl/sigma/SIGMA_InVivo_Anatomical_Brain_template.nii.gz": "ecb16bc1f4d2e686e88e2d5b9d24ca3574785f4dca5cd99e4f9e595cf0bd3229",
+     "dog/SOURCE.txt": "6fe110add61f721d2efb627abed1cb8e2acca67aed31049305233f391a78a7c0",
+     "dog/brain.nii.gz": "7d4e688990a16e84273e30d58fbc8147f9758098798c4da49e7f73c1de6bef65",
+     "dog/brainmask.nii.gz": "3030e45b9c33d789b3edef72fe44ab74663b783b28d5d62cc192ab45d628b72e",
+     "dog/head.nii.gz": "118e60514910540b30c791e6361cd2e9814c35714f361e08b10cdc8e573b8a90",
+     "human/SOURCE.txt": "f8f8864cdd6c23d4d33ede8449912e4729554bd6042a903170a59d3740fd6d48",
+     "human/brain.nii.gz": "47dff7587325921acdb47f51f7cfdc131b17843f05cf5291b8ce21a029d524ea",
+     "human/brainmask.nii.gz": "fa723bb59f6f2c1f3ec6b45f066a0a74e4ce31b338949f7b9c1d5b86a3db4675",
+     "human/head.nii.gz": "853304f459fb5194662e5c5f118acf0a148d703ea7b3cef0005d60f5c9b03ce5",
+     "macaque/SOURCE.txt": "9b63519c2deb39d922e158fb1dd30bf8315b4520d75133d9c32864d005023fc9",
+     "macaque/brain.nii.gz": "449c70a0c37313a6fe554dcca57ae4a3cbd4c089a88007a908bf7652669efe3c",
+     "macaque/brainmask.nii.gz": "ea81b1ab7628306b295412c08f20d55e36b5066b250d0d5ce7752fa2bf99ee04",
+     "macaque/head.nii.gz": "a22a8c7d55c128362fddc310606a563e48bd7122766fad8aeffd259003d29f1a",
+     "marmoset/SOURCE.txt": "430a0ae45188a4362b658ab7c15184a8fd664d563617e7153ad07e8289196129",
+     "marmoset/brain.nii.gz": "4d6dba3a397ce743d2601ca9294e6b4d64e940a979d1ea7670faf96c6bbae83f",
+     "marmoset/brainmask.nii.gz": "f45ed434de78befbc1f3467ef7b6940d4d0036a0ed8e6c4c49e19c69a1a46725",
+     "marmoset/head.nii.gz": "1a0902093ac341dcd19b5e7f7456029b6325123775274341d493e61ed2defac9",
+     "mouse/SOURCE.txt": "597e63709716576732e120d98f6af07f6ea9eb809cc26fb6bbb777ec0f1d24e6",
+     "mouse/brain.nii.gz": "db18f6fd5db02cdc17c2401279120c144553b129304b2d1256df0e886f8c0ac8",
+     "mouse/brainmask.nii.gz": "2aaf26abf435889b283a853f87614d67e05a776bc8711dd36f4333a6666f78e1",
+     "mouse/head.nii.gz": "69fed4ddb6c4f13c2f0a3e4a5980a4ee08d674cbf857f7824ebbc1966dce174d",
+     "pig/SOURCE.txt": "ca0339b909871fb827cb899c874937efbf4cea8ce050a3fa48055efd8eda0486",
+     "pig/brain.nii.gz": "55dac4bd740f3bf3e4f5af82f72a510362de1f954b120ddbbcb2dee0f6f8f847",
+     "pig/brainmask.nii.gz": "5055496a563e115b19e4372551607858d41f8955f8bdec04e583e9eb8fccae81",
+     "rabbit/SOURCE.txt": "43b2801c0ec1030d184942088c28d30bc7c5b677326318aebeb1b6815bf49dd3",
+     "rabbit/brain.nii.gz": "308c385515d4968271d6ecb28c63dec714bf9fd005bd52551e21c503b57dd38c",
+     "rabbit/brainmask.nii.gz": "067cd33b4b282390a7ee5d05b16b8b39a5294acb215997579e2e7c038e706124",
+     "rabbit/head.nii.gz": "fd0dfb137a8169dbf7814752c704c8b7e93ddff9a0aaad3c11a482bf728f48ec",
+     "rat/SOURCE.txt": "4858fbba43706818e3f6da2edf394d1663fc15612c583b74d94289e4209e1186",
+     "rat/brain.nii.gz": "1257ac6471bb997cd0285614b0c66290ceb805eeec860d1acaa26d16e903ca10",
+     "rat/brainmask.nii.gz": "f6539cc6fdf09f444f905df4513492d6eedae7d4c93dd3fc7cf7a26b14131e96",
+     "rat/head.nii.gz": "f139cea9310e6ab48d5096a4fe482a93e672ae1217a67c5814037889fa609f2d"
+    },
+    "n_files": 101,
+    "path": "/home/athshah/bex-grg1/weights/templates"
+   }
+  ],
+  "wrapper_sha256": "86b1dcfc701adfa5acbc040881032a1b6a4c1f7f90f9e6c6f56de1499221cffd"
+ },
+ "ants": {
+  "container": null,
+  "container_source": "",
+  "env": "bex-ants",
+  "generated": "2026-12-10 04:41",
+  "lockfile": {
+   "path": "locks/bex-ants.txt",
+   "sha256": "b3c0229847ea5b4e6a57e2113d211c3176e8e1678d100fb5e67f4c0c768486f4"
+  },
+  "version": "ANTs 2.6.5.dev1",
+  "weights": [
+   {
+    "combined_sha256": "00acdb1de4bf233518a3b1cb55cf6077864ef6b26ebd6103f085c77d46db3f16",
+    "files": {
+     "Priors2/priors1.nii.gz": "b94e8364b45b072e9dcfc9a3b2acdaf55e19afc35f990207499f660a80369ee6",
+     "Priors2/priors2.nii.gz": "f0028f4a2d9066b9d42250da7fc6f6103d7d196973712acea30dbf1efbe369f7",
+     "Priors2/priors3.nii.gz": "0ffc68fc664483c8108a527c8421207efd174e5b3daaad5c5f982a8104f704dd",
+     "Priors2/priors4.nii.gz": "82d6c18e6024cbb66ce3a1ddb24a698c2c3fc89069a4993f124ce8135e518ef4",
+     "Priors2/priors5.nii.gz": "1739d5614eaa871cd9ed32a97a30d93d17bf90adc4622ec32b2e1a277653bb0d",
+     "Priors2/priors6.nii.gz": "d03f8240f5e36cab823d00b7c19623f2f814fbda9e6407adab6ea73fc4aba43d",
+     "T_template0.nii.gz": "dfed625421886e6178d13afb467a69c2e86a96cc2f27c5375a90104a2fc0fd22",
+     "T_template0_BrainCerebellum.nii.gz": "de294ebf212f8e117bf794a2555134b1d6e1f293d39ee5987c52a25cb7e1b661",
+     "T_template0_BrainCerebellumExtractionMask.nii.gz": "f4e1849cb34d631ff74c356c12d576d9ce9da43de0138c380ea1cb129a718dd0",
+     "T_template0_BrainCerebellumMask.nii.gz": "db0ad9dd09c76595d23299c1d7770210e0ec22b32bb52d594df63979d8e11c24",
+     "T_template0_BrainCerebellumProbabilityMask.nii.gz": "b78ddb47a6ca9921ae7878e9ab412dc6187339f300aef2476e6074935f6185d0",
+     "T_template0_BrainCerebellumRegistrationMask.nii.gz": "369f28f4802a1a9b8938a79321f9d4367062036faa9455f1f140936d94791dce",
+     "T_template0_glm_4labelsJointFusion.nii.gz": "317e92df5ce582b878c40d41ba76f9c4f5f3b38f30a7b57d146afa49c1458971",
+     "T_template0_glm_6labelsJointFusion.nii.gz": "4b9f409fa23eb5a9f6059c8f2c2f7bc1a6268a0153ac197686b174edd010170c"
+    },
+    "n_files": 14,
+    "path": "/home/athshah/bex-grg1/weights/ants_template/MICCAI2012-Multi-Atlas-Challenge-Data"
+   },
+   {
+    "combined_sha256": "4e0c643eb4be5402d2878ac5a80fc17f5caeb947bca2d60f7fc9be767a1a51da",
+    "files": {
+     "_dl/ARCHIVES.sha256": "f4c2480f24dd6df6f5330740a1dd545f6222b251568cbd9c60dc883c80a1b314",
+     "_dl/datta/InvivoTemplate/.DS_Store": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+     "_dl/datta/InvivoTemplate/invivoTemplate-WithSkull.nii.gz": "b35768a7a508a30fe87297e224c90112816bff8fa8aaa3f4284c01801931b3ee",
+     "_dl/datta/InvivoTemplate/invivoTemplate.nii.gz": "df4578855b0262d7d124d5ad07b6cba5c99f59a260da8af0fd231e9dbce1af92",
+     "_dl/mbm/MBMv3_dist/._mask_brain.nii.gz": "65d1b7debf63ae33bda700b6cb33e0b64545b1579ed705c651683471884584f9",
+     "_dl/mbm/MBMv3_dist/._mask_brain_largeFOV.nii.gz": "56b599749532417a851ee61f8f8568796f8c3ad0580ce6b7d18cbc857fc87b71",
+     "_dl/mbm/MBMv3_dist/._mask_brain_right.nii.gz": "56b599749532417a851ee61f8f8568796f8c3ad0580ce6b7d18cbc857fc87b71",
+     "_dl/mbm/MBMv3_dist/mask_brain.nii.gz": "fd5f23f7b278579354cc9b9f96d7bd04ed59a5aa26d9224ebd07d8870dc4c8ea",
+     "_dl/mbm/MBMv3_dist/mask_brain_largeFOV.nii.gz": "d5db04bbf2d8b39ac867bb888bc5f7d703e16a767164fd738f4211ecf9b7bf9b",
+     "_dl/mbm/MBMv3_dist/mask_brain_right.nii.gz": "705dbad4ff3215416730d6e31bcf6e43090c527a780ee89a1a5f8366901d221c",
+     "_dl/mbm/MBMv3_dist/template_T2w.nii.gz": "fdd863fc933620c2e9e47f47edd572de117e29da0e2be8426b815f0e809eca27",
+     "_dl/mbm/MBMv3_dist/template_T2w_brain.nii.gz": "fdfffd81a459611130b19929d4fdbbe86ec11d8069012775489f1cf0a6b49f25",
+     "_dl/mbm/MBMv3_dist/template_T2w_nosharp.nii.gz": "8f69be3e40ca9d773c03adba355b7e043cec3c5fc58cf67db5625492a2af32fc",
+     "_dl/mbm/MBMv3_dist/template_largeFOV_CT_skullmask.nii.gz": "bcd3799e2bdd4b7873517e7395c0fb1dca231f00899fe182c230b39a65135893",
+     "_dl/mbm/MBMv3_dist/template_largeFOV_MRI.nii.gz": "0c1ed09f2750ca583551897020add53c9e6cfb98af0f50956795a706d88746be",
+     "_dl/nmt/NMT_v2.0_sym/CustomAtlases.niml": "fa6fd07f2f60df008f1f15800ebd6e3211de44aeb22e74fc6ffc3a164319f73b",
+     "_dl/nmt/NMT_v2.0_sym/NMT_changelog.txt": "6f94f4c27e15dbf93e6c0267575797e9dbef624aff1cc38b876da10c8d852dfc",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/CHARM_in_NMT_v2.0_sym_05mm.nii.gz": "9915f1e955fcd82540047d0d00db3c4603feae83928d5503686058506126047d",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/D99_atlas_in_NMT_v2.0_sym_05mm.nii.gz": "1e8f10e1329dc298c0763ad3c830b6279220c7e6793d4143d5d176ca2df52dbe",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/NMT_v2.0_sym_05mm.nii.gz": "f5b3adfa6e2b2b563a0f65901e32885af65867c7d936058f8778d2f25d3ad3f7",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/NMT_v2.0_sym_05mm_GM_cortical_mask.nii.gz": "f0397dcadcf03dc5798a9093788f2a17be49c7249fd3bb574d50fcd348df5e58",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/NMT_v2.0_sym_05mm_SS.nii.gz": "56cb0c93bdfcdd3fb773d6332e7f2a588bead32d7778212063334a1dec0fcc9a",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/NMT_v2.0_sym_05mm_brainmask.nii.gz": "95a467bde9ae7f6099c28c5627c514b9b0ec89b037ba7bb5bf9e8beec23f1007",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/NMT_v2.0_sym_05mm_segmentation.nii.gz": "2cc134ebc263bfe487972dc6803fec9522ce0296ed52882d66e7051efddf30fe",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/SARM_in_NMT_v2.0_sym_05mm.nii.gz": "6496df4b55216b8d57667a722f358781ed5fda605661cc101feb1ed1c7bf872e",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_CHARM/CHARM_1_in_NMT_v2.0_sym_05mm.nii.gz": "20ab66751d820907d0fa02948bdd6c56188c83d040651326c8baac1e05395edc",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_CHARM/CHARM_2_in_NMT_v2.0_sym_05mm.nii.gz": "3b3bb43d9d8eb791f9ec3f09ad4359d3f189b4f3325e092ba91dd0432a546d58",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_CHARM/CHARM_3_in_NMT_v2.0_sym_05mm.nii.gz": "9ebb362f9779dff7b0bea15e2bba7159308bbcff55c6a0fa242062618d15b096",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_CHARM/CHARM_4_in_NMT_v2.0_sym_05mm.nii.gz": "f2a0f236ae04bb47209d10192437f5329686a83846bfba015abee3a528dda6cc",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_CHARM/CHARM_5_in_NMT_v2.0_sym_05mm.nii.gz": "f39d53a2bff662c22869f1708289eac04bec2ff5b2bab61409936d44fab6403f",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_CHARM/CHARM_6_in_NMT_v2.0_sym_05mm.nii.gz": "5d8c1757b8c297fa1d753a93eb99bb19766789e74918495bf4f21c063cc7d738",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_SARM/SARM_1_in_NMT_v2.0_sym_05mm.nii.gz": "c2425de46f03d4e37e92dace28af1a10086eeb89f1b839b32c976f1c85faf2ba",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_SARM/SARM_2_in_NMT_v2.0_sym_05mm.nii.gz": "097a6b4ec97be2013f4c5f43a0455140a1e17baf1a616ed8c3dca5a22150a0fb",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_SARM/SARM_3_in_NMT_v2.0_sym_05mm.nii.gz": "15aec3a1932c82b7b4975f6defc3f5b7e6e0dd1a9d41ffdbbaa11014f1278d9c",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_SARM/SARM_4_in_NMT_v2.0_sym_05mm.nii.gz": "c83da3c0300831876cfc6c580572c9dfd6b0ed5d9ad23626b794301f6357386f",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_SARM/SARM_5_in_NMT_v2.0_sym_05mm.nii.gz": "e7077ec853e40b54f2318913dcec723683a23f76ba4f0c6879c6a0ea939d3ecc",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_SARM/SARM_6_in_NMT_v2.0_sym_05mm.nii.gz": "d2652faf70334a0dc55bcdfc6596518b3f766934a98c35b027286a8bc30badd3",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_masks/NMT_v2.0_sym_05mm_LR_brainmask.nii.gz": "bc2edc4c6d974b3067294db10c2a8df0bbc913bc45b99d8b2fb02067f7d8b856",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_masks/NMT_v2.0_sym_05mm_cerebellum_mask.nii.gz": "794f2d78d210bf8a240e282e65b3be8d0e96b8052f5d39a0a62af4212b75b556",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_masks/NMT_v2.0_sym_05mm_ventricles.nii.gz": "3fdf252478eb89d1e4d46888776fc802d977581a901b23d95316014663c6d63e",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_env.csh": "f584392c3a01519aacabfc0d4abbfa64a4e1c16c78f41a2b93afb91a779c04f2",
+     "_dl/nmt/NMT_v2.0_sym/readme.md": "a5f433065544cac1e986375de17e0b00cecec3685e68d03d31c58704898c5bda",
+     "_dl/nmt/NMT_v2.0_sym/tables_CHARM/CHARM_key_1.txt": "94a524d50eedabe03642756abeaa402f8265631eb1c58c6164a327fe512adcf7",
+     "_dl/nmt/NMT_v2.0_sym/tables_CHARM/CHARM_key_2.txt": "99ef7caad7ff117e64c7ae7e3bfb672ddfced95f8e5d1ef7600adc12469e5de2",
+     "_dl/nmt/NMT_v2.0_sym/tables_CHARM/CHARM_key_3.txt": "6e4e5aa29b5e4146fdfe575f3606344ace6b208748b21444af41627f2f874025",
+     "_dl/nmt/NMT_v2.0_sym/tables_CHARM/CHARM_key_4.txt": "fd437490e903e841166ce1345d09ad25127609501af4260ac4a876757e351147",
+     "_dl/nmt/NMT_v2.0_sym/tables_CHARM/CHARM_key_5.txt": "65b06dc286b0320ca20e5fcfbd22884ff91470292f283e5bab540790a6089275",
+     "_dl/nmt/NMT_v2.0_sym/tables_CHARM/CHARM_key_6.txt": "c038c9b1daf17a022768adc263f29bdfcf67020e21e3b0bb43ee349360845342",
+     "_dl/nmt/NMT_v2.0_sym/tables_CHARM/CHARM_key_all.txt": "bbfe112ace31a1fc04c6659f3fb9fd4bd9c66e58bc6755e4998ade3b0fe4fd68",
+     "_dl/nmt/NMT_v2.0_sym/tables_CHARM/CHARM_key_table.csv": "09b536187726d17ab8496d1744e31f695abdec5ec50dc4de8083ec291a80b85c",
+     "_dl/nmt/NMT_v2.0_sym/tables_CHARM/hue_CHARM_cmap.pal": "e92e3c9e12d0b0fc764d61e08bc93a91b2e0f39516dee3c07fd6a3886f31db19",
+     "_dl/nmt/NMT_v2.0_sym/tables_D99/D99_labeltable.txt": "acb2ce18e78684f861da61f1590bef58b665a4abfb97e668a407eaf976c4e7a9",
+     "_dl/nmt/NMT_v2.0_sym/tables_SARM/SARM_key_1.txt": "0ba001b7b7e33e5aa6ac1d9a65f08f24618d7d66d0e060deeb185fa67b5f19f6",
+     "_dl/nmt/NMT_v2.0_sym/tables_SARM/SARM_key_2.txt": "e4339379c0daa9d702359ef602c63e7f7958186f6bb8e7b305a31bea48b1d733",
+     "_dl/nmt/NMT_v2.0_sym/tables_SARM/SARM_key_3.txt": "16b2ee226e35b0160a6558f6da3c64a06f9ce2ddde226063aabbc34bdc8755ed",
+     "_dl/nmt/NMT_v2.0_sym/tables_SARM/SARM_key_4.txt": "198e5e548b3398651af0d4dfb7b07f8b0ab5da862dab0f1375181e17565ca826",
+     "_dl/nmt/NMT_v2.0_sym/tables_SARM/SARM_key_5.txt": "5cf7b821d5459e1616eb4b13cef1a706ac522c14df3a8e5b42a9040bf34a3910",
+     "_dl/nmt/NMT_v2.0_sym/tables_SARM/SARM_key_6.txt": "7386338d4c4915194afe410d11275577e39d66103050fc044d2120efd0695370",
+     "_dl/nmt/NMT_v2.0_sym/tables_SARM/SARM_key_all.txt": "dd42080bcaf1c09a5e94e63b9372d85d108c8f575417e1b7fbc6ec705ae9ba77",
+     "_dl/nmt/NMT_v2.0_sym/tables_SARM/SARM_key_table.csv": "10733ba960b7cdd75ca3768c96e61cc946d6b816f128e9cb2a34475502fb63ba",
+     "_dl/pig/T1_template.nii.gz": "a0dedf1015809a5ae907a3a95bbdd6d3319c2c0ef13fc9b5382ca6760058ea01",
+     "_dl/pig/T2_template.nii.gz": "cae7306d6a826027c8f3d7e428ad361cd5eee23546e5b5848c1bc656e4522cd9",
+     "_dl/pig/TPM_CSF_v2.nii.gz": "c2764d9e99e3fc79459fd4d9102f7a593a1bba68855ab43f97ad5193d58539c4",
+     "_dl/pig/TPM_GM_v2.nii.gz": "40cf9950576d7f5a893eb0f3cce58a666dd8b5ea33d6d274a2e8e57dde32b2f1",
+     "_dl/pig/TPM_WM_v2.nii.gz": "92e34e6ba68d0ece252c26ce27b8e886649c72edfff91efd501a3f4775c64a35",
+     "_dl/rbt/tpl-RBTV1_res-033_T1w.nii.gz": "a7d770357389f6034ac383e26aeb0015e48a4405497c7230059004c9bfb2f6bc",
+     "_dl/rbt/tpl-RBTV1_res-033_T2w.nii.gz": "53acf4867fa08a15e770259f5b102a1f73efc8e18efe5489d9597de9fef4c415",
+     "_dl/rbt/tpl-RBTV1_res-033_desc-BilateralAtlas_dseg.nii.gz": "985dfb7a442279b31dd33336700d100c51942869d930e2ae9314251548e880dc",
+     "_dl/sigma/SIGMA_InVivo_Anatomical_Brain_mask.nii.gz": "96d02bd8349ca2f8ef3fb88d0de56097e72de592a76ccd77f7f033ef38809552",
+     "_dl/sigma/SIGMA_InVivo_Anatomical_Brain_template.nii.gz": "ecb16bc1f4d2e686e88e2d5b9d24ca3574785f4dca5cd99e4f9e595cf0bd3229",
+     "dog/SOURCE.txt": "6fe110add61f721d2efb627abed1cb8e2acca67aed31049305233f391a78a7c0",
+     "dog/brain.nii.gz": "7d4e688990a16e84273e30d58fbc8147f9758098798c4da49e7f73c1de6bef65",
+     "dog/brainmask.nii.gz": "3030e45b9c33d789b3edef72fe44ab74663b783b28d5d62cc192ab45d628b72e",
+     "dog/head.nii.gz": "118e60514910540b30c791e6361cd2e9814c35714f361e08b10cdc8e573b8a90",
+     "human/SOURCE.txt": "f8f8864cdd6c23d4d33ede8449912e4729554bd6042a903170a59d3740fd6d48",
+     "human/brain.nii.gz": "47dff7587325921acdb47f51f7cfdc131b17843f05cf5291b8ce21a029d524ea",
+     "human/brainmask.nii.gz": "fa723bb59f6f2c1f3ec6b45f066a0a74e4ce31b338949f7b9c1d5b86a3db4675",
+     "human/head.nii.gz": "853304f459fb5194662e5c5f118acf0a148d703ea7b3cef0005d60f5c9b03ce5",
+     "macaque/SOURCE.txt": "9b63519c2deb39d922e158fb1dd30bf8315b4520d75133d9c32864d005023fc9",
+     "macaque/brain.nii.gz": "449c70a0c37313a6fe554dcca57ae4a3cbd4c089a88007a908bf7652669efe3c",
+     "macaque/brainmask.nii.gz": "ea81b1ab7628306b295412c08f20d55e36b5066b250d0d5ce7752fa2bf99ee04",
+     "macaque/head.nii.gz": "a22a8c7d55c128362fddc310606a563e48bd7122766fad8aeffd259003d29f1a",
+     "marmoset/SOURCE.txt": "430a0ae45188a4362b658ab7c15184a8fd664d563617e7153ad07e8289196129",
+     "marmoset/brain.nii.gz": "4d6dba3a397ce743d2601ca9294e6b4d64e940a979d1ea7670faf96c6bbae83f",
+     "marmoset/brainmask.nii.gz": "f45ed434de78befbc1f3467ef7b6940d4d0036a0ed8e6c4c49e19c69a1a46725",
+     "marmoset/head.nii.gz": "1a0902093ac341dcd19b5e7f7456029b6325123775274341d493e61ed2defac9",
+     "mouse/SOURCE.txt": "597e63709716576732e120d98f6af07f6ea9eb809cc26fb6bbb777ec0f1d24e6",
+     "mouse/brain.nii.gz": "db18f6fd5db02cdc17c2401279120c144553b129304b2d1256df0e886f8c0ac8",
+     "mouse/brainmask.nii.gz": "2aaf26abf435889b283a853f87614d67e05a776bc8711dd36f4333a6666f78e1",
+     "mouse/head.nii.gz": "69fed4ddb6c4f13c2f0a3e4a5980a4ee08d674cbf857f7824ebbc1966dce174d",
+     "pig/SOURCE.txt": "ca0339b909871fb827cb899c874937efbf4cea8ce050a3fa48055efd8eda0486",
+     "pig/brain.nii.gz": "55dac4bd740f3bf3e4f5af82f72a510362de1f954b120ddbbcb2dee0f6f8f847",
+     "pig/brainmask.nii.gz": "5055496a563e115b19e4372551607858d41f8955f8bdec04e583e9eb8fccae81",
+     "rabbit/SOURCE.txt": "43b2801c0ec1030d184942088c28d30bc7c5b677326318aebeb1b6815bf49dd3",
+     "rabbit/brain.nii.gz": "308c385515d4968271d6ecb28c63dec714bf9fd005bd52551e21c503b57dd38c",
+     "rabbit/brainmask.nii.gz": "067cd33b4b282390a7ee5d05b16b8b39a5294acb215997579e2e7c038e706124",
+     "rabbit/head.nii.gz": "fd0dfb137a8169dbf7814752c704c8b7e93ddff9a0aaad3c11a482bf728f48ec",
+     "rat/SOURCE.txt": "4858fbba43706818e3f6da2edf394d1663fc15612c583b74d94289e4209e1186",
+     "rat/brain.nii.gz": "1257ac6471bb997cd0285614b0c66290ceb805eeec860d1acaa26d16e903ca10",
+     "rat/brainmask.nii.gz": "f6539cc6fdf09f444f905df4513492d6eedae7d4c93dd3fc7cf7a26b14131e96",
+     "rat/head.nii.gz": "f139cea9310e6ab48d5096a4fe482a93e672ae1217a67c5814037889fa609f2d"
+    },
+    "n_files": 101,
+    "path": "/home/athshah/bex-grg1/weights/templates"
+   }
+  ],
+  "wrapper_sha256": "c434927afa9c6d5195fbf7f937620f43e56b9f7ec7149bc322e1331e7dc18e6a"
+ },
+ "antspynet": {
+  "container": null,
+  "container_source": "",
+  "env": "envs/bex-antspynet (CPU-only TF)",
+  "generated": "2026-12-10 04:41",
+  "lockfile": {
+   "path": "locks/bex-antspynet.txt",
+   "sha256": "adea67fe363498ec834dea3d757c9c7cc407c3b4597bdb3d80470571b2b4031e"
+  },
+  "version": "antspynet 0.3.2 mouse_brain_extraction(modality='t2')",
+  "weights": [
+   {
+    "bytes": 5682792,
+    "path": "/home/athshah/bex-grg1/weights/antspynet/mouseT2wBrainExtraction3D.h5",
+    "sha256": "fef10046d160123b4e672e6dcdf01a5713519a84ba94472435691137366013f7"
+   },
+   {
+    "bytes": 58604364,
+    "path": "/home/athshah/bex-grg1/weights/antspynet/bsplineT2MouseTemplate.nii.gz",
+    "sha256": "2acb1e40dde99d79d246db6a8b6e0472fc1d83693cdc57e1b883dc307cf6fc82"
+   },
+   {
+    "bytes": 1250058,
+    "path": "/home/athshah/bex-grg1/weights/antspynet/bsplineT2MouseTemplateBrainMask.nii.gz",
+    "sha256": "b289a8e22fb7e5cd68e26663c758b440bbc6e667945f994f7dda5919a19fa560"
+   }
+  ],
+  "wrapper_sha256": "42f323d561bc6de5ce611d9e336836cd417244d2f8d59dbf81aba3373acbb171"
+ },
+ "antspynet_human": {
+  "container": null,
+  "container_source": "",
+  "env": "envs/bex-antspynet (CPU-only TF)",
+  "generated": "2026-12-10 04:40",
+  "lockfile": {
+   "path": "locks/bex-antspynet.txt",
+   "sha256": "adea67fe363498ec834dea3d757c9c7cc407c3b4597bdb3d80470571b2b4031e"
+  },
+  "version": "antspynet 0.3.2, antspyx 0.6.3, tensorflow 2.22.0",
+  "weights": [
+   {
+    "bytes": 5683832,
+    "path": "/home/athshah/bex-grg1/weights/antspynet/brainExtractionRobustT1.h5",
+    "sha256": "bc567a7706a88925ea01e4d73efa07ca0168acc2c01d80a3ae33d9e7984b8706"
+   },
+   {
+    "bytes": 5683832,
+    "path": "/home/athshah/bex-grg1/weights/antspynet/brainExtractionRobustT2.h5",
+    "sha256": "fa8b5682b400d44061a126e9ecb099b27c7a42e9c904df7473b1d3556ce7f591"
+   },
+   {
+    "bytes": 14969865,
+    "path": "/home/athshah/bex-grg1/weights/antspynet/S_template3.nii.gz",
+    "sha256": "bfaec60f931141f983f39c450d7b3059286809148ba3c5a744add755756958cd"
+   }
+  ],
+  "wrapper_sha256": "e81a3c239f12927094682961571ecfc28e6cd25c2942c2962e7e7c94ed66d76e"
+ },
+ "antsxmouse": {
+  "container": null,
+  "container_source": "",
+  "env": "envs/bex-antspynet (CPU-only TF)",
+  "generated": "2026-12-10 04:41",
+  "lockfile": {
+   "path": "locks/bex-antspynet.txt",
+   "sha256": "adea67fe363498ec834dea3d757c9c7cc407c3b4597bdb3d80470571b2b4031e"
+  },
+  "version": "ANTsXMouseBrainMapping README pipeline: N4 then mouse_brain_extraction",
+  "weights": [
+   {
+    "bytes": 5682792,
+    "path": "/home/athshah/bex-grg1/weights/antspynet/mouseT2wBrainExtraction3D.h5",
+    "sha256": "fef10046d160123b4e672e6dcdf01a5713519a84ba94472435691137366013f7"
+   }
+  ],
+  "wrapper_sha256": "7f5a164933e21f5dab50080b8bd905a080734088a4922fb98147e515b986b5af"
+ },
+ "atlasbrex": {
+  "container": null,
+  "container_source": "",
+  "env": "envs/bex-atlasbrex (FSL fnirt/flirt/fugue/avwutils)",
+  "generated": "2026-12-10 04:41",
+  "lockfile": {
+   "path": "locks/bex-atlasbrex.txt",
+   "sha256": "7b54b6c7c7bc9be8f714290f650b8dbe9a3dcc7949d3eed9b8b22c89b03e84b8"
+  },
+  "version": "atlasBREX afb76b8",
+  "weights": [
+   {
+    "combined_sha256": "4e0c643eb4be5402d2878ac5a80fc17f5caeb947bca2d60f7fc9be767a1a51da",
+    "files": {
+     "_dl/ARCHIVES.sha256": "f4c2480f24dd6df6f5330740a1dd545f6222b251568cbd9c60dc883c80a1b314",
+     "_dl/datta/InvivoTemplate/.DS_Store": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+     "_dl/datta/InvivoTemplate/invivoTemplate-WithSkull.nii.gz": "b35768a7a508a30fe87297e224c90112816bff8fa8aaa3f4284c01801931b3ee",
+     "_dl/datta/InvivoTemplate/invivoTemplate.nii.gz": "df4578855b0262d7d124d5ad07b6cba5c99f59a260da8af0fd231e9dbce1af92",
+     "_dl/mbm/MBMv3_dist/._mask_brain.nii.gz": "65d1b7debf63ae33bda700b6cb33e0b64545b1579ed705c651683471884584f9",
+     "_dl/mbm/MBMv3_dist/._mask_brain_largeFOV.nii.gz": "56b599749532417a851ee61f8f8568796f8c3ad0580ce6b7d18cbc857fc87b71",
+     "_dl/mbm/MBMv3_dist/._mask_brain_right.nii.gz": "56b599749532417a851ee61f8f8568796f8c3ad0580ce6b7d18cbc857fc87b71",
+     "_dl/mbm/MBMv3_dist/mask_brain.nii.gz": "fd5f23f7b278579354cc9b9f96d7bd04ed59a5aa26d9224ebd07d8870dc4c8ea",
+     "_dl/mbm/MBMv3_dist/mask_brain_largeFOV.nii.gz": "d5db04bbf2d8b39ac867bb888bc5f7d703e16a767164fd738f4211ecf9b7bf9b",
+     "_dl/mbm/MBMv3_dist/mask_brain_right.nii.gz": "705dbad4ff3215416730d6e31bcf6e43090c527a780ee89a1a5f8366901d221c",
+     "_dl/mbm/MBMv3_dist/template_T2w.nii.gz": "fdd863fc933620c2e9e47f47edd572de117e29da0e2be8426b815f0e809eca27",
+     "_dl/mbm/MBMv3_dist/template_T2w_brain.nii.gz": "fdfffd81a459611130b19929d4fdbbe86ec11d8069012775489f1cf0a6b49f25",
+     "_dl/mbm/MBMv3_dist/template_T2w_nosharp.nii.gz": "8f69be3e40ca9d773c03adba355b7e043cec3c5fc58cf67db5625492a2af32fc",
+     "_dl/mbm/MBMv3_dist/template_largeFOV_CT_skullmask.nii.gz": "bcd3799e2bdd4b7873517e7395c0fb1dca231f00899fe182c230b39a65135893",
+     "_dl/mbm/MBMv3_dist/template_largeFOV_MRI.nii.gz": "0c1ed09f2750ca583551897020add53c9e6cfb98af0f50956795a706d88746be",
+     "_dl/nmt/NMT_v2.0_sym/CustomAtlases.niml": "fa6fd07f2f60df008f1f15800ebd6e3211de44aeb22e74fc6ffc3a164319f73b",
+     "_dl/nmt/NMT_v2.0_sym/NMT_changelog.txt": "6f94f4c27e15dbf93e6c0267575797e9dbef624aff1cc38b876da10c8d852dfc",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/CHARM_in_NMT_v2.0_sym_05mm.nii.gz": "9915f1e955fcd82540047d0d00db3c4603feae83928d5503686058506126047d",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/D99_atlas_in_NMT_v2.0_sym_05mm.nii.gz": "1e8f10e1329dc298c0763ad3c830b6279220c7e6793d4143d5d176ca2df52dbe",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/NMT_v2.0_sym_05mm.nii.gz": "f5b3adfa6e2b2b563a0f65901e32885af65867c7d936058f8778d2f25d3ad3f7",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/NMT_v2.0_sym_05mm_GM_cortical_mask.nii.gz": "f0397dcadcf03dc5798a9093788f2a17be49c7249fd3bb574d50fcd348df5e58",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/NMT_v2.0_sym_05mm_SS.nii.gz": "56cb0c93bdfcdd3fb773d6332e7f2a588bead32d7778212063334a1dec0fcc9a",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/NMT_v2.0_sym_05mm_brainmask.nii.gz": "95a467bde9ae7f6099c28c5627c514b9b0ec89b037ba7bb5bf9e8beec23f1007",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/NMT_v2.0_sym_05mm_segmentation.nii.gz": "2cc134ebc263bfe487972dc6803fec9522ce0296ed52882d66e7051efddf30fe",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/SARM_in_NMT_v2.0_sym_05mm.nii.gz": "6496df4b55216b8d57667a722f358781ed5fda605661cc101feb1ed1c7bf872e",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_CHARM/CHARM_1_in_NMT_v2.0_sym_05mm.nii.gz": "20ab66751d820907d0fa02948bdd6c56188c83d040651326c8baac1e05395edc",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_CHARM/CHARM_2_in_NMT_v2.0_sym_05mm.nii.gz": "3b3bb43d9d8eb791f9ec3f09ad4359d3f189b4f3325e092ba91dd0432a546d58",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_CHARM/CHARM_3_in_NMT_v2.0_sym_05mm.nii.gz": "9ebb362f9779dff7b0bea15e2bba7159308bbcff55c6a0fa242062618d15b096",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_CHARM/CHARM_4_in_NMT_v2.0_sym_05mm.nii.gz": "f2a0f236ae04bb47209d10192437f5329686a83846bfba015abee3a528dda6cc",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_CHARM/CHARM_5_in_NMT_v2.0_sym_05mm.nii.gz": "f39d53a2bff662c22869f1708289eac04bec2ff5b2bab61409936d44fab6403f",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_CHARM/CHARM_6_in_NMT_v2.0_sym_05mm.nii.gz": "5d8c1757b8c297fa1d753a93eb99bb19766789e74918495bf4f21c063cc7d738",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_SARM/SARM_1_in_NMT_v2.0_sym_05mm.nii.gz": "c2425de46f03d4e37e92dace28af1a10086eeb89f1b839b32c976f1c85faf2ba",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_SARM/SARM_2_in_NMT_v2.0_sym_05mm.nii.gz": "097a6b4ec97be2013f4c5f43a0455140a1e17baf1a616ed8c3dca5a22150a0fb",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_SARM/SARM_3_in_NMT_v2.0_sym_05mm.nii.gz": "15aec3a1932c82b7b4975f6defc3f5b7e6e0dd1a9d41ffdbbaa11014f1278d9c",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_SARM/SARM_4_in_NMT_v2.0_sym_05mm.nii.gz": "c83da3c0300831876cfc6c580572c9dfd6b0ed5d9ad23626b794301f6357386f",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_SARM/SARM_5_in_NMT_v2.0_sym_05mm.nii.gz": "e7077ec853e40b54f2318913dcec723683a23f76ba4f0c6879c6a0ea939d3ecc",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_SARM/SARM_6_in_NMT_v2.0_sym_05mm.nii.gz": "d2652faf70334a0dc55bcdfc6596518b3f766934a98c35b027286a8bc30badd3",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_masks/NMT_v2.0_sym_05mm_LR_brainmask.nii.gz": "bc2edc4c6d974b3067294db10c2a8df0bbc913bc45b99d8b2fb02067f7d8b856",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_masks/NMT_v2.0_sym_05mm_cerebellum_mask.nii.gz": "794f2d78d210bf8a240e282e65b3be8d0e96b8052f5d39a0a62af4212b75b556",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_05mm/supplemental_masks/NMT_v2.0_sym_05mm_ventricles.nii.gz": "3fdf252478eb89d1e4d46888776fc802d977581a901b23d95316014663c6d63e",
+     "_dl/nmt/NMT_v2.0_sym/NMT_v2.0_sym_env.csh": "f584392c3a01519aacabfc0d4abbfa64a4e1c16c78f41a2b93afb91a779c04f2",
+     "_dl/nmt/NMT_v2.0_sym/readme.md": "a5f433065544cac1e986375de17e0b00cecec3685e68d03d31c58704898c5bda",
+     "_dl/nmt/NMT_v2.0_sym/tables_CHARM/CHARM_key_1.txt": "94a524d50eedabe03642756abeaa402f8265631eb1c58c6164a327fe512adcf7",
+     "_dl/nmt/NMT_v2.0_sym/tables_CHARM/CHARM_key_2.txt": "99ef7caad7ff117e64c7ae7e3bfb672ddfced95f8e5d1ef7600adc12469e5de2",
+     "_dl/nmt/NMT_v2.0_sym/tables_CHARM/CHARM_key_3.txt": "6e4e5aa29b5e4146fdfe575f3606344ace6b208748b21444af41627f2f874025",
+     "_dl/nmt/NMT_v2.0_sym/tables_CHARM/CHARM_key_4.txt": "fd437490e903e841166ce1345d09ad25127609501af4260ac4a876757e351147",
+     "_dl/nmt/NMT_v2.0_sym/tables_CHARM/CHARM_key_5.txt": "65b06dc286b0320ca20e5fcfbd22884ff91470292f283e5bab540790a6089275",
+     "_dl/nmt/NMT_v2.0_sym/tables_CHARM/CHARM_key_6.txt": "c038c9b1daf17a022768adc263f29bdfcf67020e21e3b0bb43ee349360845342",
+     "_dl/nmt/NMT_v2.0_sym/tables_CHARM/CHARM_key_all.txt": "bbfe112ace31a1fc04c6659f3fb9fd4bd9c66e58bc6755e4998ade3b0fe4fd68",
+     "_dl/nmt/NMT_v2.0_sym/tables_CHARM/CHARM_key_table.csv": "09b536187726d17ab8496d1744e31f695abdec5ec50dc4de8083ec291a80b85c",
+     "_dl/nmt/NMT_v2.0_sym/tables_CHARM/hue_CHARM_cmap.pal": "e92e3c9e12d0b0fc764d61e08bc93a91b2e0f39516dee3c07fd6a3886f31db19",
+     "_dl/nmt/NMT_v2.0_sym/tables_D99/D99_labeltable.txt": "acb2ce18e78684f861da61f1590bef58b665a4abfb97e668a407eaf976c4e7a9",
+     "_dl/nmt/NMT_v2.0_sym/tables_SARM/SARM_key_1.txt": "0ba001b7b7e33e5aa6ac1d9a65f08f24618d7d66d0e060deeb185fa67b5f19f6",
+     "_dl/nmt/NMT_v2.0_sym/tables_SARM/SARM_key_2.txt": "e4339379c0daa9d702359ef602c63e7f7958186f6bb8e7b305a31bea48b1d733",
+     "_dl/nmt/NMT_v2.0_sym/tables_SARM/SARM_key_3.txt": "16b2ee226e35b0160a6558f6da3c64a06f9ce2ddde226063aabbc34bdc8755ed",
+     "_dl/nmt/NMT_v2.0_sym/tables_SARM/SARM_key_4.txt": "198e5e548b3398651af0d4dfb7b07f8b0ab5da862dab0f1375181e17565ca826",
+     "_dl/nmt/NMT_v2.0_sym/tables_SARM/SARM_key_5.txt": "5cf7b821d5459e1616eb4b13cef1a706ac522c14df3a8e5b42a9040bf34a3910",
+     "_dl/nmt/NMT_v2.0_sym/tables_SARM/SARM_key_6.txt": "7386338d4c4915194afe410d11275577e39d66103050fc044d2120efd0695370",
+     "_dl/nmt/NMT_v2.0_sym/tables_SARM/SARM_key_all.txt": "dd42080bcaf1c09a5e94e63b9372d85d108c8f575417e1b7fbc6ec705ae9ba77",
+     "_dl/nmt/NMT_v2.0_sym/tables_SARM/SARM_key_table.csv": "10733ba960b7cdd75ca3768c96e61cc946d6b816f128e9cb2a34475502fb63ba",
+     "_dl/pig/T1_template.nii.gz": "a0dedf1015809a5ae907a3a95bbdd6d3319c2c0ef13fc9b5382ca6760058ea01",
+     "_dl/pig/T2_template.nii.gz": "cae7306d6a826027c8f3d7e428ad361cd5eee23546e5b5848c1bc656e4522cd9",
+     "_dl/pig/TPM_CSF_v2.nii.gz": "c2764d9e99e3fc79459fd4d9102f7a593a1bba68855ab43f97ad5193d58539c4",
+     "_dl/pig/TPM_GM_v2.nii.gz": "40cf9950576d7f5a893eb0f3cce58a666dd8b5ea33d6d274a2e8e57dde32b2f1",
+     "_dl/pig/TPM_WM_v2.nii.gz": "92e34e6ba68d0ece252c26ce27b8e886649c72edfff91efd501a3f4775c64a35",
+     "_dl/rbt/tpl-RBTV1_res-033_T1w.nii.gz": "a7d770357389f6034ac383e26aeb0015e48a4405497c7230059004c9bfb2f6bc",
+     "_dl/rbt/tpl-RBTV1_res-033_T2w.nii.gz": "53acf4867fa08a15e770259f5b102a1f73efc8e18efe5489d9597de9fef4c415",
+     "_dl/rbt/tpl-RBTV1_res-033_desc-BilateralAtlas_dseg.nii.gz": "985dfb7a442279b31dd33336700d100c51942869d930e2ae9314251548e880dc",
+     "_dl/sigma/SIGMA_InVivo_Anatomical_Brain_mask.nii.gz": "96d02bd8349ca2f8ef3fb88d0de56097e72de592a76ccd77f7f033ef38809552",
+     "_dl/sigma/SIGMA_InVivo_Anatomical_Brain_template.nii.gz": "ecb16bc1f4d2e686e88e2d5b9d24ca3574785f4dca5cd99e4f9e595cf0bd3229",
+     "dog/SOURCE.txt": "6fe110add61f721d2efb627abed1cb8e2acca67aed31049305233f391a78a7c0",
+     "dog/brain.nii.gz": "7d4e688990a16e84273e30d58fbc8147f9758098798c4da49e7f73c1de6bef65",
+     "dog/brainmask.nii.gz": "3030e45b9c33d789b3edef72fe44ab74663b783b28d5d62cc192ab45d628b72e",
+     "dog/head.nii.gz": "118e60514910540b30c791e6361cd2e9814c35714f361e08b10cdc8e573b8a90",
+     "human/SOURCE.txt": "f8f8864cdd6c23d4d33ede8449912e4729554bd6042a903170a59d3740fd6d48",
+     "human/brain.nii.gz": "47dff7587325921acdb47f51f7cfdc131b17843f05cf5291b8ce21a029d524ea",
+     "human/brainmask.nii.gz": "fa723bb59f6f2c1f3ec6b45f066a0a74e4ce31b338949f7b9c1d5b86a3db4675",
+     "human/head.nii.gz": "853304f459fb5194662e5c5f118acf0a148d703ea7b3cef0005d60f5c9b03ce5",
+     "macaque/SOURCE.txt": "9b63519c2deb39d922e158fb1dd30bf8315b4520d75133d9c32864d005023fc9",
+     "macaque/brain.nii.gz": "449c70a0c37313a6fe554dcca57ae4a3cbd4c089a88007a908bf7652669efe3c",
+     "macaque/brainmask.nii.gz": "ea81b1ab7628306b295412c08f20d55e36b5066b250d0d5ce7752fa2bf99ee04",
+     "macaque/head.nii.gz": "a22a8c7d55c128362fddc310606a563e48bd7122766fad8aeffd259003d29f1a",
+     "marmoset/SOURCE.txt": "430a0ae45188a4362b658ab7c15184a8fd664d563617e7153ad07e8289196129",
+     "marmoset/brain.nii.gz": "4d6dba3a397ce743d2601ca9294e6b4d64e940a979d1ea7670faf96c6bbae83f",
+     "marmoset/brainmask.nii.gz": "f45ed434de78befbc1f3467ef7b6940d4d0036a0ed8e6c4c49e19c69a1a46725",
+     "marmoset/head.nii.gz": "1a0902093ac341dcd19b5e7f7456029b6325123775274341d493e61ed2defac9",
+     "mouse/SOURCE.txt": "597e63709716576732e120d98f6af07f6ea9eb809cc26fb6bbb777ec0f1d24e6",
+     "mouse/brain.nii.gz": "db18f6fd5db02cdc17c2401279120c144553b129304b2d1256df0e886f8c0ac8",
+     "mouse/brainmask.nii.gz": "2aaf26abf435889b283a853f87614d67e05a776bc8711dd36f4333a6666f78e1",
+     "mouse/head.nii.gz": "69fed4ddb6c4f13c2f0a3e4a5980a4ee08d674cbf857f7824ebbc1966dce174d",
+     "pig/SOURCE.txt": "ca0339b909871fb827cb899c874937efbf4cea8ce050a3fa48055efd8eda0486",
+     "pig/brain.nii.gz": "55dac4bd740f3bf3e4f5af82f72a510362de1f954b120ddbbcb2dee0f6f8f847",
+     "pig/brainmask.nii.gz": "5055496a563e115b19e4372551607858d41f8955f8bdec04e583e9eb8fccae81",
+     "rabbit/SOURCE.txt": "43b2801c0ec1030d184942088c28d30bc7c5b677326318aebeb1b6815bf49dd3",
+     "rabbit/brain.nii.gz": "308c385515d4968271d6ecb28c63dec714bf9fd005bd52551e21c503b57dd38c",
+     "rabbit/brainmask.nii.gz": "067cd33b4b282390a7ee5d05b16b8b39a5294acb215997579e2e7c038e706124",
+     "rabbit/head.nii.gz": "fd0dfb137a8169dbf7814752c704c8b7e93ddff9a0aaad3c11a482bf728f48ec",
+     "rat/SOURCE.txt": "4858fbba43706818e3f6da2edf394d1663fc15612c583b74d94289e4209e1186",
+     "rat/brain.nii.gz": "1257ac6471bb997cd0285614b0c66290ceb805eeec860d1acaa26d16e903ca10",
+     "rat/brainmask.nii.gz": "f6539cc6fdf09f444f905df4513492d6eedae7d4c93dd3fc7cf7a26b14131e96",
+     "rat/head.nii.gz": "f139cea9310e6ab48d5096a4fe482a93e672ae1217a67c5814037889fa609f2d"
+    },
+    "n_files": 101,
+    "path": "/home/athshah/bex-grg1/weights/templates"
+   }
+  ],
+  "wrapper_sha256": "7f7171480fc07ed0cb9cc5bc35367b099bd65e05e8ab1a8ba43ce43653fc60eb"
+ },
+ "ben": {
+  "container": null,
+  "container_source": "",
+  "env": "envs/bex-rodent-tf",
+  "generated": "2026-12-10 04:41",
+  "lockfile": {
+   "path": "locks/bex-rodent-tf.txt",
+   "sha256": "ea8b9f5304ee78a5267440cd1bbde51bbe8ab286cf836944cc5c1b7adfd412ec"
+  },
+  "version": "yu02019/BEN e2fe902",
+  "weights": [
+   {
+    "combined_sha256": "0bc54001145108a517cabfee4d0db07913f482e83b71b0807a8463606ae19eee",
+    "files": {
+     "Human-ZIB_2022_07182107/.hdf5": "52a7b55f76eb3a5dbc220b1e4c9bccd63e989f85c501bc480888bd373ab880cd",
+     "Human_UKB_tune_epoch20__09071548/.hdf5": "c9ce30bacdf0792bb61ad2537c3a818f6dae8384d8d89e3c5a4aaa6f816ecc56",
+     "Macaque-T1WI-76_03222044/.hdf5": "96bafc251d1c3f23fcb040fb8149cc5ad372fde58da16f52758c8b3be52af6cd",
+     "Macaque_EPI_epoch20__06211107/.hdf5": "fe2df1ec5552e108b16e5e1de159f519c7c92d446e09ef1799b4bf0d14a2ca01",
+     "Marmoset-EPI-94T_2022_07191209/.hdf5": "f0b87c91fcec32b46597a32e7416a409fe0ee8bdd2193772c50abcd668565e27",
+     "Marmoset-all-%50-DA_08241716/.hdf5": "edf966440881728d777893de5d70cbafe743676260b6fc30ccdf272683a693e3",
+     "Marmoset_T2WI_94T_2022_07191203/.hdf5": "45aa656024f4eeb76c6d7f4bdb4ef9980e2df01a5d3b2b83037db9b125165d7a",
+     "Mouse_ASL_117T_2022_07191049/.hdf5": "0fcca33c15ad785eaf6c8d5f407a4c54895d26d139e93367a21964d7a504f506",
+     "Mouse_EPI_117T_2022_07191112/.hdf5": "ce194e1bb22c1ee776812d58e3094b98f994954e89dfe2f0ef164e0cf6e80151",
+     "Mouse_T2WI_7T_2022_07191047/.hdf5": "61c8780d2e73bc34539613725c3af81422bc123419af8605c7e06aec39280f6f",
+     "Mouse_T2WI_94T_2022_07191132/.hdf5": "2eb948f7f5aa27954cef6530efecbde7e89dc02dcb97ea2ed35707275dd9d1d7",
+     "README.txt": "6446404dbfc42739379b78ea6aaa1a2fefbd44be89ff9d4e8bcb5742ef3c1778",
+     "Rat-EPI-94T-CAMRI_2022_07191156/.hdf5": "3bf2b46ae562d69b9a8fbe4f611064bafa687058a40d41e894fd6018bb512f88",
+     "Rat-T2WI-94T-CAMRI_epoch20__06230958/.hdf5": "42b9f20dccfedfbf7089d12d8ac61e31d1aafb1030762edf578464285322e987",
+     "Rat_T2WI_7T_2022_07191053/.hdf5": "724409015aed132df67dd9be066770470ea89c374ca6ca544f5eb51163e6f3c2"
+    },
+    "n_files": 15,
+    "path": "/home/athshah/bex-grg1/weights/ben"
+   }
+  ],
+  "wrapper_sha256": "b8fe6b5667f139f5c10c5b02921a63ed3ef1c224832f8fad6758f7a2e7e8fbb2"
+ },
+ "bet2": {
+  "container": null,
+  "container_source": "",
+  "env": "bex-fsl",
+  "generated": "2026-12-10 04:40",
+  "lockfile": {
+   "path": "locks/bex-fsl.txt",
+   "sha256": "30796fa2f1e7c647751ca3a32992e990421a74925387e4cbce1c6bbafbb43095"
+  },
+  "version": "FSL bet2 (bex-fsl)",
+  "weights": [],
+  "wrapper_sha256": "9023570e4bf781b1245b0d0a2430804a0ec9be41570bfed0159276c359145980"
+ },
+ "bidirectional": {
+  "container": null,
+  "container_source": "",
+  "env": "envs/bex-rodent-torch",
+  "generated": "2026-12-10 04:41",
+  "lockfile": {
+   "path": "locks/bex-rodent-torch.txt",
+   "sha256": "011b2664d2c85c1dc509cf3085e2b7bf01f3561f16d9758054f669791b9fe854"
+  },
+  "version": "sidneyp/skull-stripper 35e6bb5 (Pontes-Filho 2021)",
+  "weights": [
+   {
+    "bytes": 31096832,
+    "path": "/home/athshah/bex-grg1/repos/skull-stripper/paper_weights/skull-stripper-paper.pth",
+    "sha256": "d83fff156f5a0a2781a13887c709a92ec7a4eeb0e37c71cb254120d97a37b245"
+   }
+  ],
+  "wrapper_sha256": "14fd31492f655fb2994281ea2e30e82c51ba10ba5348cef19dd562c67576f660"
+ },
+ "brainmage": {
+  "container": null,
+  "container_source": "",
+  "env": "bex-fastsurfer (reused)",
+  "generated": "2026-12-10 04:40",
+  "version": "CBICA/BrainMaGe 2c8395b resunet_ma",
+  "weights": [
+   {
+    "bytes": 33215195,
+    "path": "/home/athshah/bex-grg1/weights/brainmage/resunet_ma.pt",
+    "sha256": "7eff7f10d541c5f2204b6e3882ea1070698c11e10a3d77918589692e36e0cf1c"
+   }
+  ],
+  "wrapper_sha256": "88f30d8aacced20b4e973cacd4c1fd857a3f6abc8b60c4f63c2ff60b05b8e018"
+ },
+ "camri": {
+  "container": null,
+  "container_source": "",
+  "env": "envs/bex-rodent-tf",
+  "generated": "2026-12-10 04:41",
+  "lockfile": {
+   "path": "locks/bex-rodent-tf.txt",
+   "sha256": "ea8b9f5304ee78a5267440cd1bbde51bbe8ab286cf836944cc5c1b7adfd412ec"
+  },
+  "version": "CAMRIatUNC RodentMRISkullStripping dfa1a12 rat_brain-2d_unet",
+  "weights": [
+   {
+    "bytes": 29078384,
+    "path": "/home/athshah/bex-grg1/repos/RodentMRISkullStripping/rbm/scripts/rat_brain-2d_unet.hdf5",
+    "sha256": "e60ef6e3accb55668dfd80b89adb31101a6708413db3c23088b4753dfa9da85a"
+   }
+  ],
+  "wrapper_sha256": "97a6f4ba0af16a752bff66734479d2c7bf25c8db4d21ea8a07da96bc927d3281"
+ },
+ "deepbet": {
+  "container": null,
+  "container_source": "",
+  "env": "bex-deepbet",
+  "generated": "2026-12-10 04:40",
+  "lockfile": {
+   "path": "locks/bex-deepbet.txt",
+   "sha256": "67638f40695e87cabafd57710a5088531a7a8fe147013d01e1b458b443f44b25"
+  },
+  "version": "deepbet 1.0.2",
+  "weights": [
+   {
+    "bytes": 8698000,
+    "path": "/home/athshah/miniconda3/envs/bex-deepbet/lib/python3.11/site-packages/data/models/model.pt",
+    "sha256": "de8ee7c69654d0dd3935dc4a5d84571d8ecf4637a6bfc01df399c4c2bc86e0fd"
+   },
+   {
+    "bytes": 8701922,
+    "path": "/home/athshah/miniconda3/envs/bex-deepbet/lib/python3.11/site-packages/data/models/bbox_model.pt",
+    "sha256": "39a7b2b5f799faa1391ea97bfcdc0b9299f20d84f2316a4ff8918dc4685e40aa"
+   }
+  ],
+  "wrapper_sha256": "36a38c407a7052e2a3d4f0a95d1551ce1dc057acd4879066432ec4c8fbee2e2d"
+ },
+ "deepbrain": {
+  "container": null,
+  "container_source": "",
+  "env": "envs/bex-tf1 (py3.7, tensorflow-cpu 1.15.0)",
+  "generated": "2026-12-10 04:40",
+  "lockfile": {
+   "path": "locks/bex-tf1.txt",
+   "sha256": "bbaea5d1f76f44d3d202006ca548b531a9a36c4abfb5cd6030e58cc7d331a5f8"
+  },
+  "version": "iitzco/deepbrain dbeff0e Extractor, threshold 0.5",
+  "weights": [
+   {
+    "bytes": 3193476,
+    "path": "/home/athshah/bex-grg1/repos/deepbrain/deepbrain/models/graph_v2.pb",
+    "sha256": "f2cd9e692faf585559bb047c3c94c9463c7984f53f33d425d164ebdd4e5cb5c0"
+   }
+  ],
+  "wrapper_sha256": "a9a52c34a42d6d9f99ac5f55cebe5e894ae0a2dce3213b4673b52ee53904ed8b"
+ },
+ "deepmri": {
+  "container": null,
+  "container_source": "",
+  "env": "envs/bex-deepmri (py2.7, Theano 1.0.4, CPU)",
+  "generated": "2026-12-10 04:40",
+  "lockfile": {
+   "path": "locks/bex-deepmri.txt",
+   "sha256": "63380095092f5d519ee68a5539cef2df694a371d8a51b560aa4c68e240fc30e6"
+  },
+  "version": "GUR9000/Deep_MRI_brain_extraction 714dac1 deep3Dpredict defaults",
+  "weights": [
+   {
+    "bytes": 4026041,
+    "path": "/home/athshah/bex-grg1/repos/Deep_MRI_brain_extraction/OASIS_ISBR_LPBA40__trained_CNN.save",
+    "sha256": "0512ec87e475b1138e70c8cfc61bd7f7c8e497cb0f11c43de445cb7c026ae3e9"
+   }
+  ],
+  "wrapper_sha256": "a71f4acec15ed44b7dfa51bf9ddf9fdd0552fae70d8109d8d7996c977302c305"
+ },
+ "evac": {
+  "container": null,
+  "container_source": "",
+  "env": "bex-evac",
+  "generated": "2026-12-10 04:40",
+  "lockfile": {
+   "path": "locks/bex-evac.txt",
+   "sha256": "fd6e07a7616b600f9c8c52a35da412a810cad97b89691074daca621d4b3e8a20"
+  },
+  "version": "dipy 1.12.1 EVACPlus",
+  "weights": [
+   {
+    "bytes": 108514000,
+    "path": "/home/athshah/.dipy/evac/evac_default_weights.h5",
+    "sha256": "3342493e419cdd03eb9ecca8ef63dd42bd0ecf17f04c9b9462c5517019840478"
+   }
+  ],
+  "wrapper_sha256": "955d8960759a866faede6a9a3c6f76b4f431df28604f6851915c8f9dc1fbb02e"
+ },
+ "fastsurfer": {
+  "container": null,
+  "container_source": "",
+  "env": "bex-fastsurfer",
+  "generated": "2026-12-10 04:40",
+  "lockfile": {
+   "path": "locks/bex-fastsurfer.txt",
+   "sha256": "5a63585de95623b3d31a6d6f9aa1f4570606bfbd9fb43088bf33a96fc80161b3"
+  },
+  "version": "FastSurfer v2.6.1 (6fa0b02) FastSurferCNN/VINN seg -> mri/mask.mgz",
+  "weights": [
+   {
+    "combined_sha256": "1c9186b11dc3ca5e218fc0f062714ce302d1a3af089d432060da4f3a01a99967",
+    "files": {
+     "aparc_vinn_axial_v2.0.0.pkl": "81ab25ccbfc432cc41fb6089d11ff2a45b5a88e659092096cb1e067269f806b8",
+     "aparc_vinn_coronal_v2.0.0.pkl": "73813957e83ec99d2c4e22f7854308916ec276d66ab7ed8ef8bf3998ba05e289",
+     "aparc_vinn_sagittal_v2.0.0.pkl": "edae6262d69526fea39a019f2dfd8df75eb705f8f025b9b97166e3e17b917414"
+    },
+    "n_files": 3,
+    "path": "/home/athshah/bex-grg1/weights/fastsurfer"
+   }
+  ],
+  "wrapper_sha256": "41e5182479e4256080fdf8b661dd959fd4310456715292a426b7f708d367fb42"
+ },
+ "fs_watershed": {
+  "container": null,
+  "container_source": "",
+  "env": "FreeSurfer 8.1.0 native",
+  "generated": "2026-12-10 04:40",
+  "version": "mri_watershed (FS 8.1.0)",
+  "weights": [],
+  "wrapper_sha256": "0531faee60453eb64c64831de142a35cc191516a807924b9dd8f7e797dff39a4"
+ },
+ "fsl_bet": {
+  "container": null,
+  "container_source": "",
+  "env": "bex-fsl",
+  "generated": "2026-12-10 04:40",
+  "lockfile": {
+   "path": "locks/bex-fsl.txt",
+   "sha256": "30796fa2f1e7c647751ca3a32992e990421a74925387e4cbce1c6bbafbb43095"
+  },
+  "version": "FSL bet (bex-fsl)",
+  "weights": [],
+  "wrapper_sha256": "99e49c38d4499ba11495231960fdc2a181214fc1cc211ae9c6f69b2c06739e20"
+ },
+ "fsl_bet4animal": {
+  "container": null,
+  "container_source": "",
+  "env": "bex-fsl",
+  "generated": "2026-12-10 04:41",
+  "lockfile": {
+   "path": "locks/bex-fsl.txt",
+   "sha256": "30796fa2f1e7c647751ca3a32992e990421a74925387e4cbce1c6bbafbb43095"
+  },
+  "version": "",
+  "weights": [],
+  "wrapper_sha256": "29278484aa1b6e5a8b0f64eb033a460116ba940c09a8437f2a7c3076390d010a"
+ },
+ "hdbet": {
+  "container": null,
+  "container_source": "",
+  "env": "bex-hdbet",
+  "generated": "2026-12-10 04:40",
+  "lockfile": {
+   "path": "locks/bex-hdbet.txt",
+   "sha256": "01740a308c3fcdd6a1c5935d050971fd00e41327ab247c152875989e98813fdd"
+  },
+  "version": "HD_BET 2.0.1",
+  "weights": [
+   {
+    "combined_sha256": "a633d461851b0036d1f2b0cf4cc28b8caf6db52e123991aa12bf7893a0e9f6eb",
+    "files": {
+     "dataset.json": "aad907d0ec0abbd49da7eabacf640a768efd83e8e96e8b60322a2739b7de766a",
+     "dataset_fingerprint.json": "4c94453a38206fe773cfb0a0223dbab39a495ae3bb9b8c485784ec86650825d7",
+     "fold_all/checkpoint_final.pth": "d31dc59b4c5fe0028070901870c44c0b526f48c507ce50804941344356df7b52",
+     "plans.json": "c4994d570255573277d57dfd2789a4c5c25dfe6c4c050625f1d186adbbcf8811"
+    },
+    "n_files": 4,
+    "path": "/home/athshah/hd-bet_params/release_2.0.0"
+   }
+  ],
+  "wrapper_sha256": "f52f9ebc0330a9b7110e9e953219488712dcf257b9d645632949c4a5c37519ae"
+ },
+ "mbe": {
+  "container": null,
+  "container_source": "",
+  "env": "envs/bex-rodent-torch",
+  "generated": "2026-12-10 04:41",
+  "lockfile": {
+   "path": "locks/bex-rodent-torch.txt",
+   "sha256": "011b2664d2c85c1dc509cf3085e2b7bf01f3561f16d9758054f669791b9fe854"
+  },
+  "version": "MouseSuite MBE 5d67d62 (SwinUNETR)",
+  "weights": [
+   {
+    "bytes": 256344876,
+    "path": "/home/athshah/bex-grg1/weights/mbe/MBE_weights/invivo_iso/checkpoint_best.pth",
+    "sha256": "d90ffb6a165821a463c3efde16fa2d4c25abe4aa198a138e85730f71283b045b"
+   },
+   {
+    "bytes": 100773740,
+    "path": "/home/athshah/bex-grg1/weights/mbe/MBE_weights/invivo_aniso/checkpoint_best.pth",
+    "sha256": "54f4515cce56ca57681ef92a5687f458b825d171ac610a14ca7918ec6743117c"
+   }
+  ],
+  "wrapper_sha256": "e40ee041a9065e0437773a4d73c07289edd52d7c90073e24fcfb3dfb26c7fb83"
+ },
+ "mindgrab": {
+  "container": null,
+  "container_source": "",
+  "env": "bex-brainchop (+ envs/clang for the non-human CPU path)",
+  "generated": "2026-12-10 04:40",
+  "lockfile": {
+   "path": "locks/bex-brainchop.txt",
+   "sha256": "dbfe2a8c2c3610714eec93e4bbdc074b5c8499251f921ce503ed1bdd95c5ae4a"
+  },
+  "version": "brainchop 0.2.5, tinygrad 0.13.0",
+  "weights": [
+   {
+    "bytes": 3980,
+    "path": "/home/athshah/.cache/brainchop/models/mindgrab/model.json",
+    "sha256": "e321f27014eb05f187667873d5301be57f9aac4c5be427e68e9f484748d643fd"
+   },
+   {
+    "bytes": 595371,
+    "path": "/home/athshah/.cache/brainchop/models/mindgrab/model.pth",
+    "sha256": "31f1bda17b8d3eee17a54cf3f199899763a6615a049f05ab2a05f18eb98ec23a"
+   }
+  ],
+  "wrapper_sha256": "add8ebb8972f4a9da3632b1748fa14c7f57408210d28e5d461c7054bc2cdd4f9"
+ },
+ "munet": {
+  "container": null,
+  "container_source": "",
+  "env": "envs/bex-rodent-torch",
+  "generated": "2026-12-10 04:41",
+  "lockfile": {
+   "path": "locks/bex-rodent-torch.txt",
+   "sha256": "011b2664d2c85c1dc509cf3085e2b7bf01f3561f16d9758054f669791b9fe854"
+  },
+  "version": "Hierakonpolis/MU-Net ab949d2 multinet",
+  "weights": [
+   {
+    "combined_sha256": "c25bac8046f7c13221108962855426bed14e774268812fca68e46b10f088a50e",
+    "files": {
+     "Fold1/bestbyloss.tar": "b4d4f9296780c5f9bf76b6c9ed2bd62fd1023eeac4f9a0f9bab5f52b9c32d37e",
+     "Fold2/bestbyloss.tar": "834ccf24028cdaebb87b93694f888275f0d37be76a68cd757e8d103b83ad7f40",
+     "Fold3/bestbyloss.tar": "af4da91cb07884542d65040f1936d35c4b0097886421f6320918ab075572e95c",
+     "Fold4/bestbyloss.tar": "6e01c19a5b263a0ceac55fd9a52b3becb25565cebd0e9028bbaa98c12dbece39",
+     "Fold5/bestbyloss.tar": "d3a0a75c4d9bf44fc1eba419706aebca8e41780e1979e5e2de3ef6cab11074ee"
+    },
+    "n_files": 5,
+    "path": "/home/athshah/bex-grg1/repos/MU-Net/weights"
+   },
+   {
+    "combined_sha256": "69df78e91e0fd92419343d36925ba88f2bc480ec75961096c2f7067adf8f02ff",
+    "files": {
+     "Fold1/bestbyloss.tar": "3542298123e20345ae47573fd4188d29e2dac81b10c1c7492a3f067d2e919969",
+     "Fold2/bestbyloss.tar": "39b8e1ec32d04aa64bb3468b52631100f386864689a9dacfc4aa4397aadc63f1",
+     "Fold3/bestbyloss.tar": "9d47b76cc76efd350b3f09a06f8b60482f92394db08595bb8bfa928f35a5d526",
+     "Fold4/bestbyloss.tar": "23d759985d3dc5f5bd5b79f86a78e5203e61485bacddf0973a1bc44943ff063c",
+     "Fold5/bestbyloss.tar": "a66cb81f7dec5a77fd5719f2c6f3f8f6a8d9d0cb638419591f70eccba36c403b"
+    },
+    "n_files": 5,
+    "path": "/home/athshah/bex-grg1/repos/MU-Net/AuxW"
+   }
+  ],
+  "wrapper_sha256": "e170c430e49976f0a79fecdc3b7f31929616cb838d13003df1646c52adff5aa8"
+ },
+ "nbest": {
+  "container": {
+   "bytes": 7757877248,
+   "path": "/home/athshah/bex-grg1/containers/nbest_1.3.sif",
+   "sha256": "20465f8075856dd608e92d1fba0beeab48b086d9941e05b59df8201c96933eb4"
+  },
+  "container_source": "docker://wxyabc/nbest:1.3 sha256:a1c2268493d1da4d25c81aefe0426c2610a1d49c49d604467192751ff3407e7b",
+  "env": "",
+  "generated": "2026-12-10 04:40",
+  "lockfile": {
+   "path": "locks/nbest_1.3.sif.txt",
+   "sha256": "541bc88404915db9128ced74be158662c2fe82016e4b7ad7630f6ae65e322b34"
+  },
+  "version": "nBEST 1.3 (nnU-Net 1.6.6 fork) Task509 model_be fold 1, LCC",
+  "weights": [],
+  "wrapper_sha256": "58ba894a5a9ac16030167dacfb4197a11037cef6524a7535edeb9b1d668eda7b"
+ },
+ "nhp": {
+  "container": null,
+  "container_source": "",
+  "env": "bex-hdbet (reused)",
+  "generated": "2026-12-10 04:41",
+  "lockfile": {
+   "path": "locks/bex-hdbet.txt",
+   "sha256": "01740a308c3fcdd6a1c5935d050971fd00e41327ab247c152875989e98813fdd"
+  },
+  "version": "HumanBrainED/NHP-BrainExtraction 975baef predict_volumes",
+  "weights": [
+   {
+    "combined_sha256": "82f0dc2940565eb9bb26bbf116caccb2b7495b31f8e7a47c0e13e4d341c4352f",
+    "files": {
+     "Site-All-NoT-epoch_27.model": "a3ea4635d860919586b76380f4f64f2c50746b1a45b3e58770872fad0285119a",
+     "Site-All-T-epoch_36.model": "02844df48026f020fe3a5992ca77abf6e5c664a4f23f84800148dca5f9032d63",
+     "Site-All-T-epoch_36_update_with_Site_6_plus_7-epoch_09.model": "a77132a85a23f9803c61eb107221954573b6afadbab5900c2ec761b038c2c732",
+     "Site-All-T-epoch_36_update_with_Site_6_plus_7-epoch_39.model": "e3cc3c0295cbfa82f6775466cf2fe73f2ab68a4c919735a066cbee470af0043b",
+     "Site-All-T-epoch_36_update_with_Site_NIMH-epoch_09.model": "df18693c94c89b5a284e173acead1be2655e1b61bd722407fba01bd440fd376c",
+     "Site-All-T-epoch_36_update_with_Site_Pigs_09.model": "6588806b95bc4b71be7c1fc42a3ff02181c039b1d2e5b39edf2f18421bb4b2ac",
+     "Site-All-T-epoch_36_update_with_Site_ecnu-epoch_09.model": "431b94303f4ff093af3c9ee6f2906366b156060c1bfb5aff89620755ede1e636",
+     "Site-All-T-epoch_36_update_with_Site_lyon-epoch_09.model": "772126e265a75de12fe92ccacbc97cdbf3764fa5e2f135343bf90d20a00c29f7",
+     "Site-All-T-epoch_36_update_with_Site_mountsinai_S-epoch_09.model": "69b6ffa293c1ff06a37c9d400b9a7edce0e280acf016bb0dc91b5c2e45c1ac48",
+     "Site-All-T-epoch_36_update_with_Site_nin-epoch_09.model": "5addbd7942e6f8ebf681843da7aa3502cd5499c36ea650bbe2150f0c70620169",
+     "Site-All-T-epoch_36_update_with_Site_rockefeller-epoch_09.model": "82f7d934b1df7c97da82fbc74a769fae1374b316a0d633f1f2183bd83f05f02e",
+     "Site-All-T-epoch_36_update_with_Site_uwo-epoch_09.model": "c0ccd67b4318b109ff6a414f4c82b3d23731729ceeb0836a754918b17e5afd74",
+     "Site-All-T-epoch_36_update_with_Site_uwo_MP2RAGE-epoch_09.model": "3d5a71a491b15aa8950517afec42401b1622a80a85db7385279c75c0f96863db",
+     "Site-Human-epoch_08.model": "019e979f3014d20c1ace1aa2662e0428f865961a56db5ba0a69f73b12e55664a",
+     "Site_uwmadison_update_epoch_39.model": "79a1d088fa6825fdb97f2af18172eecb504cc3e18c89934f5f067d367233c752"
+    },
+    "n_files": 15,
+    "path": "/home/athshah/bex-grg1/repos/NHP-BrainExtraction/UNet_Model/models"
+   }
+  ],
+  "wrapper_sha256": "5c6d2c7c4a60136503ae11901c97772d649ba7a157c73da89a8473749727446c"
+ },
+ "pigbet": {
+  "container": null,
+  "container_source": "",
+  "env": "envs/pigbet + envs/fsl-fast",
+  "generated": "2026-12-10 04:41",
+  "lockfile": {
+   "path": "locks/pigbet.txt",
+   "sha256": "e11202c5fa7d0a3d7022b99c3ecd88b2c24ed9511d79feb62928b653fc744995"
+  },
+  "version": "PigBET 4a188e6 (smp 0.3.3, efficientnet_pytorch 0.7.1, timm 0.9.2)",
+  "weights": [
+   {
+    "combined_sha256": "f8590457c60249f8590666c716974fce20405e0d7eb3772f18b8e6b715f393b8",
+    "files": {
+     "Unet_efficientnet-b3_ax_state.pth": "e1bc058fb00d0ae076b9ad859fe3a69024d287caf9f32bdd4ba6b567f7f6dd9f",
+     "Unet_efficientnet-b3_cor_state.pth": "01500de590721a284379f60c0817c28cd65fc0e4768b8c6eb0901055ba4204ee",
+     "Unet_efficientnet-b3_sag_state.pth": "96d29037f254995c51d9ad67627ecd5e52bb3034150497d3b37b2ecd8303dc1c"
+    },
+    "n_files": 3,
+    "path": "/home/athshah/bex-grg1/weights/pigbet"
+   }
+  ],
+  "wrapper_sha256": "09a96f3ee2a6e5ce1421733c87c109dcfabd401ccd91bb62163a2b1215309695"
+ },
+ "preemacs": {
+  "container": null,
+  "container_source": "",
+  "env": "envs/bex-tf2 (tensorflow-cpu 2.15.1)",
+  "generated": "2026-12-10 04:41",
+  "lockfile": {
+   "path": "locks/bex-tf2.txt",
+   "sha256": "653f31ae63f05d018590b19b8a83094a505296a706149d183a1e9861fde66661"
+  },
+  "version": "pGarciaS/PREEMACS c57835c monkey_deepbrain graph.pb, threshold 0.5",
+  "weights": [
+   {
+    "bytes": 3649676,
+    "path": "/home/athshah/bex-grg1/repos/PREEMACS/monkey_deepbrain/deepbrain/models/graph.pb",
+    "sha256": "f5b07601c64b6a5bd43b0da3d44da616444586bed0436435f5e9a95dbc18097c"
+   }
+  ],
+  "wrapper_sha256": "4e369dcb167264cdc56c031844935e91ef07e1c18d580de41b0df65fa2b82e3e"
+ },
+ "pumba": {
+  "container": null,
+  "container_source": "",
+  "env": "bex-pumba",
+  "generated": "2026-12-10 04:40",
+  "lockfile": {
+   "path": "locks/bex-pumba.txt",
+   "sha256": "bd6e908acd0230b686b9f54538486e4299e670bba911592d49a0a9d2ffa04e69"
+  },
+  "version": "",
+  "weights": [
+   {
+    "bytes": 23613221,
+    "path": "/home/athshah/bex-grg1/repos/PUMBA/torch_weights.pt",
+    "sha256": "66e3d4a5fef8669c74fe1969f8db186702b653b8b406605efc6d6ab6fa24a552"
+   }
+  ],
+  "wrapper_sha256": "ec84324302e2e40a7592aea6debd1cae291997bea3d67fffc28cab535a0449ec"
+ },
+ "robex": {
+  "container": null,
+  "container_source": "",
+  "env": "ROBEX v1.2 linux64 binary",
+  "generated": "2026-12-10 04:40",
+  "version": "ROBEX 1.2",
+  "weights": [
+   {
+    "bytes": 13014536,
+    "path": "/home/athshah/bex-grg1/bin/ROBEX/ROBEX",
+    "sha256": "369e27248e37e206072c3f9d9bef86e4301c0bea14ad2cc99708fbf1272af9b4"
+   },
+   {
+    "combined_sha256": "154ba4a4c30c9f00f2bc10412e005095788c0c9cf9ad10d66379106406b5160f",
+    "files": {
+     "Mini.nii.gz": "52f7b7b4062cc948f86bb928dc0981f00cf946a30afc675c396d0cb41087e3f9",
+     "atlas.nii.gz": "3168250226babd83625835e8c61277a6eac107d8eedb26631310441b0f82462f",
+     "atlas_mask.nii.gz": "5ae72d8193e1ea725f0789e8df20bc701f504989adbaca75f1bd45a35e6a838a",
+     "atlas_mask_dilated.nii.gz": "e23792b4bef3f48911022d7e8874d5ef8762391c89d8a20714a40ed4a7c2f249",
+     "atlas_mask_eroded.nii.gz": "e22392fe58c981f275911825091ae9f9c616c3c15875d9205946f34700eb92b7"
+    },
+    "n_files": 5,
+    "path": "/home/athshah/bex-grg1/bin/ROBEX/ref_vols"
+   },
+   {
+    "combined_sha256": "efc03c5dc2ff8e4fca527bb8e66ef6349c2d9bacc52572d8cf1c749fb4aa0259",
+    "files": {
+     "256.dat": "bf5e8ffa51a9e748985800c1d3d7f1a2a6ae7435136593ca8d9637e3f87c699c",
+     "EDGES_ir.dat": "64f5cdb8d5b6b6214cfe01ef7d85a80274d79169e32f2157b70882b9cabc7652",
+     "EDGES_jc.dat": "6a6ddf91df1c8144fd51b35ed9d3cf6c8e0a60a6f3ae54e055ddc234664fbb50",
+     "EDGES_pr.dat": "cc5accde2d93220384d644c702430430057d0376422fe477af3b56f21f75f48a",
+     "PHI.dat": "34b9ef13b2416d72863f40550ec6c886fc4306cc60870b1a0f9dab54ae6cfc29",
+     "PHI2.dat": "4aae2bc4a505e3669cba13acad9c93664ee3af3fd64335ea631a7816742e14e5",
+     "T_ir.dat": "ae47b13a64b9ffb06bb9329cfc3de557a5477fceabb6676400394125bbf4b94d",
+     "T_jc.dat": "051896f0bed50cde4057e3ff5c5caf0f9b218db9f52dab1ddabc65fc2e3cb156",
+     "T_pr.dat": "eba8da0a705e046536edae43d28d99d97c87b1d029096afbda8516d074f37c1d",
+     "bestvar.dat": "69b384eca903811bec29c53077cacc5804e2839a355a1982dcb6f2e1dd35a70f",
+     "classwt.dat": "5f07eef034c5a21fedede8ef2f970fefbcc8ea44c02fd970117dacbee5483005",
+     "cutoff.dat": "606e5166986dd9f186277d16e3d18bae3887a944a829487b59fd8672bbb20251",
+     "face.dat": "286e9ed772233602c75928b7c3c21ceda59598278c96d63d402e91ed25c9410d",
+     "lambda.dat": "b7befae3eac92ef9ee989d953325ef4e3f6dd216c94f4f332f0ffaf13b747b81",
+     "lambda2.dat": "4de4fe3a30a829c0bd13c2af7e82a50ab3f947d5b6b10730df47f522b0574b62",
+     "mean_normals.dat": "9bd826c52c9c4ebaeb6fe174c87d401f33f05c9b3781d3d43b9da34162cdc246",
+     "mu.dat": "9ad089cc5cc4d9c509318af466b7c983787caa45121eaabc5c5f783e4160ae26",
+     "ndbigtree.dat": "973273ec487eadd74707a8055d0496ffadd0c9489adf59eee533b19a9310766d",
+     "nodeclass.dat": "eb6ac88848b9bae9eb985b41227713df6ad6535c804bbbf8d6aadd86cddebcce",
+     "nodestatus.dat": "9cc4fef0077c8f51d04fb7cf9250aaf82a539c3a55720bf1c712ff653f4b2ed3",
+     "treemap.dat": "2371c52028089967909d46bf5052ec8e19f47bc1ebb11c79da332ef85ce58165",
+     "xbestsplit.dat": "e65bb253d4f12740e622e4fe54aba7d808d84bca3f7d664d8a11dda6a0589a71"
+    },
+    "n_files": 22,
+    "path": "/home/athshah/bex-grg1/bin/ROBEX/dat"
+   }
+  ],
+  "wrapper_sha256": "585691982e575b0c428522eb222ab014dc7a9e05349a619e3bfff806f9ec7958"
+ },
+ "rs2net": {
+  "container": null,
+  "container_source": "",
+  "env": "envs/bex-rodent-torch",
+  "generated": "2026-12-10 04:41",
+  "lockfile": {
+   "path": "locks/bex-rodent-torch.txt",
+   "sha256": "011b2664d2c85c1dc509cf3085e2b7bf01f3561f16d9758054f669791b9fe854"
+  },
+  "version": "VitoLin21/Rodent-Skull-Stripping 937e778 (nnU-Net + RSSNet)",
+  "weights": [
+   {
+    "bytes": 65689469,
+    "path": "/home/athshah/bex-grg1/weights/rs2net/RS2_pretrained_model.pt",
+    "sha256": "f7fef315d77c8568cd6d19867445ff51587505586c19b273087b65ccf3659371"
+   }
+  ],
+  "wrapper_sha256": "02806043e1fd70108ef5ec97e473679aefa6974833b60cf1ca9dc062ad05b018"
+ },
+ "samson": {
+  "container": null,
+  "container_source": "",
+  "env": "envs/bex-rodent-torch",
+  "generated": "2026-12-10 04:41",
+  "lockfile": {
+   "path": "locks/bex-rodent-torch.txt",
+   "sha256": "011b2664d2c85c1dc509cf3085e2b7bf01f3561f16d9758054f669791b9fe854"
+  },
+  "version": "CanalsLab/SAMson 4cda677 Full-Auto (samson-mri 1.0.0)",
+  "weights": [
+   {
+    "bytes": 2564550879,
+    "path": "/home/athshah/bex-grg1/weights/samson/sam_vit_h_4b8939.pth",
+    "sha256": "a7bf3b02f3ebf1267aba913ff637d9a2d5c33d3173bb679e46d9f338c26f262e"
+   }
+  ],
+  "wrapper_sha256": "af75cc830b43976a3fad0bb9c3b92b154406b7c15e5bcfc86765dcb056171640"
+ },
+ "sherm": {
+  "container": null,
+  "container_source": "",
+  "env": "envs/octave (GNU Octave 10.3) + VLFeat mex + NIfTI_tools",
+  "generated": "2026-12-10 04:41",
+  "lockfile": {
+   "path": "locks/octave.txt",
+   "sha256": "71217397729245c68bb46e68410281c097c9713186ae17de6aca75568d43bb30"
+  },
+  "version": "liu-yikang/SHERM-rodentSkullStrip c44afe8 (unmodified 0.85 gate)",
+  "weights": [
+   {
+    "bytes": 3096,
+    "path": "/home/athshah/bex-grg1/repos/SHERM/rodent_brain_polar_descriptor.mat",
+    "sha256": "382ee7a8a857787f74b526ea53653535d8a9109a708b4455b03a5b143b911aaa"
+   }
+  ],
+  "wrapper_sha256": "e9d779e4f8bed1a247afd349ad117051a09a208831a9163791e7359daeb0e10f"
+ },
+ "spmmouse": {
+  "container": null,
+  "container_source": "",
+  "env": "envs/octave + SPM8 r6313 (Octave mex rebuild)",
+  "generated": "2026-12-10 04:41",
+  "lockfile": {
+   "path": "locks/octave.txt",
+   "sha256": "71217397729245c68bb46e68410281c097c9713186ae17de6aca75568d43bb30"
+  },
+  "version": "SPMMouse (neurospin/spmmouse mirror) mouse-C57 preset",
+  "weights": [
+   {
+    "bytes": 150752,
+    "path": "/home/athshah/bex-grg1/repos/spmmouse/mouse-C57.mat",
+    "sha256": "16b420ce9bf8b6856bcb873c0afa356c31e4275d64b1f79c58570c1b10f14e20"
+   },
+   {
+    "combined_sha256": "922967b8d0a8da24f432f97575f493563909ffdb6134d31188d95cd82ee66563",
+    "files": {
+     "csfr62.nii": "7449415511c65a60fd4587be367853cfc5e06a2aaf0e5c42a4865b5e3c5f78ef",
+     "greyr62.nii": "84e88e81d9964e043d53175f49f87cfd0c105fe36df83398f599296dbd2ab4c5",
+     "whiter62.nii": "cd260a20e3e0824842f9ee776277816434679798ad28858e7b0d7d80721be93d"
+    },
+    "n_files": 3,
+    "path": "/home/athshah/bex-grg1/repos/spmmouse/tpm"
+   }
+  ],
+  "wrapper_sha256": "1230a5eb74665ad95cec5965bbacc168b6a9ae459dbe4cafb0695bc64fca3506"
+ },
+ "synthstrip": {
+  "container": null,
+  "container_source": "",
+  "env": "bex-synthstrip",
+  "generated": "2026-12-10 04:40",
+  "lockfile": {
+   "path": "locks/bex-synthstrip.txt",
+   "sha256": "96cf791d44c47c0844afb4403d90e89e87d02d9c22df83a8991677767eba9c9a"
+  },
+  "version": "nipreps.synthstrip + FreeSurfer synthstrip.1.pt",
+  "weights": [
+   {
+    "bytes": 30851709,
+    "path": "/usr/local/freesurfer/8.1.0/models/synthstrip.1.pt",
+    "sha256": "37417f802196186441aae3e7f385d94f8a98c64a88acaeaa2723af995c653e33"
+   }
+  ],
+  "wrapper_sha256": "705148b1d2882106776aaa35d3ec0d102c0077b7886657da65d93fa47770d48f"
+ }
+}

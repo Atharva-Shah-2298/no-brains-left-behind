@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# editor
+*~
+.#*
+\#*\#
+.vscode/
+.idea/
+
+# python (for future scripts)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# scratch
+*.tmp
+scratch/
+
+# QC review assets (regenerated on scratch, ~400MB)
+qc/overlays/
+qc/pred_masks/
+
+# human benchmark (grg1) — regenerable / large, kept off git
+qc/overlays_human/
+benchmark/results/raw/
+benchmark/results/raw_battery/

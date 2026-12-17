@@ -1,0 +1,332 @@
+\begin{thebibliography}{10}
+\expandafter\ifx\csname url\endcsname\relax
+  \def\url#1{\texttt{#1}}\fi
+\expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
+\providecommand{\bibinfo}[2]{#2}
+\providecommand{\eprint}[2][]{\url{#2}}
+
+\bibitem{smith2002bet}
+\bibinfo{author}{Smith, S.~M.}
+\newblock \bibinfo{title}{Fast robust automated brain extraction}.
+\newblock \emph{\bibinfo{journal}{Human Brain Mapping}}
+  \textbf{\bibinfo{volume}{17}}, \bibinfo{pages}{143--155}
+  (\bibinfo{year}{2002}).
+
+\bibitem{fischl2012freesurfer}
+\bibinfo{author}{Fischl, B.}
+\newblock \bibinfo{title}{{FreeSurfer}}.
+\newblock \emph{\bibinfo{journal}{NeuroImage}} \textbf{\bibinfo{volume}{62}},
+  \bibinfo{pages}{774--781} (\bibinfo{year}{2012}).
+
+\bibitem{klein2009evaluation}
+\bibinfo{author}{Klein, A.} \emph{et~al.}
+\newblock \bibinfo{title}{Evaluation of 14 nonlinear deformation algorithms
+  applied to human brain {MRI} registration}.
+\newblock \emph{\bibinfo{journal}{NeuroImage}} \textbf{\bibinfo{volume}{46}},
+  \bibinfo{pages}{786--802} (\bibinfo{year}{2009}).
+
+\bibitem{segonne2004hwa}
+\bibinfo{author}{S{\'e}gonne, F.} \emph{et~al.}
+\newblock \bibinfo{title}{A hybrid approach to the skull stripping problem in
+  {MRI}}.
+\newblock \emph{\bibinfo{journal}{NeuroImage}} \textbf{\bibinfo{volume}{22}},
+  \bibinfo{pages}{1060--1075} (\bibinfo{year}{2004}).
+
+\bibitem{iglesias2011robex}
+\bibinfo{author}{Iglesias, J.~E.}, \bibinfo{author}{Liu, C.-Y.},
+  \bibinfo{author}{Thompson, P.~M.} \& \bibinfo{author}{Tu, Z.}
+\newblock \bibinfo{title}{Robust brain extraction across datasets and
+  comparison with publicly available methods}.
+\newblock \emph{\bibinfo{journal}{IEEE Transactions on Medical Imaging}}
+  \textbf{\bibinfo{volume}{30}}, \bibinfo{pages}{1617--1634}
+  (\bibinfo{year}{2011}).
+
+\bibitem{isensee2019hdbet}
+\bibinfo{author}{Isensee, F.} \emph{et~al.}
+\newblock \bibinfo{title}{Automated brain extraction of multisequence {MRI}
+  using artificial neural networks}.
+\newblock \emph{\bibinfo{journal}{Human Brain Mapping}}
+  \textbf{\bibinfo{volume}{40}}, \bibinfo{pages}{4952--4964}
+  (\bibinfo{year}{2019}).
+
+\bibitem{hoopes2022synthstrip}
+\bibinfo{author}{Hoopes, A.}, \bibinfo{author}{Mora, J.~S.},
+  \bibinfo{author}{Dalca, A.~V.}, \bibinfo{author}{Fischl, B.} \&
+  \bibinfo{author}{Hoffmann, M.}
+\newblock \bibinfo{title}{{SynthStrip}: skull-stripping for any brain image}.
+\newblock \emph{\bibinfo{journal}{NeuroImage}} \textbf{\bibinfo{volume}{260}},
+  \bibinfo{pages}{119474} (\bibinfo{year}{2022}).
+
+\bibitem{park2025pumba}
+\bibinfo{author}{Park, J.~S.} \emph{et~al.}
+\newblock \bibinfo{title}{{PUMBA}: skull stripping with purely synthetic data}.
+\newblock \emph{\bibinfo{journal}{arXiv preprint arXiv:2505.07159}}
+  (\bibinfo{year}{2025}).
+
+\bibitem{kalavathi2016review}
+\bibinfo{author}{Kalavathi, P.} \& \bibinfo{author}{Prasath, V. B.~S.}
+\newblock \bibinfo{title}{Methods on skull stripping of {MRI} head scan images
+  - a review}.
+\newblock \emph{\bibinfo{journal}{Journal of Digital Imaging}}
+  \textbf{\bibinfo{volume}{29}}, \bibinfo{pages}{365--379}
+  (\bibinfo{year}{2016}).
+
+\bibitem{fatima2020review}
+\bibinfo{author}{Fatima, A.}, \bibinfo{author}{Shahid, A.~R.},
+  \bibinfo{author}{Raza, B.}, \bibinfo{author}{Madni, T.~M.} \&
+  \bibinfo{author}{Janjua, U.~I.}
+\newblock \bibinfo{title}{State-of-the-art traditional to the machine- and
+  deep-learning-based skull stripping techniques, models, and algorithms}.
+\newblock \emph{\bibinfo{journal}{Journal of Digital Imaging}}
+  \textbf{\bibinfo{volume}{33}}, \bibinfo{pages}{1443--1464}
+  (\bibinfo{year}{2020}).
+
+\bibitem{zhong2024nbest}
+\bibinfo{author}{Zhong, T.} \emph{et~al.}
+\newblock \bibinfo{title}{{nBEST}: deep-learning-based non-human primate brain
+  extraction and segmentation toolbox across ages, sites and species}.
+\newblock \emph{\bibinfo{journal}{NeuroImage}} \textbf{\bibinfo{volume}{295}},
+  \bibinfo{pages}{120652} (\bibinfo{year}{2024}).
+
+\bibitem{wang2021nhpbrainextraction}
+\bibinfo{author}{Wang, X.} \emph{et~al.}
+\newblock \bibinfo{title}{{U-Net} model for brain extraction: trained on humans
+  for transfer to non-human primates}.
+\newblock \emph{\bibinfo{journal}{NeuroImage}} \textbf{\bibinfo{volume}{235}},
+  \bibinfo{pages}{118001} (\bibinfo{year}{2021}).
+
+\bibitem{lin2024rs2net}
+\bibinfo{author}{Lin, Y.} \emph{et~al.}
+\newblock \bibinfo{title}{{RS2-Net}: an end-to-end deep learning framework for
+  rodent skull stripping in multi-center brain {MRI}}.
+\newblock \emph{\bibinfo{journal}{NeuroImage}} \textbf{\bibinfo{volume}{298}},
+  \bibinfo{pages}{120769} (\bibinfo{year}{2024}).
+
+\bibitem{hsu2020unet}
+\bibinfo{author}{Hsu, L.-M.} \emph{et~al.}
+\newblock \bibinfo{title}{Automatic skull stripping of rat and mouse brain
+  {MRI} data using {U-Net}}.
+\newblock \emph{\bibinfo{journal}{Frontiers in Neuroscience}}
+  \textbf{\bibinfo{volume}{14}}, \bibinfo{pages}{568614}
+  (\bibinfo{year}{2020}).
+
+\bibitem{li2025pigbet}
+\bibinfo{author}{Li, Z.} \emph{et~al.}
+\newblock \bibinfo{title}{{PigBET}: a {2.5D} deep learning segmentation
+  framework for multimodal and longitudinal domestic pig {MRI} utilizing
+  {ImageNet} pre-trained encoders}.
+\newblock \emph{\bibinfo{journal}{Brain Organoid and Systems Neuroscience
+  Journal}} \textbf{\bibinfo{volume}{3}}, \bibinfo{pages}{180--194}
+  (\bibinfo{year}{2025}).
+
+\bibitem{yu2022ben}
+\bibinfo{author}{Yu, Z.} \emph{et~al.}
+\newblock \bibinfo{title}{{BEN}: a generalizable brain extraction net for
+  multimodal {MRI} data from rodents, nonhuman primates, and humans}.
+\newblock \emph{\bibinfo{journal}{eLife}} \textbf{\bibinfo{volume}{11}},
+  \bibinfo{pages}{e81217} (\bibinfo{year}{2022}).
+
+\bibitem{lohmeier2019atlasbrex}
+\bibinfo{author}{Lohmeier, J.}, \bibinfo{author}{Kaneko, T.},
+  \bibinfo{author}{Hamm, B.}, \bibinfo{author}{Makowski, M.~R.} \&
+  \bibinfo{author}{Okano, H.}
+\newblock \bibinfo{title}{{atlasBREX}: automated template-derived brain
+  extraction in animal {MRI}}.
+\newblock \emph{\bibinfo{journal}{Scientific Reports}}
+  \textbf{\bibinfo{volume}{9}}, \bibinfo{pages}{12219} (\bibinfo{year}{2019}).
+
+\bibitem{jung2021animalwarper}
+\bibinfo{author}{Jung, B.} \emph{et~al.}
+\newblock \bibinfo{title}{A comprehensive macaque {fMRI} pipeline and
+  hierarchical atlas}.
+\newblock \emph{\bibinfo{journal}{NeuroImage}} \textbf{\bibinfo{volume}{235}},
+  \bibinfo{pages}{117997} (\bibinfo{year}{2021}).
+
+\bibitem{fani2025mindgrab}
+\bibinfo{author}{Fani, A.} \emph{et~al.}
+\newblock \bibinfo{title}{{MindGrab} for {BrainChop}: fast and accurate skull
+  stripping for command line and browser}.
+\newblock \emph{\bibinfo{journal}{arXiv preprint arXiv:2506.11860}}
+  (\bibinfo{year}{2025}).
+
+\bibitem{fennema2006review}
+\bibinfo{author}{Fennema-Notestine, C.} \emph{et~al.}
+\newblock \bibinfo{title}{Quantitative evaluation of automated skull-stripping
+  methods applied to contemporary and legacy images: effects of diagnosis, bias
+  correction, and slice location}.
+\newblock \emph{\bibinfo{journal}{Human Brain Mapping}}
+  \textbf{\bibinfo{volume}{27}}, \bibinfo{pages}{99--113}
+  (\bibinfo{year}{2006}).
+
+\bibitem{boesen2004bse}
+\bibinfo{author}{Boesen, K.} \emph{et~al.}
+\newblock \bibinfo{title}{Quantitative comparison of four brain extraction
+  algorithms}.
+\newblock \emph{\bibinfo{journal}{NeuroImage}} \textbf{\bibinfo{volume}{22}},
+  \bibinfo{pages}{1255--1261} (\bibinfo{year}{2004}).
+
+\bibitem{maierhein2018challenges}
+\bibinfo{author}{Maier-Hein, L.} \emph{et~al.}
+\newblock \bibinfo{title}{Why rankings of biomedical image analysis
+  competitions should be interpreted with care}.
+\newblock \emph{\bibinfo{journal}{Nature Communications}}
+  \textbf{\bibinfo{volume}{9}}, \bibinfo{pages}{5217} (\bibinfo{year}{2018}).
+
+\bibitem{taha2015metrics}
+\bibinfo{author}{Taha, A.~A.} \& \bibinfo{author}{Hanbury, A.}
+\newblock \bibinfo{title}{Metrics for evaluating {3D} medical image
+  segmentation: analysis, selection, and tool}.
+\newblock \emph{\bibinfo{journal}{BMC Medical Imaging}}
+  \textbf{\bibinfo{volume}{15}}, \bibinfo{pages}{29} (\bibinfo{year}{2015}).
+
+\bibitem{henschel2020fastsurfer}
+\bibinfo{author}{Henschel, L.} \emph{et~al.}
+\newblock \bibinfo{title}{{FastSurfer} - a fast and accurate deep learning
+  based neuroimaging pipeline}.
+\newblock \emph{\bibinfo{journal}{NeuroImage}} \textbf{\bibinfo{volume}{219}},
+  \bibinfo{pages}{117012} (\bibinfo{year}{2020}).
+
+\bibitem{klein2012mindboggle}
+\bibinfo{author}{Klein, A.} \& \bibinfo{author}{Tourville, J.}
+\newblock \bibinfo{title}{{101} labeled brain images and a consistent human
+  cortical labeling protocol}.
+\newblock \emph{\bibinfo{journal}{Frontiers in Neuroscience}}
+  \textbf{\bibinfo{volume}{6}}, \bibinfo{pages}{171} (\bibinfo{year}{2012}).
+
+\bibitem{avants2008syn}
+\bibinfo{author}{Avants, B.~B.}, \bibinfo{author}{Epstein, C.~L.},
+  \bibinfo{author}{Grossman, M.} \& \bibinfo{author}{Gee, J.~C.}
+\newblock \bibinfo{title}{Symmetric diffeomorphic image registration with
+  cross-correlation: evaluating automated labeling of elderly and
+  neurodegenerative brain}.
+\newblock \emph{\bibinfo{journal}{Medical Image Analysis}}
+  \textbf{\bibinfo{volume}{12}}, \bibinfo{pages}{26--41}
+  (\bibinfo{year}{2008}).
+
+\bibitem{puccio2016nfbs}
+\bibinfo{author}{Puccio, B.}, \bibinfo{author}{Pooley, J.~P.},
+  \bibinfo{author}{Pellman, J.~S.}, \bibinfo{author}{Taverna, E.~C.} \&
+  \bibinfo{author}{Craddock, R.~C.}
+\newblock \bibinfo{title}{The preprocessed {Connectomes} {Project} repository
+  of manually corrected skull-stripped {T1}-weighted anatomical {MRI} data}.
+\newblock \emph{\bibinfo{journal}{GigaScience}} \textbf{\bibinfo{volume}{5}},
+  \bibinfo{pages}{45} (\bibinfo{year}{2016}).
+
+\bibitem{shattuck2008lpba40}
+\bibinfo{author}{Shattuck, D.~W.} \emph{et~al.}
+\newblock \bibinfo{title}{Construction of a {3D} probabilistic atlas of human
+  cortical structures}.
+\newblock \emph{\bibinfo{journal}{NeuroImage}} \textbf{\bibinfo{volume}{39}},
+  \bibinfo{pages}{1064--1080} (\bibinfo{year}{2008}).
+
+\bibitem{souza2018cc359}
+\bibinfo{author}{Souza, R.} \emph{et~al.}
+\newblock \bibinfo{title}{An open, multi-vendor, multi-field-strength brain
+  {MR} dataset and analysis of publicly available skull stripping methods
+  agreement}.
+\newblock \emph{\bibinfo{journal}{NeuroImage}} \textbf{\bibinfo{volume}{170}},
+  \bibinfo{pages}{482--494} (\bibinfo{year}{2018}).
+
+\bibitem{hammers2003atlas}
+\bibinfo{author}{Hammers, A.} \emph{et~al.}
+\newblock \bibinfo{title}{Three-dimensional maximum probability atlas of the
+  human brain, with particular reference to the temporal lobe}.
+\newblock \emph{\bibinfo{journal}{Human Brain Mapping}}
+  \textbf{\bibinfo{volume}{19}}, \bibinfo{pages}{224--247}
+  (\bibinfo{year}{2003}).
+
+\bibitem{makropoulos2018dhcp}
+\bibinfo{author}{Makropoulos, A.} \emph{et~al.}
+\newblock \bibinfo{title}{The developing {Human} {Connectome} {Project}: a
+  minimal processing pipeline for neonatal cortical surface reconstruction}.
+\newblock \emph{\bibinfo{journal}{NeuroImage}} \textbf{\bibinfo{volume}{173}},
+  \bibinfo{pages}{88--112} (\bibinfo{year}{2018}).
+
+\bibitem{milham2018primede}
+\bibinfo{author}{Milham, M.~P.} \emph{et~al.}
+\newblock \bibinfo{title}{An open resource for non-human primate imaging}.
+\newblock \emph{\bibinfo{journal}{Neuron}} \textbf{\bibinfo{volume}{100}},
+  \bibinfo{pages}{61--74} (\bibinfo{year}{2018}).
+
+\bibitem{hata2023na216}
+\bibinfo{author}{Hata, J.} \emph{et~al.}
+\newblock \bibinfo{title}{Multi-modal brain magnetic resonance imaging database
+  covering marmosets with a wide age range}.
+\newblock \emph{\bibinfo{journal}{Scientific Data}}
+  \textbf{\bibinfo{volume}{10}}, \bibinfo{pages}{221} (\bibinfo{year}{2023}).
+
+\bibitem{hsu2021isotropic}
+\bibinfo{author}{Hsu, L.-M.} \emph{et~al.}
+\newblock \bibinfo{title}{{3D} {U-Net} improves automatic brain extraction for
+  isotropic rat brain magnetic resonance imaging data}.
+\newblock \emph{\bibinfo{journal}{Frontiers in Neuroscience}}
+  \textbf{\bibinfo{volume}{15}}, \bibinfo{pages}{801008}
+  (\bibinfo{year}{2021}).
+
+\bibitem{ma2008invivo}
+\bibinfo{author}{Ma, Y.} \emph{et~al.}
+\newblock \bibinfo{title}{In vivo {3D} digital atlas database of the adult
+  {C57BL/6J} mouse brain by magnetic resonance microscopy}.
+\newblock \emph{\bibinfo{journal}{Frontiers in Neuroanatomy}}
+  \textbf{\bibinfo{volume}{2}}, \bibinfo{pages}{1} (\bibinfo{year}{2008}).
+
+\bibitem{larsen2023pigletdata}
+\bibinfo{author}{Larsen, R.~J.} \emph{et~al.}
+\newblock \bibinfo{title}{Piglet brain {MRI} dataset with manual brain masks}.
+\newblock \emph{\bibinfo{journal}{Illinois Data Bank}}  (\bibinfo{year}{2023}).
+
+\bibitem{stanke2023maskrcnn}
+\bibinfo{author}{Stanke, K.~L.} \emph{et~al.}
+\newblock \bibinfo{title}{Automated segmentation of piglet brain {MRI} using
+  {Mask R-CNN}}.
+\newblock \emph{\bibinfo{journal}{PLOS ONE}} \textbf{\bibinfo{volume}{18}},
+  \bibinfo{pages}{e0284951} (\bibinfo{year}{2023}).
+
+\bibitem{ferraris2018rabbit}
+\bibinfo{author}{Ferraris, S.} \emph{et~al.}
+\newblock \bibinfo{title}{Accurate multimodal probabilistic assessment of the
+  ex vivo template-based segmentation of the neonatal rabbit brain}.
+\newblock \emph{\bibinfo{journal}{NeuroImage}} \textbf{\bibinfo{volume}{179}},
+  \bibinfo{pages}{187--198} (\bibinfo{year}{2018}).
+
+\bibitem{czeibert2019caninelabel}
+\bibinfo{author}{Czeibert, K.}, \bibinfo{author}{Andics, A.},
+  \bibinfo{author}{Petneh{\'a}zy, {\"O}.} \& \bibinfo{author}{Kubinyi, E.}
+\newblock \bibinfo{title}{A detailed canine brain label map for neuroimaging
+  analysis}.
+\newblock \emph{\bibinfo{journal}{Biologia Futura}}
+  \textbf{\bibinfo{volume}{70}}, \bibinfo{pages}{112--120}
+  (\bibinfo{year}{2019}).
+
+\bibitem{nikolov2021nsd}
+\bibinfo{author}{Nikolov, S.} \emph{et~al.}
+\newblock \bibinfo{title}{Clinically applicable segmentation of head and neck
+  anatomy for radiotherapy: deep learning algorithm development and validation
+  study}.
+\newblock \emph{\bibinfo{journal}{Journal of Medical Internet Research}}
+  \textbf{\bibinfo{volume}{23}}, \bibinfo{pages}{e26151}
+  (\bibinfo{year}{2021}).
+
+\bibitem{holm1979}
+\bibinfo{author}{Holm, S.}
+\newblock \bibinfo{title}{A simple sequentially rejective multiple test
+  procedure}.
+\newblock \emph{\bibinfo{journal}{Scandinavian Journal of Statistics}}
+  \textbf{\bibinfo{volume}{6}}, \bibinfo{pages}{65--70} (\bibinfo{year}{1979}).
+
+\bibitem{kumar2022timetree}
+\bibinfo{author}{Kumar, S.} \emph{et~al.}
+\newblock \bibinfo{title}{{TimeTree} 5: an expanded resource for species
+  divergence times}.
+\newblock \emph{\bibinfo{journal}{Molecular Biology and Evolution}}
+  \textbf{\bibinfo{volume}{39}}, \bibinfo{pages}{msac174}
+  (\bibinfo{year}{2022}).
+
+\bibitem{fonov2011mni152}
+\bibinfo{author}{Fonov, V.} \emph{et~al.}
+\newblock \bibinfo{title}{Unbiased average age-appropriate atlases for
+  pediatric studies}.
+\newblock \emph{\bibinfo{journal}{NeuroImage}} \textbf{\bibinfo{volume}{54}},
+  \bibinfo{pages}{313--327} (\bibinfo{year}{2011}).
+
+\end{thebibliography}

@@ -1,0 +1,37 @@
+method,extraction_catalog_id,family_override,notes
+fsl_bet,1,,FSL bet -f 0.5
+bet2,2,,FSL bet2 binary
+fs_watershed,5,,mri_watershed (FS 8.1.0)
+robex,8,,
+hdbet,17,,
+deepbet,21,,
+evac,24,,EVAC+ (dipy)
+synthstrip,22,,
+mindgrab,26,,raw alias brainchop
+pumba,32,,
+fastsurfer,19,,
+brainmage,18,,
+antspynet_human,,DL,ANTsXNet human brainExtraction (robust T1/T2); no extraction.csv row -> priors unknown
+deepbrain,20,,
+deepmri,16,,Kleesiek 2016 weights OASIS_ISBR_LPBA40
+nbest,41,,
+nhp,37,,Wang 2021 NHP-BrainExtraction U-Net
+preemacs,36,,CNN stage only
+rs2net,62,,
+camri,53,,rat_brain-2d_unet checkpoint (rat)
+samson,63,,
+bidirectional,S19,,sidneyp/skull-stripper (Pontes-Filho 2021 peer-reviewed row; arXiv row 55 is the rat preprint)
+mbe,56,,Mouse Brain Extractor
+munet,54,,
+ben,40,,
+afni_3dskullstrip,46,,NHP-tuned row (species flags); human row is 3
+fsl_bet4animal,64,,
+aidamri,65,,
+sherm,52,,
+spmmouse,48,,
+ants,15,,antsBrainExtraction
+animalwarper,34,,
+atlasbrex,42,,
+antspynet,58,,ANTsXNet mouse_brain_extraction
+antsxmouse,58,,ANTsXMouseBrainMapping pipeline (N4 + same network)
+pigbet,67,,

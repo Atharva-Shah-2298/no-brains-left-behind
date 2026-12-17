@@ -1,0 +1,37 @@
+method,catalog_id,extraction_method,family,intensity_prior,intensity_verified,shape_prior,shape_verified,pose_orientation_prior,pose_orientation_verified,brain_size_prior,brain_size_verified,contrast_modality_prior,contrast_modality_verified,pose_strength,training_species_text,role,claimed
+afni_3dskullstrip,46,AFNI 3dSkullStrip (NHP-tuned -monkey/-marmoset/-rat),CM,yes,1,yes,1,yes,1,yes,1,unknown,0,2,none (no training),generalist,human;macaque;marmoset;rat
+aidamri,65,AIDAmri,CM,yes,1,yes,1,yes,1,yes,1,yes,1,2,none (no training),specialist,rat;mouse
+animalwarper,34,AFNI @animal_warper,TA,yes,1,yes,1,yes,1,yes,1,yes,1,2,none (no training; template from 31 macaques),specialist,macaque;marmoset;rat
+ants,15,antsBrainExtraction,TA,yes,0,yes,1,yes,1,yes,1,yes,1,2,human,generalist,human;macaque;marmoset;rat;mouse;rabbit;dog
+antspynet,58,ANTsX mouse_brain_extraction (ANTsXNet),DL,no,1,yes,1,yes,0,no,1,yes,1,1,mouse (templates from CAMRI 16 iso + B-spline-synthesised orthogonal 2D set; refined with user 0.08 mm iso data),specialist,mouse
+antspynet_human,,,DL,unknown,1,unknown,1,unknown,1,unknown,1,unknown,1,,,human_baseline,human
+antsxmouse,58,ANTsX mouse_brain_extraction (ANTsXNet),DL,no,1,yes,1,yes,0,no,1,yes,1,1,mouse (templates from CAMRI 16 iso + B-spline-synthesised orthogonal 2D set; refined with user 0.08 mm iso data),specialist,mouse
+atlasbrex,42,atlasBREX,TA,yes,1,yes,1,yes,1,yes,1,yes,1,2,none (no training),specialist,macaque;marmoset;mouse
+ben,40,BEN (Brain Extraction Net),DL,yes,1,yes,1,yes,1,yes,1,yes,1,1,mouse; rat; marmoset; macaque; human,generalist,mouse;rat;marmoset;macaque;human
+bet2,2,FSL BET2/betsurf,CM,yes,1,yes,1,yes,0,unknown,0,yes,1,2,none,human_baseline,human
+bidirectional,S19,U-Net rodent fMRI skull-stripper (Pontes-Filho),DL,unknown,0,yes,1,unknown,0,unknown,0,yes,1,,mouse,specialist,mouse
+brainmage,18,BrainMaGe,DL,unknown,0,yes,1,yes,1,yes,1,yes,1,2,human (adult glioma patients),human_baseline,human
+camri,53,U-Net rat+mouse (Hsu/CAMRI 2D),DL,yes,1,yes,1,yes,1,yes,1,yes,1,1,rat; mouse,specialist,rat
+deepbet,21,deepbet,DL,yes,1,yes,1,yes,1,yes,1,yes,1,1,human,human_baseline,human
+deepbrain,20,deepbrain (iitzco),DL,unknown,0,yes,1,no,1,unknown,0,unknown,0,0,human,human_baseline,human
+deepmri,16,Deep MRI Brain Extraction (Kleesiek 2016),DL,yes,1,yes,1,yes,1,unknown,0,yes,1,2,human,human_baseline,human
+evac,24,EVAC+,DL,yes,1,yes,1,yes,1,yes,1,yes,1,1,human (healthy adults),human_baseline,human
+fastsurfer,19,FastSurfer (FastSurferCNN brain mask),DL,unknown,0,yes,1,yes,1,unknown,0,yes,1,1,human,human_baseline,human
+fs_watershed,5,FreeSurfer mri_watershed/HWA,HY,yes,1,yes,1,yes,0,yes,0,yes,1,2,human (atlas),human_baseline,human
+fsl_bet,1,FSL BET,CM,yes,1,yes,0,no,1,yes,0,no,1,0,none,human_baseline,human
+fsl_bet4animal,64,bet4animal,CM,yes,1,yes,1,yes,1,yes,1,yes,1,2,none (no training),generalist,human;macaque;marmoset;rat;mouse;pig
+hdbet,17,HD-BET,DL,unknown,0,yes,1,yes,1,unknown,0,yes,1,2,"human (adult brain-tumour patients, EORTC-26101)",human_baseline,human
+mbe,56,Mouse Brain Extractor,DL,yes,0,yes,1,yes,1,yes,1,yes,1,1,mouse,specialist,mouse
+mindgrab,26,MindGrab (brainchop --skull-strip / mindgrab model),SYN,yes,1,yes,1,yes,1,yes,1,unknown,1,2,human (adult label maps; synthetic images),human_baseline,human
+munet,54,MU-Net (Multi-Task U-Net),DL,yes,1,yes,1,yes,1,yes,1,yes,1,2,mouse,specialist,mouse
+nbest,41,nBEST,DL,unknown,0,yes,1,unknown,0,unknown,0,unknown,0,,rhesus macaque; cynomolgus macaque; chimpanzee; marmoset; squirrel monkey; other NHP (neonate-elderly),specialist,macaque;marmoset
+nhp,37,NHP-BrainExtraction U-Net (Wang 2021; human->NHP transfer),DL,yes,1,yes,1,yes,1,yes,1,yes,1,2,human; macaque; marmoset (fine-tune 1 scan); pig (fine-tune 3 scans),specialist,macaque;pig
+pigbet,67,PigBET,DL,unknown,0,yes,1,yes,1,unknown,0,unknown,0,2,pig (domestic; longitudinal),specialist,pig
+preemacs,36,PREEMACS,HY,unknown,0,yes,1,yes,1,yes,1,yes,1,1,UNVERIFIED: macaque,specialist,macaque
+pumba,32,PUMBA,SYN,no,1,yes,1,yes,1,yes,1,unknown,1,1,none (synthetic),generalist,human;macaque;marmoset;rat;mouse;pig;rabbit;dog
+robex,8,ROBEX,HY,yes,1,yes,1,yes,0,yes,0,yes,0,2,human,human_baseline,human
+rs2net,62,RS2-Net,DL,unknown,0,yes,1,unknown,0,no,1,unknown,0,,rat; mouse,specialist,rat;mouse
+samson,63,SAMson,FM,unknown,0,yes,1,yes,1,unknown,0,unknown,0,2,UNVERIFIED: none (SAM backbone),specialist,rat;mouse
+sherm,52,SHERM,CM,yes,1,yes,1,yes,1,yes,1,no,1,2,none (no training),specialist,rat;mouse
+spmmouse,48,SPMMouse,TA,yes,1,yes,1,yes,1,yes,1,yes,1,2,mouse (template),specialist,mouse
+synthstrip,22,SynthStrip,SYN,no,1,yes,1,yes,1,yes,1,unknown,1,1,human (adult; infant 0-18 months),human_baseline,human

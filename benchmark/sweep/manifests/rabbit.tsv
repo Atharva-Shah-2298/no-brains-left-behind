@@ -1,0 +1,13 @@
+subject_id	species	dataset	image_path	mask_path	modality	gt_tier	independent	new_in_v2
+spota_1201	rabbit	spota_neonatal	/home/athshah/bex_data/rabbit/spota_neonatal/raw/MultiAtlas/1201/mod/1201_T1.nii.gz	/home/athshah/bex_data/rabbit/spota_neonatal/masks/1201_brainmask.nii.gz	T1w_exvivo	gold	1	
+spota_1203	rabbit	spota_neonatal	/home/athshah/bex_data/rabbit/spota_neonatal/raw/MultiAtlas/1203/mod/1203_T1.nii.gz	/home/athshah/bex_data/rabbit/spota_neonatal/masks/1203_brainmask.nii.gz	T1w_exvivo	gold	1	
+spota_1305	rabbit	spota_neonatal	/home/athshah/bex_data/rabbit/spota_neonatal/raw/MultiAtlas/1305/mod/1305_T1.nii.gz	/home/athshah/bex_data/rabbit/spota_neonatal/masks/1305_brainmask.nii.gz	T1w_exvivo	gold	1	
+spota_1404	rabbit	spota_neonatal	/home/athshah/bex_data/rabbit/spota_neonatal/raw/MultiAtlas/1404/mod/1404_T1.nii.gz	/home/athshah/bex_data/rabbit/spota_neonatal/masks/1404_brainmask.nii.gz	T1w_exvivo	gold	1	
+spota_1507	rabbit	spota_neonatal	/home/athshah/bex_data/rabbit/spota_neonatal/raw/MultiAtlas/1507/mod/1507_T1.nii.gz	/home/athshah/bex_data/rabbit/spota_neonatal/masks/1507_brainmask.nii.gz	T1w_exvivo	gold	1	
+spota_1510	rabbit	spota_neonatal	/home/athshah/bex_data/rabbit/spota_neonatal/raw/MultiAtlas/1510/mod/1510_T1.nii.gz	/home/athshah/bex_data/rabbit/spota_neonatal/masks/1510_brainmask.nii.gz	T1w_exvivo	gold	1	
+spota_1702	rabbit	spota_neonatal	/home/athshah/bex_data/rabbit/spota_neonatal/raw/MultiAtlas/1702/mod/1702_T1.nii.gz	/home/athshah/bex_data/rabbit/spota_neonatal/masks/1702_brainmask.nii.gz	T1w_exvivo	gold	1	
+spota_1805	rabbit	spota_neonatal	/home/athshah/bex_data/rabbit/spota_neonatal/raw/MultiAtlas/1805/mod/1805_T1.nii.gz	/home/athshah/bex_data/rabbit/spota_neonatal/masks/1805_brainmask.nii.gz	T1w_exvivo	gold	1	
+spota_2002	rabbit	spota_neonatal	/home/athshah/bex_data/rabbit/spota_neonatal/raw/MultiAtlas/2002/mod/2002_T1.nii.gz	/home/athshah/bex_data/rabbit/spota_neonatal/masks/2002_brainmask.nii.gz	T1w_exvivo	gold	1	
+spota_2502	rabbit	spota_neonatal	/home/athshah/bex_data/rabbit/spota_neonatal/raw/MultiAtlas/2502/mod/2502_T1.nii.gz	/home/athshah/bex_data/rabbit/spota_neonatal/masks/2502_brainmask.nii.gz	T1w_exvivo	gold	1	
+spota_3301	rabbit	spota_neonatal	/home/athshah/bex_data/rabbit/spota_neonatal/raw/MultiAtlas/3301/mod/3301_T1.nii.gz	/home/athshah/bex_data/rabbit/spota_neonatal/masks/3301_brainmask.nii.gz	T1w_exvivo	gold	1	
+spota_3404	rabbit	spota_neonatal	/home/athshah/bex_data/rabbit/spota_neonatal/raw/MultiAtlas/3404/mod/3404_T1.nii.gz	/home/athshah/bex_data/rabbit/spota_neonatal/masks/3404_brainmask.nii.gz	T1w_exvivo	gold	1	

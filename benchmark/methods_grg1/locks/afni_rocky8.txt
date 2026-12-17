@@ -1,0 +1,5 @@
+# AFNI binaries (run_afni_3dskullstrip.sh): ~/bex-grg1/bin/afni_rocky8/linux_rocky_8 from https://afni.nimh.nih.gov/pub/dist/tgz/linux_rocky_8.tgz
+# version: AFNI_26.3.16 ; tgz sha256 213b44874e36bffcd2384dfdd1dffacbcbd1e0fe28c369aa485e4bff886112da
+# extra libs (dpkg -x into ~/bex-grg1/bin/afni_libs) from Ubuntu 22.04 jammy:
+# 30361e98ed5c6fc94cf92c04adde9bc8d442181e0343a54c48427d8b6340ecd5  libglw1-mesa_8.0.0-1.1build1_amd64.deb
+# 27f30a03c62c77622ed1a231b29163c58fc329202b83e550b7f11293c558eec2  libxm4_2.3.8-3_amd64.deb

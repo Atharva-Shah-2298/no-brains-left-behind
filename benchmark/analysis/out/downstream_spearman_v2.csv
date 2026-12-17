@@ -1,0 +1,10 @@
+dataset,domain,predictor,outcome,n_pairs,n_methods,spearman_rho,spearman_p
+Mindboggle101,all,mask_dice,delta_label_dice_vs_gt,1804,30,0.686875,4.78999e-252
+Mindboggle101,all,mask_nhd95,delta_label_dice_vs_gt,1804,30,-0.550764,1.24127e-143
+Mindboggle101,all,vol_err_pct,delta_label_dice_vs_gt,1825,30,-0.534502,2.28757e-135
+Mindboggle101,in_domain,mask_dice,delta_label_dice_vs_gt,1700,17,0.667377,1.27769e-219
+Mindboggle101,in_domain,mask_nhd95,delta_label_dice_vs_gt,1700,17,-0.519783,2.77657e-118
+Mindboggle101,in_domain,vol_err_pct,delta_label_dice_vs_gt,1700,17,-0.482601,6.91919e-100
+Mindboggle101,out_of_domain,mask_dice,delta_label_dice_vs_gt,104,13,0.859938,1.47025e-31
+Mindboggle101,out_of_domain,mask_nhd95,delta_label_dice_vs_gt,104,13,-0.541894,2.83895e-09
+Mindboggle101,out_of_domain,vol_err_pct,delta_label_dice_vs_gt,125,13,-0.656714,9.13794e-17

@@ -1,0 +1,8 @@
+latex/*.aux
+latex/*.log
+latex/*.fls
+latex/*.fdb_latexmk
+latex/*.blg
+latex/*.out
+manuscript_overleaf.zip
+manuscript_arxiv.zip

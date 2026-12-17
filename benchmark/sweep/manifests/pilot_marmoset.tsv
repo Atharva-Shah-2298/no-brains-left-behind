@@ -1,0 +1,3 @@
+subject_id	species	dataset	image_path	mask_path	modality	gt_tier	independent	new_in_v2
+sub-202	marmoset	na216	/home/athshah/bex_data/marmoset/na216/raw/i_T1WI/T1WI_202.nii.gz	/home/athshah/bex_data/marmoset/na216/raw/mask/mask_202.nii.gz	T1w	survey	1	
+sub-202	marmoset	na216_T2w	/home/athshah/bex_data/marmoset/na216/raw/i_T2WI/T2WI_202.nii.gz	/home/athshah/bex_data/marmoset/na216/raw/mask/mask_202.nii.gz	T2w	survey	1	

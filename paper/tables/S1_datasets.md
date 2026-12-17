@@ -1,0 +1,32 @@
+| Species | Dataset | Modality | GT tier | GT convention | Scored scans |
+|---|---|---|---|---|---|
+| dog | czeibert2019_labelmap | T1w | silver | label_union_envelope | 1 |
+| dog | vienna_aon2024 | T1w | gold | brain | 28 |
+| dog | vienna_boch2023 | T1w | gold | brain | 11 |
+| human | CC359 | T1w | silver | brain | 359 |
+| human | Hammersmith_n30r95 | T1w | silver | brain | 30 |
+| human | IBSR_v2 | T1w | gold | brain | 18 |
+| human | LPBA40 | T1w | gold | brain | 40 |
+| human | MRBrainS18 | T1w | gold | icv_union_of_labels | 7 |
+| human | Mindboggle101 | T1w | silver | brain_rederived_dilated | 100 |
+| human | NFBS | T1w | gold | brain | 125 |
+| human | SynthStrip | DWI | gold | brain | 32 |
+| human | SynthStrip | EPI | gold | brain | 43 |
+| human | SynthStrip | FLAIR | gold | brain | 17 |
+| human | SynthStrip | MRA | gold | brain | 50 |
+| human | SynthStrip | PDw | gold | brain | 82 |
+| human | SynthStrip | T1w | gold | brain | 201 |
+| human | SynthStrip | T2w | gold | brain | 125 |
+| human | SynthStrip | qT1 | gold | brain | 32 |
+| human | TCGA | T1w | silver | brain | 132 |
+| human | dHCP_neonatal | T2w | silver | brain | 40 |
+| macaque | bordeaux24 | T1w | silver | brain | 9 |
+| macaque | primede | T1w | silver | brain | 133 |
+| macaque | uncw | T1w | gold | brain | 161 |
+| marmoset | na216 | T1w | silver | marmoset_pseudogt | 19 |
+| marmoset | na216_T2w | T2w | silver | marmoset_pseudogt | 19 |
+| mouse | camri_ds002868 | T2w_RARE | gold | brain | 16 |
+| mouse | neat_c57bl | T2star_invivo_MRM | gold | brain | 10 |
+| pig | larsen_idb5784165 | T1w | gold | brain | 32 |
+| rabbit | spota_neonatal | T1w_exvivo | gold | label_union_fissure_open | 12 |
+| rat | camri_ds002870 | T2w_RARE | gold | brain | 131 |

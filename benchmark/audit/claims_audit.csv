@@ -1,0 +1,289 @@
+method,species,claim_level,quote,source,note
+afni_3dskullstrip,dog,none,,,
+afni_3dskullstrip,human,stated,"Vanilla mode, should work for most datasets.","AFNI 3dSkullStrip -help, https://afni.nimh.nih.gov/pub/dist/doc/program_help/3dSkullStrip.html ('Common examples of usage'); also '-spatnorm_dxyz… For human brains, use DXYZ of 1.0'","Default mode is human; help says 'I ran the program with the default parameters on 200+ datasets… results were quite good' (informal, no metric). Local ~/abin absent on grg1; used online help."
+afni_3dskullstrip,macaque,species_mode,-monkey: the brain of a monkey.,"AFNI 3dSkullStrip -help, https://afni.nimh.nih.gov/pub/dist/doc/program_help/3dSkullStrip.html (Optional Parameters)",Generic 'monkey' flag; macaque not named explicitly.
+afni_3dskullstrip,marmoset,species_mode,-marmoset: the brain of a marmoset. this one was tested on one dataset and may not work with non default options. Check your results!,"AFNI 3dSkullStrip -help, https://afni.nimh.nih.gov/pub/dist/doc/program_help/3dSkullStrip.html (Optional Parameters)",Explicit caveat: tested on one dataset.
+afni_3dskullstrip,mouse,none,,,No mouse flag.
+afni_3dskullstrip,pig,none,,,
+afni_3dskullstrip,rabbit,none,,,
+afni_3dskullstrip,rat,species_mode,"-rat: the brain of a rat. By default, no_touchup is used with the rat.","AFNI 3dSkullStrip -help, https://afni.nimh.nih.gov/pub/dist/doc/program_help/3dSkullStrip.html (Optional Parameters)",
+aidamri,dog,none,,,
+aidamri,human,none,,,
+aidamri,macaque,none,,,
+aidamri,marmoset,none,,,
+aidamri,mouse,stated,AIDAmri runs the FMRIB Software Library (FSL) tool BET with the options -r set to the brain radius in mm and -R for an “robust” iterative estimation of the brain center.,"Pallast et al. 2019 Front Neuroinform 13:42 doi:10.3389/fninf.2019.00042, Methods ""Bias-Field Correction and Brain Extraction""","Pipeline is for mouse (title; README.md L10). No Dice/Jaccard for the brain-extraction step found in the paper; README L29 generic ""validated with different MRI datasets""."
+aidamri,pig,none,,,
+aidamri,rabbit,none,,,
+aidamri,rat,species_mode,"`rat` – a dedicated branch for rat MRI data, including modified atlas and template versions optimized for rat brain imaging and analysis. Note: that this branch is based on AIDAmri version 2.",~/bex-grg1/repos/AIDAmri/README.md L64 (https://github.com/Aswendt-Lab/AIDAmri),Rat support only via separate `rat` branch (AIDAmri v2); paper is mouse-only. Main branch = mice (README L61).
+animalwarper,dog,generic,"Here we introduce @animal_warper, a new AFNI program for alignment of one animal’s MRI with another MRI, typically a species-specific template","Jung et al. 2021 NeuroImage 235:117997 doi:10.1016/j.neuroimage.2021.117997 (PMC9272767), Introduction/@animal_warper section","Help also: 'templates and atlases in the animal kingdon (such as NMT, CHARM and SARM)' - all macaque"
+animalwarper,human,none,,,
+animalwarper,macaque,species_mode,-input  macaque1+orig  -base   ../NMT.nii.gz … + See the MACAQUE_DEMO_* demos for examples in using the program,AFNI @animal_warper -help (https://afni.nimh.nih.gov/pub/dist/doc/htmldoc/programs/alpha/@animal_warper_sphx.html) (examples section; -feature_size; MACAQUE_DEMO),"Jung et al. 2021 shows skull-stripping QC on macaques visually only (Fig. 7), no Dice; ~/abin/@animal_warper not present on grg1, cited online help"
+animalwarper,marmoset,generic,"Here we introduce @animal_warper, a new AFNI program for alignment of one animal’s MRI with another MRI, typically a species-specific template","Jung et al. 2021 NeuroImage 235:117997 doi:10.1016/j.neuroimage.2021.117997 (PMC9272767), Introduction/@animal_warper section","Help also: 'templates and atlases in the animal kingdon (such as NMT, CHARM and SARM)' - all macaque"
+animalwarper,mouse,species_mode,"-feature_size mm    :set size in mm for affine alignment. Use about 0.1 for mouse, 0.5 for macaque or rat. (def: 0.5)","AFNI @animal_warper -help (https://afni.nimh.nih.gov/pub/dist/doc/htmldoc/programs/alpha/@animal_warper_sphx.html), -feature_size option",Only a parameter hint; no mouse template/example named
+animalwarper,pig,generic,"Here we introduce @animal_warper, a new AFNI program for alignment of one animal’s MRI with another MRI, typically a species-specific template","Jung et al. 2021 NeuroImage 235:117997 doi:10.1016/j.neuroimage.2021.117997 (PMC9272767), Introduction/@animal_warper section","Help also: 'templates and atlases in the animal kingdon (such as NMT, CHARM and SARM)' - all macaque"
+animalwarper,rabbit,generic,"Here we introduce @animal_warper, a new AFNI program for alignment of one animal’s MRI with another MRI, typically a species-specific template","Jung et al. 2021 NeuroImage 235:117997 doi:10.1016/j.neuroimage.2021.117997 (PMC9272767), Introduction/@animal_warper section","Help also: 'templates and atlases in the animal kingdon (such as NMT, CHARM and SARM)' - all macaque"
+animalwarper,rat,species_mode,"-feature_size mm    :set size in mm for affine alignment. Use about 0.1 for mouse, 0.5 for macaque or rat. (def: 0.5)","AFNI @animal_warper -help (https://afni.nimh.nih.gov/pub/dist/doc/htmldoc/programs/alpha/@animal_warper_sphx.html), -feature_size option",Only a parameter hint; no rat template/example named
+ants,dog,generic,`basename $0` performs template-based brain extraction.,"antsBrainExtraction.sh usage text (bex-ants env, ~/miniconda3/envs/bex-ants/bin/antsBrainExtraction.sh L101)",Template-agnostic; no ANTs source found naming this species. Published third-party templates do not constitute an ANTs claim.
+ants,human,stated,The default does not search left-right translations because the brain is usually well-centered along this dimension in human images.,"antsBrainExtraction.sh usage text (bex-ants env, ~/miniconda3/envs/bex-ants/bin/antsBrainExtraction.sh L162-165); Tustison et al. 2014 NeuroImage 99:166-179 (human cohorts)","Defaults tuned for human; Tustison 2014 full text not re-checked for a brain-extraction Dice, so not upgraded to validated."
+ants,macaque,generic,`basename $0` performs template-based brain extraction.,"antsBrainExtraction.sh usage text (bex-ants env, ~/miniconda3/envs/bex-ants/bin/antsBrainExtraction.sh L101)",Template-agnostic; no ANTs source found naming this species. Published third-party templates do not constitute an ANTs claim.
+ants,marmoset,generic,`basename $0` performs template-based brain extraction.,"antsBrainExtraction.sh usage text (bex-ants env, ~/miniconda3/envs/bex-ants/bin/antsBrainExtraction.sh L101)",Template-agnostic; no ANTs source found naming this species. Published third-party templates do not constitute an ANTs claim.
+ants,mouse,generic,`basename $0` performs template-based brain extraction.,"antsBrainExtraction.sh usage text (bex-ants env, ~/miniconda3/envs/bex-ants/bin/antsBrainExtraction.sh L101)",Template-agnostic; no ANTs source found naming this species. Published third-party templates do not constitute an ANTs claim.
+ants,pig,generic,`basename $0` performs template-based brain extraction.,"antsBrainExtraction.sh usage text (bex-ants env, ~/miniconda3/envs/bex-ants/bin/antsBrainExtraction.sh L101)",Template-agnostic; no ANTs source found naming this species. Published third-party templates do not constitute an ANTs claim.
+ants,rabbit,generic,`basename $0` performs template-based brain extraction.,"antsBrainExtraction.sh usage text (bex-ants env, ~/miniconda3/envs/bex-ants/bin/antsBrainExtraction.sh L101)",Template-agnostic; no ANTs source found naming this species. Published third-party templates do not constitute an ANTs claim.
+ants,rat,generic,`basename $0` performs template-based brain extraction.,"antsBrainExtraction.sh usage text (bex-ants env, ~/miniconda3/envs/bex-ants/bin/antsBrainExtraction.sh L101)",Template-agnostic; no ANTs source found naming this species. Published third-party templates do not constitute an ANTs claim.
+antspynet,dog,none,,,
+antspynet,human,none,,,
+antspynet,macaque,none,,,
+antspynet,marmoset,none,,,
+antspynet,mouse,validated,Figure 8 summarizes the whole-brain overlap between manually segmented reference masks and the predicted segmentations for all 84 images in the evaluation cohort. The proposed network demonstrates excellent performance in brain extraction across a wide age range.,"Tustison et al. 2025 ""The ANTsX ecosystem for mapping the mouse brain"", Nat Commun 16:11548, doi:10.1038/s41467-025-66741-5, Results (mouse brain extraction), Fig. 8","Evaluated on independent 84-image C57Bl/6 9.4T dataset (Rahman et al.). Trained on CAMRI and other mouse T2 templates. Same paper for both registry keys; ANTsPyNet call antspynet.mouse_brain_extraction(modality=""t2"") (ANTsXMouseBrainMapping README)."
+antspynet,pig,none,,,
+antspynet,rabbit,none,,,
+antspynet,rat,none,,,
+antspynet_human,dog,none,,,
+antspynet_human,human,stated,One such comprehensive application is a deep learning analog for generating cortical thickness data from structural T1-weighted brain MRI,"Tustison et al. 2021 Sci Rep 11:9068, doi:10.1038/s41598-021-87564-6, Abstract; antspynet/utilities/brain_extraction.py docstring (""t1"": T1-weighted MRI---ANTs-trained; ""t1infant"")","Only the abstract and docstring were checked; no Dice for brain extraction was confirmed. The human species is implied by the ""infant"" modalities, but the word ""human"" does not appear in the quote. ANTsPyNet ships a separate mouse_brain_extraction function, which is outside the T1 human mode and not counted here."
+antspynet_human,macaque,none,,,
+antspynet_human,marmoset,none,,,
+antspynet_human,mouse,none,,,
+antspynet_human,pig,none,,,
+antspynet_human,rabbit,none,,,
+antspynet_human,rat,none,,,
+antsxmouse,dog,none,,,
+antsxmouse,human,none,,,
+antsxmouse,macaque,none,,,
+antsxmouse,marmoset,none,,,
+antsxmouse,mouse,validated,Figure 8 summarizes the whole-brain overlap between manually segmented reference masks and the predicted segmentations for all 84 images in the evaluation cohort. The proposed network demonstrates excellent performance in brain extraction across a wide age range.,"Tustison et al. 2025 ""The ANTsX ecosystem for mapping the mouse brain"", Nat Commun 16:11548, doi:10.1038/s41467-025-66741-5, Results (mouse brain extraction), Fig. 8","Evaluated on independent 84-image C57Bl/6 9.4T dataset (Rahman et al.). Trained on CAMRI and other mouse T2 templates. Same paper for both registry keys; ANTsPyNet call antspynet.mouse_brain_extraction(modality=""t2"") (ANTsXMouseBrainMapping README)."
+antsxmouse,pig,none,,,
+antsxmouse,rabbit,none,,,
+antsxmouse,rat,none,,,
+atlasbrex,dog,generic,"We proposed a generic template-derived approach for (semi-) automated brain extraction in animal MRI studies and evaluated our implementation with different animal models (macaque, marmoset, rodent)","Lohmeier et al. 2019 Sci Rep 9:12219 doi:10.1038/s41598-019-48489-3, Abstract",Template-derived; works with any species given a template
+atlasbrex,human,none,,,
+atlasbrex,macaque,validated,"For quantitative evaluation, image datasets from infant (n = 8, 0.5–1 months, T1/T2) and juvenile (n = 8, 24–36 months, T1/T2) rhesus macaques, juvenile marmosets (n = 6, 6–12 months, T1), adult marmosets (n = 5, T2) and adult mice (n = 6, T2) were used.","Lohmeier et al. 2019 Sci Rep 9:12219 doi:10.1038/s41598-019-48489-3, Methods 'Evaluation of atlasBREX'; Results 'Evaluation with infant and juvenile rhesus macaques' (Jaccard)",Repo ships rhesus_infant/juvenile T1w/T2w templates (~/bex-grg1/repos/atlasBREX/templates)
+atlasbrex,marmoset,validated,"For quantitative evaluation, image datasets from infant (n = 8, 0.5–1 months, T1/T2) and juvenile (n = 8, 24–36 months, T1/T2) rhesus macaques, juvenile marmosets (n = 6, 6–12 months, T1), adult marmosets (n = 5, T2) and adult mice (n = 6, T2) were used.","Lohmeier et al. 2019 Sci Rep 9:12219 doi:10.1038/s41598-019-48489-3, Results 'Evaluation with juvenile and adult marmosets'","Repo ships marmoset_adult_T2w, marmoset_infant_T1w templates"
+atlasbrex,mouse,validated,"For quantitative evaluation, image datasets from infant (n = 8, 0.5–1 months, T1/T2) and juvenile (n = 8, 24–36 months, T1/T2) rhesus macaques, juvenile marmosets (n = 6, 6–12 months, T1), adult marmosets (n = 5, T2) and adult mice (n = 6, T2) were used.","Lohmeier et al. 2019 Sci Rep 9:12219 doi:10.1038/s41598-019-48489-3, Results 'Evaluation with adult mice'",Repo ships mouse_T2w template
+atlasbrex,pig,generic,"We proposed a generic template-derived approach for (semi-) automated brain extraction in animal MRI studies and evaluated our implementation with different animal models (macaque, marmoset, rodent)","Lohmeier et al. 2019 Sci Rep 9:12219 doi:10.1038/s41598-019-48489-3, Abstract",Template-derived; works with any species given a template
+atlasbrex,rabbit,generic,"We proposed a generic template-derived approach for (semi-) automated brain extraction in animal MRI studies and evaluated our implementation with different animal models (macaque, marmoset, rodent)","Lohmeier et al. 2019 Sci Rep 9:12219 doi:10.1038/s41598-019-48489-3, Abstract",Template-derived; works with any species given a template
+atlasbrex,rat,generic,"We proposed a generic template-derived approach for (semi-) automated brain extraction in animal MRI studies and evaluated our implementation with different animal models (macaque, marmoset, rodent)","Lohmeier et al. 2019 Sci Rep 9:12219 doi:10.1038/s41598-019-48489-3, Abstract",Rat appears only as an example image in Fig. 1 (challenges); 'rodent' evaluation was mice only
+ben,dog,generic,BEN outperforms traditional SOTA methods and advantageously adapts to datasets from diverse domains across multiple species,repo BEN/README.md L62,Generic 'multiple species'; no paper evaluation and no checkpoint for this species.
+ben,human,validated,"We have evaluated BEN on 18 independent datasets, including 783 rodent MRI scans, 246 nonhuman primate MRI scans, and 4601 human MRI scans, covering five species, four modalities, and six MR scanners…","Yu et al. 2022 eLife 11:e81217, doi:10.7554/eLife.81217 (PMC9937657) Abstract; Fig. 4 (Dice vs toolboxes); repo BEN/dataset_release/README.md L21-22,49-56",Checkpoints Human-T1WI-3T/ABCD/UKB/ZIB/HCP(baby).
+ben,macaque,validated,"We have evaluated BEN on 18 independent datasets, including 783 rodent MRI scans, 246 nonhuman primate MRI scans, and 4601 human MRI scans, covering five species, four modalities, and six MR scanners…","Yu et al. 2022 eLife 11:e81217, doi:10.7554/eLife.81217 (PMC9937657) Abstract; Fig. 3-4; repo BEN/dataset_release/README.md L19-20,49-54","Five species = mouse, rat, marmoset, macaque, human (PRIME-DE macaque). Checkpoints Macaque-T1WI-4.7T/3T/1.5T."
+ben,marmoset,validated,"We have evaluated BEN on 18 independent datasets, including 783 rodent MRI scans, 246 nonhuman primate MRI scans, and 4601 human MRI scans, covering five species, four modalities, and six MR scanners…","Yu et al. 2022 eLife 11:e81217, doi:10.7554/eLife.81217 (PMC9937657) Abstract; Fig. 3-4; repo BEN/dataset_release/README.md L49-52","Checkpoints Marmoset-T2WI-9.4T, Marmoset-EPI-9.4T."
+ben,mouse,validated,"We have evaluated BEN on 18 independent datasets, including 783 rodent MRI scans, 246 nonhuman primate MRI scans, and 4601 human MRI scans, covering five species, four modalities, and six MR scanners…","Yu et al. 2022 eLife 11:e81217, doi:10.7554/eLife.81217 (PMC9937657) Abstract; Figs. 2-4; repo BEN/dataset_release/README.md L16,49-56; BEN/README.md L204","Source/main species; checkpoints Mouse-T2WI-11.7T/9.4T/7T, EPI-11.7T/9.4T, SWI-11.7T; README also reports ex-vivo mouse."
+ben,pig,generic,BEN outperforms traditional SOTA methods and advantageously adapts to datasets from diverse domains across multiple species,repo BEN/README.md L62,Generic 'multiple species'; no paper evaluation and no checkpoint for this species.
+ben,rabbit,generic,BEN outperforms traditional SOTA methods and advantageously adapts to datasets from diverse domains across multiple species,repo BEN/README.md L62,Generic 'multiple species'; no paper evaluation and no checkpoint for this species.
+ben,rat,validated,"We have evaluated BEN on 18 independent datasets, including 783 rodent MRI scans, 246 nonhuman primate MRI scans, and 4601 human MRI scans, covering five species, four modalities, and six MR scanners…","Yu et al. 2022 eLife 11:e81217, doi:10.7554/eLife.81217 (PMC9937657) Abstract; Fig. 3-4; repo BEN/README.md L178 ('Species: Mouse -> Rat'); dataset_release/README.md L17-18,49-55","Checkpoints Rat-T2WI-11.7T/9.4T/7T, Rat-EPI-9.4T."
+bet2,dog,none,,,
+bet2,human,stated,"M. Jenkinson, M. Pechaud, and S. Smith. BET2: MR-based estimation of brain, skull and scalp surfaces. In Eleventh Annual Meeting of the Organization for Human Brain Mapping, 2005","FSL BET docs, References section, https://fsl.fmrib.ox.ac.uk/fsl/docs/structural/bet.html","The OHBM 2005 abstract full text was not accessible. The docs (""bet2 - the main brain extraction program"") cover only human use; species claims for animals sit with bet4animal, which is separate."
+bet2,macaque,none,,,
+bet2,marmoset,none,,,
+bet2,mouse,none,,,
+bet2,pig,none,,,
+bet2,rabbit,none,,,
+bet2,rat,none,,,
+bidirectional,dog,none,,,
+bidirectional,human,none,,,
+bidirectional,macaque,none,,,
+bidirectional,marmoset,none,,,
+bidirectional,mouse,stated,Segmentation of mouse brain fMRI,~/bex-grg1/repos/skull-stripper/README.md L2,"Surprise: README says mouse but the paper trained/evaluated only on rats; paper title says ""rodents"". No mouse evaluation."
+bidirectional,pig,none,,,
+bidirectional,rabbit,none,,,
+bidirectional,rat,validated,62 fMRI datasets from 31 McGill-R-thy-App rats were acquired on a 7T Biospec 70/30 (Bruker BioSpin) preclin- ical scanner,"Pontes-Filho et al., arXiv:1912.01359 v2 (published as conference paper 2021/2022), Sec. III.A and Table I","Table I reports accuracy, F1 (=Dice), precision 98.5%, recall 98.3% on rat validation set."
+brainmage,dog,none,,,
+brainmage,human,validated,"We identified a large retrospective multi-institutional dataset of n=3340 mpMRI brain tumor scans, with manually-inspected and approved gold-standard segmentations","Thakur et al. 2020 NeuroImage 220:117081, doi:10.1016/j.neuroimage.2020.117081, Abstract (PMC7597856)",Human glioma patients only.
+brainmage,macaque,none,,,
+brainmage,marmoset,none,,,
+brainmage,mouse,none,,,
+brainmage,pig,none,,,
+brainmage,rabbit,none,,,
+brainmage,rat,none,,,
+camri,dog,none,,,
+camri,human,none,,,
+camri,macaque,none,,,
+camri,marmoset,none,,,
+camri,mouse,validated,our approach achieved superior averaged Dice similarity coefficient to ground truth T2-weighted rapid acquisition with relaxation enhancement and T2∗-weighted echo planar imaging data in both rats and mice,"Hsu et al. 2020 Front Neurosci 14:568614, doi:10.3389/fnins.2020.568614 (PMC7575753), Abstract","Mouse claim comes from Hsu 2020 only; Hsu 2021 3D U-Net is rat-only. Repo README.md L5 says only ""rodent""."
+camri,pig,none,,,
+camri,rabbit,none,,,
+camri,rat,validated,our approach achieved superior averaged Dice similarity coefficient to ground truth T2-weighted rapid acquisition with relaxation enhancement and T2∗-weighted echo planar imaging data in both rats and mice,"Hsu et al. 2020 Front Neurosci 14:568614, doi:10.3389/fnins.2020.568614 (PMC7575753), Abstract","Also Hsu et al. 2021 Front Neurosci 15:801008 (3D U-Net, isotropic rat data only) reports Dice on rat."
+deepbet,dog,none,,,
+deepbet,human,validated,deepbet sets a novel state-of-the-art performance during cross-dataset validation with a median Dice score (DSC) of 99.0 on unseen datasets,"Fisch et al. 2024 Comput Biol Med, doi:10.1016/j.compbiomed.2024.108845, Abstract (Results)",Trained and tested on 7837 human T1w images from 191 OpenNeuro datasets. No animal data.
+deepbet,macaque,none,,,
+deepbet,marmoset,none,,,
+deepbet,mouse,none,,,
+deepbet,pig,none,,,
+deepbet,rabbit,none,,,
+deepbet,rat,none,,,
+deepbrain,dog,none,,,
+deepbrain,human,validated,"`Extractor` achieves state-of-the art accuracy > **0.97 Dice metric** on the test set that is compound with a subset of entries from the [CC359 dataset]…, [NFBS dataset]… and [ADNI dataset]",deepbrain README.md line 40 (github.com/iitzco/deepbrain),"There is no paper. The test sets are human (CC359, NFBS, ADNI)."
+deepbrain,macaque,none,,,
+deepbrain,marmoset,none,,,
+deepbrain,mouse,none,,,
+deepbrain,pig,none,,,
+deepbrain,rabbit,none,,,
+deepbrain,rat,none,,,
+deepmri,dog,none,,,
+deepmri,human,validated,"demonstrated on a challenging clinical data set containing brain tumors (N=53), where our approach significantly outperforms six commonly used tools with a mean Dice score of 95.19","Kleesiek et al. 2016 NeuroImage 129:460-469, doi:10.1016/j.neuroimage.2016.01.024, Abstract","Also evaluated on IBSR, LPBA40 and OASIS (human). No animal data."
+deepmri,macaque,none,,,
+deepmri,marmoset,none,,,
+deepmri,mouse,none,,,
+deepmri,pig,none,,,
+deepmri,rabbit,none,,,
+deepmri,rat,none,,,
+evac,dog,none,,,
+evac,human,validated,…it is not a simple segmentation problem due to the complex structure of the brain and human head. … EVAC+ achieves a high and stable Dice Coefficient and Jaccard Index along with a desirable lower surface distance.,"Park, Fadnavis, Garyfallidis 2024 Commun Med 4:29, doi:10.1038/s43856-024-00452-8; arXiv:2206.02837 Abstract",Quote taken from the arXiv abstract. Evaluation uses human data only.
+evac,macaque,none,,,
+evac,marmoset,none,,,
+evac,mouse,none,,,
+evac,pig,none,,,
+evac,rabbit,none,,,
+evac,rat,none,,,
+fastsurfer,dog,none,,,
+fastsurfer,human,stated,we propose a fast and accurate deep learning based neuroimaging pipeline for the automated processing of structural human brain MRI scans,"Henschel et al. 2020 NeuroImage 219:117012, doi:10.1016/j.neuroimage.2020.117012, Abstract (PMC7898243)","The paper validates the segmentation (Dice) on human data, but the brain mask derived from it is not evaluated as a skull-stripping output, so this is stated rather than validated. Separate FastSurfer-family animal tools exist but are not in this repo README."
+fastsurfer,macaque,none,,,
+fastsurfer,marmoset,none,,,
+fastsurfer,mouse,none,,,
+fastsurfer,pig,none,,,
+fastsurfer,rabbit,none,,,
+fastsurfer,rat,none,,,
+fs_watershed,dog,none,,,
+fs_watershed,human,validated,The algorithm first localizes a single white matter voxel in a T1-weighted MRI image … may erode parts of the cortex that abut bright nonbrain structures such as the eye sockets … Studies by our group and others outperform other publicly available skull-stripping tools.,"Ségonne et al. 2004 NeuroImage 22:1060-1075, doi:10.1016/j.neuroimage.2004.03.032, Abstract","Only the abstract was read. The quantitative comparison in the paper uses human data; the abstract does not name the species. Human anatomy is implied (eye sockets, atlas of segmented brains)."
+fs_watershed,macaque,none,,,
+fs_watershed,marmoset,none,,,
+fs_watershed,mouse,none,,,
+fs_watershed,pig,none,,,
+fs_watershed,rabbit,none,,,
+fs_watershed,rat,none,,,
+fsl_bet,dog,none,,,
+fsl_bet,human,validated,"We describe the new method and give examples of results and the results of extensive quantitative testing against ""gold-standard"" hand segmentations, and two other popular automated methods.","Smith 2002 Hum Brain Mapp 17:143-155, doi:10.1002/hbm.10062, Abstract (PMC6871816)","Journal is Human Brain Mapping; test data are human MR head images. FSL BET FAQ ""Can I use BET with animal brains?"" (https://fsl.fmrib.ox.ac.uk/fsl/docs/structural/bet.html) redirects animal use to the separate bet4animal script; that is not a claim for bet itself."
+fsl_bet,macaque,none,,,
+fsl_bet,marmoset,none,,,
+fsl_bet,mouse,none,,,
+fsl_bet,pig,none,,,
+fsl_bet,rabbit,none,,,
+fsl_bet,rat,none,,,
+fsl_bet4animal,dog,none,,,No dog preset.
+fsl_bet4animal,human,species_mode,"0: Human        (xscale = 1.0,  yscale = 1.0,  zscale = 1.0,  radius = 75)","FSL bet4animal usage text (bex-fsl conda env on grg1, `bet4animal` no args), lines 29-36","Human also covered by parent BET (Smith 2002, HBM 17:143) validation; not bet4animal-specific."
+fsl_bet4animal,macaque,species_mode,"2: Macaque      (xscale = 2.0,  yscale = 1.6,  zscale = 2.2,  radius = 35)","FSL bet4animal usage text (bex-fsl conda env on grg1, `bet4animal` no args), lines 29-36",
+fsl_bet4animal,marmoset,species_mode,"3: Marmoset     (xscale = 5.0,  yscale = 3.0,  zscale = 5.0,  radius = 12)","FSL bet4animal usage text (bex-fsl conda env on grg1, `bet4animal` no args), lines 29-36",
+fsl_bet4animal,mouse,species_mode,"6: Mouse        (xscale = 16.0, yscale = 12.0, zscale = 20.0, radius =  5)","FSL bet4animal usage text (bex-fsl conda env on grg1, `bet4animal` no args), lines 29-36",
+fsl_bet4animal,pig,species_mode,"7: Mini pig     (xscale = 3.0,  yscale = 2.6,  zscale = 2.6,  radius = 25)","FSL bet4animal usage text (bex-fsl conda env on grg1, `bet4animal` no args), lines 29-36",
+fsl_bet4animal,rabbit,none,,,No rabbit preset (-x custom scaling only).
+fsl_bet4animal,rat,species_mode,"5: Rat          (xscale = 8.0,  yscale = 6.0,  zscale = 10.0, radius = 10)","FSL bet4animal usage text (bex-fsl conda env on grg1, `bet4animal` no args), lines 29-36",
+hdbet,dog,none,,,
+hdbet,human,validated,"We demonstrate that HD-BET outperforms six popular, publicly available brain extraction algorithms in several large-scale neuroimaging datasets … with median improvements of +1.16 to +2.50 points for the Dice coefficient","Isensee et al. 2019 Hum Brain Mapp 40:4952-4964, doi:10.1002/hbm.24750, Abstract (PMC6865732)",Human clinical and neuro-oncology datasets only.
+hdbet,macaque,none,,,
+hdbet,marmoset,none,,,
+hdbet,mouse,none,,,
+hdbet,pig,none,,,
+hdbet,rabbit,none,,,
+hdbet,rat,none,,,
+mbe,dog,none,,,
+mbe,human,none,,,
+mbe,macaque,none,,,
+mbe,marmoset,none,,,
+mbe,mouse,validated,"Overall, our proposed method achieved average Dice scores on the order of 0.98 and average HD95 measures on the order of 100 µm when compared to the manually-labeled brain masks.","Kim et al. 2024 bioRxiv doi:10.1101/2024.09.03.611106 v1, Abstract","Repo README.md L5: ""segmenting the brain from mouse T2- and T1-weighted MRI data""; weights invivo_iso/invivo_aniso/exvivo (L17-21), all mouse."
+mbe,pig,none,,,
+mbe,rabbit,none,,,
+mbe,rat,none,,,
+mindgrab,dog,none,,,
+mindgrab,human,validated,"The validation dataset was derived from the multimodal benchmark compiled for SynthStrip evaluation, comprising 606 adult images from eight public datasets","Fani et al. 2025 arXiv:2506.11860, Sec. 2.3 Evaluation Datasets","Mean Dice 95.9 on human data. A search of the full text for species and animal terms found no hits. The ""across all imaging modalities"" claim is about modality, not species."
+mindgrab,macaque,none,,,
+mindgrab,marmoset,none,,,
+mindgrab,mouse,none,,,
+mindgrab,pig,none,,,
+mindgrab,rabbit,none,,,
+mindgrab,rat,none,,,
+munet,dog,none,,,
+munet,human,none,,,
+munet,macaque,none,,,
+munet,marmoset,none,,,
+munet,mouse,validated,"We tested MU-Net with an unusually large dataset combining several independent studies consisting of 1,782 mouse brain MRI volumes… and measured average Dice scores of 0.906 (striati), 0.937 (cortex), and 0.978 (brain mask).","De Feo et al. 2021 NeuroImage 229:117734 doi:10.1016/j.neuroimage.2021.117734; preprint bioRxiv doi:10.1101/2020.02.25.964015 v2, Abstract",Repo README.md L20: trained on coronal T2 mouse brain MRI.
+munet,pig,none,,,
+munet,rabbit,none,,,
+munet,rat,none,,,
+nbest,dog,none,,,NHP-only; no non-primate claim
+nbest,human,none,,,
+nbest,macaque,stated,"* more than ten species, including macaque, chimpanzee, marmoset, etc.",https://github.com/TaoZhong11/nBEST README.md (Introduction); Zhong et al. 2024 NeuroImage 295:120652 doi:10.1016/j.neuroimage.2024.120652 abstract,"Full text unreachable: ScienceDirect 403/captcha (curl, r.jina.ai, headless Chromium); no PMC/Europe PMC full text (elink none), no preprint found; Unpaywall/S2 point only to publisher. Species-level Dice not verified; README 'Currently only works on macaque' refers to subcortical segmentation"
+nbest,marmoset,stated,"* more than ten species, including macaque, chimpanzee, marmoset, etc.",https://github.com/TaoZhong11/nBEST README.md (Introduction); Zhong et al. 2024 NeuroImage 295:120652 doi:10.1016/j.neuroimage.2024.120652 abstract,"Full text unreachable: ScienceDirect 403/captcha (curl, r.jina.ai, headless Chromium); no PMC/Europe PMC full text (elink none), no preprint found; Unpaywall/S2 point only to publisher. Species-level Dice not verified"
+nbest,mouse,none,,,NHP-only; no non-primate claim
+nbest,pig,none,,,NHP-only; no non-primate claim
+nbest,rabbit,none,,,NHP-only; no non-primate claim
+nbest,rat,none,,,NHP-only; no non-primate claim
+nhp,dog,generic,You can use the model we provided to custimize the model for your own dataset (even across species).,~/bex-grg1/repos/NHP-BrainExtraction/README.md line 45,
+nhp,human,validated,S4 demonstrates the sum of loss on the training set and the mean Dice coefficients across human participants on the validation set for each epoch.,"Wang et al. 2021 NeuroImage 235:118001 doi:10.1016/j.neuroimage.2021.118001 (PMC8529630), Results (human pre-trained model), Fig. S4","Human model is only a pretraining base (NKI-RS, 7 validation subjects); no human model in released UNet_Model list (README lines 49-55)"
+nhp,macaque,validated,"Most brain extraction tools have been designed for and applied to human data and are often challenged by non-human primates (NHP) data … Next, we transferred the pre-trained human model to build the macaque model using Macaque Dataset I","Wang et al. 2021 NeuroImage 235:118001 doi:10.1016/j.neuroimage.2021.118001 (PMC8529630), Methods/Results (Dice on 30 macaques, T- vs NoT-model); ~/bex-grg1/repos/NHP-BrainExtraction/README.md line 7",
+nhp,marmoset,stated,We further updated our 12+7 macaque model using one manually edited marmoset … The updated model succeeded in the rest of the 4 marmosets from the same site (Fig. 7D),"Wang et al. 2021 NeuroImage 235:118001 doi:10.1016/j.neuroimage.2021.118001 (PMC8529630), section 'Applications of U-net transfer-learning model to chimpanzee, marmoset and pig samples', Fig. 7","Qualitative success on 4/4 marmosets, no Dice; no marmoset model shipped"
+nhp,mouse,generic,You can use the model we provided to custimize the model for your own dataset (even across species).,~/bex-grg1/repos/NHP-BrainExtraction/README.md line 45,
+nhp,pig,validated,"With the addition of training data from 3 pigs, the transferred model achieved a Dice coefficient ≥ 0.93 in the remaining 2 pigs","Wang et al. 2021 NeuroImage 235:118001 doi:10.1016/j.neuroimage.2021.118001 (PMC8529630), Applications section, Fig. 7; ~/bex-grg1/repos/NHP-BrainExtraction/README.md line 55 (pig model Site-All-T-epoch_36_update_with_Site_Pigs_09.model)",n=2 test pigs
+nhp,rabbit,generic,You can use the model we provided to custimize the model for your own dataset (even across species).,~/bex-grg1/repos/NHP-BrainExtraction/README.md line 45,
+nhp,rat,generic,You can use the model we provided to custimize the model for your own dataset (even across species).,~/bex-grg1/repos/NHP-BrainExtraction/README.md line 45,
+pigbet,dog,none,,,
+pigbet,human,none,,,
+pigbet,macaque,none,,,
+pigbet,marmoset,none,,,
+pigbet,mouse,none,,,
+pigbet,pig,validated,"PigBET achieved high segmentation accuracy on the primary test set with a mean Dice coefficient of 0.981 ± 0.004… With transfer learning, it maintained robust performance across modalities and ages: Dice=0.975–0.982","Li et al. 2025 Brain Organoid Syst Neurosci J, doi:10.1016/j.bosn.2025.07.001, Abstract (via OpenAlex; full text paywalled/blocked)","Piglets only: ""4-week-old pig MPRAGE… transfer learning applied to 1-week-old, 8-week-old, and 18-week-old pig"" (Abstract). No adult pig or minipig claimed."
+pigbet,rabbit,none,,,
+pigbet,rat,none,,,
+preemacs,dog,none,,,
+preemacs,human,none,,,
+preemacs,macaque,validated,"Fig. 2A shows values of Dice, Sensitivity and Specificity for 126 masks obtained with PREEMACS brainmask tool. … mean (±SEM) for Dice of 0.97 ± 0.009","García-Saldívar et al. 2021 NeuroImage 227:117671 doi:10.1016/j.neuroimage.2020.117671, Results §3.1 'PREEMACS brainmask tool', Fig. 2A, Table 2 (126 macaques, 18 sites; PRIME-DE, UNAM-INB, UNC-Wisconsin)",Full text read (author PDF at personal.inb.unam.mx/lconcha). Rhesus (and M. fascicularis in PRIME-DE); masks vs manual. Repo clone holds only monkey_deepbrain (graph.pb)
+preemacs,marmoset,none,,,
+preemacs,mouse,none,,,
+preemacs,pig,none,,,
+preemacs,rabbit,none,,,
+preemacs,rat,none,,,
+pumba,dog,generic,"In theory, these assumptions should be able to cover any modality, mammalian species and pathology.","arXiv:2505.07159v1 (Park et al. 2025) §3.1 Assumptions, p.7",Only generic 'any mammalian species' claim; species not named or tested.
+pumba,human,validated,"In Fig. 3 we evaluate our method using TCGA [17, 18], MINDS [13] and LPBA40 [16] dataset.","arXiv:2505.07159v1 (Park et al. 2025) §4.1, p.9-10, Fig. 3",Dice/Jaccard/Hausdorff on TCGA (human glioma) and LPBA40 (human adult T1).
+pumba,macaque,stated,"…we include IXI [12] for multi-modal human adult data, BORDEUX24 from the NHP dataset [43] for macaque brains, mouse and rat brains from the CAMRI dataset [15]…","arXiv:2505.07159v1 (Park et al. 2025) §4.2 Qualitative results, p.10, Fig. 6",Qualitative only (figure); no metric.
+pumba,marmoset,validated,"Our method shows comparable results, while showing the highest accuracy in marmoset data.","arXiv:2505.07159v1 (Park et al. 2025) §4.1, p.10, Fig. 3 (MINDS row)",Dice on MINDS marmoset dataset.
+pumba,mouse,stated,…mouse and rat brains from the CAMRI dataset [15] and individually gathered mouse brains.,"arXiv:2505.07159v1 (Park et al. 2025) §4.2, p.10, Figs. 5-6; Appendix B",Qualitative only (CAMRI + private 7T mouse T1/T2); no metric.
+pumba,pig,generic,"In theory, these assumptions should be able to cover any modality, mammalian species and pathology.","arXiv:2505.07159v1 (Park et al. 2025) §3.1 Assumptions, p.7",Only generic 'any mammalian species' claim; species not named or tested.
+pumba,rabbit,generic,"In theory, these assumptions should be able to cover any modality, mammalian species and pathology.","arXiv:2505.07159v1 (Park et al. 2025) §3.1 Assumptions, p.7",Only generic 'any mammalian species' claim; species not named or tested.
+pumba,rat,stated,…mouse and rat brains from the CAMRI dataset [15] and individually gathered mouse brains.,"arXiv:2505.07159v1 (Park et al. 2025) §4.2, p.10, Fig. 5",Qualitative only (CAMRI rat); no metric.
+robex,dog,none,,,
+robex,human,validated,"ROBEX was compared with six other popular, publicly available methods (BET, BSE, FreeSurfer, AFNI, BridgeBurner, and GCUT) on three publicly available datasets (IBSR, LPBA40, and OASIS, 137 scans in total)…","Iglesias et al. 2011 IEEE TMI 30:1617-1634, doi:10.1109/TMI.2011.2138152, Abstract","IBSR, LPBA40 and OASIS are human datasets. No animal data."
+robex,macaque,none,,,
+robex,marmoset,none,,,
+robex,mouse,none,,,
+robex,pig,none,,,
+robex,rabbit,none,,,
+robex,rat,none,,,
+rs2net,dog,none,,,
+rs2net,human,none,,,
+rs2net,macaque,none,,,
+rs2net,marmoset,none,,,
+rs2net,mouse,validated,we have developed a lightweight framework based on Swin-UNETR to automate the skull stripping process in MRI scans of mice and rats… resulting in a preliminary mean Dice coefficient of 0.9914.,"Lin et al. 2024 NeuroImage 298:120769, doi:10.1016/j.neuroimage.2024.120769, Abstract","Mouse data = ""C Mouse"" (16 images) in repo README.md L42-44; small share of 1,142 images. Full text not accessed; mouse-specific Dice not verified."
+rs2net,pig,none,,,
+rs2net,rabbit,none,,,
+rs2net,rat,validated,we have developed a lightweight framework based on Swin-UNETR to automate the skull stripping process in MRI scans of mice and rats… resulting in a preliminary mean Dice coefficient of 0.9914.,"Lin et al. 2024 NeuroImage 298:120769, doi:10.1016/j.neuroimage.2024.120769, Abstract",Rat datasets MultiRat/StdRat/C Rat/TRat listed in repo README.md L42 (Rodent-Skull-Stripping). Full text not accessed (Elsevier paywall); per-dataset Dice not checked.
+samson,dog,none,,,
+samson,human,none,,,
+samson,macaque,none,,,
+samson,marmoset,none,,,
+samson,mouse,validated,"We validated SAMson on multi-center preclinical MRI datasets from mice, demonstrating operator-independent segmentation results closely matching manually created masks by an expert.","Panadero Soler et al. 2024 bioRxiv doi:10.1101/2024.03.07.583982 v2, Abstract; datasets D1-D3 (Methods)","All evaluated datasets are mice; repo results/subjects.csv reports per-subject Jaccard/Dice. Bounding-box template is a mouse template (README.md L30 ""Mouse-X template"")."
+samson,pig,none,,,
+samson,rabbit,none,,,
+samson,rat,generic,Scope: coronal-slice mouse (and rat-like) magnitude images in NIfTI format,"~/bex-grg1/repos/SAMson/package/SOFTWARE_DOCUMENTATION.md L13; also README.md L1 title ""Brain Extraction Tool for Rodents""","No rat data evaluated; only ""rodents"" title and hedged ""rat-like"" wording. Not a rat claim."
+sherm,dog,none,,,
+sherm,human,none,,,
+sherm,macaque,none,,,
+sherm,marmoset,none,,,
+sherm,mouse,validated,"This method, along with four other state-of-the-art rodent brain extraction methods, were benchmarked on four separate datasets including both rat and mouse MRI images.","Liu et al. 2020 ""Automatic Brain Extraction for Rodent MRI Images"", Neuroinformatics 18:395-406, doi:10.1007/s12021-020-09453-z (PMC7343626), Abstract; Jaccard results Sec. 3",Datasets: anisotropic T1 and isotropic T2 mouse; Jaccard reported. SHERM requires a template mask (repo ships rodent_brain_polar_descriptor.mat).
+sherm,pig,none,,,
+sherm,rabbit,none,,,
+sherm,rat,validated,"This method, along with four other state-of-the-art rodent brain extraction methods, were benchmarked on four separate datasets including both rat and mouse MRI images.","Liu et al. 2020 ""Automatic Brain Extraction for Rodent MRI Images"", Neuroinformatics 18:395-406, doi:10.1007/s12021-020-09453-z (PMC7343626), Abstract; Jaccard results Sec. 3","Datasets: anisotropic T1/T2 rat; Jaccard, TPR, FPR reported."
+spmmouse,dog,generic,%SPMMouse - toolbox for SPM for animal brains,~/bex-grg1/repos/spmmouse/spmmouse.m line 2,No species-specific preset beyond mouse-C57 in repo
+spmmouse,human,none,,,
+spmmouse,macaque,generic,%SPMMouse - toolbox for SPM for animal brains,~/bex-grg1/repos/spmmouse/spmmouse.m line 2,No species-specific preset beyond mouse-C57 in repo
+spmmouse,marmoset,generic,%SPMMouse - toolbox for SPM for animal brains,~/bex-grg1/repos/spmmouse/spmmouse.m line 2,No species-specific preset beyond mouse-C57 in repo
+spmmouse,mouse,species_mode,%SPMMouse - toolbox for SPM for animal brains,~/bex-grg1/repos/spmmouse/spmmouse.m line 2; shipped preset ~/bex-grg1/repos/spmmouse/mouse-C57.mat and tpm/ (greyr62/whiter62/csfr62),"Only mouse (C57) preset ships in repo. Sawiak et al. 2009 (OHBM abstract, NeuroImage 47 S1) not accessed"
+spmmouse,pig,generic,%SPMMouse - toolbox for SPM for animal brains,~/bex-grg1/repos/spmmouse/spmmouse.m line 2,No species-specific preset beyond mouse-C57 in repo
+spmmouse,rabbit,generic,%SPMMouse - toolbox for SPM for animal brains,~/bex-grg1/repos/spmmouse/spmmouse.m line 2,No species-specific preset beyond mouse-C57 in repo
+spmmouse,rat,generic,%SPMMouse - toolbox for SPM for animal brains,~/bex-grg1/repos/spmmouse/spmmouse.m line 2,No species-specific preset beyond mouse-C57 in repo
+synthstrip,dog,generic,SynthStrip: Skull-Stripping for Any Brain Image,"Hoopes et al. 2022 NeuroImage 260:119474, doi:10.1016/j.neuroimage.2022.119474, title",The only basis is the generic title. The paper contains no non-human data and no statement about animals.
+synthstrip,human,validated,"We demonstrate the efficacy of SynthStrip for a diverse set of image acquisitions and resolutions across subject populations, ranging from newborn to adult.","Hoopes et al. 2022 NeuroImage 260:119474, doi:10.1016/j.neuroimage.2022.119474, Abstract (PMC9465771); test data in Sec. 3.4","Training and test sets are human only (Buckner40, HCP-A, infants, IXI, …). A search of the full arXiv text (2203.09974) for species, animal, primate, macaque, rodent, mouse, rat, pig, dog, rabbit and marmoset found no hits."
+synthstrip,macaque,generic,SynthStrip: Skull-Stripping for Any Brain Image,"Hoopes et al. 2022 NeuroImage 260:119474, doi:10.1016/j.neuroimage.2022.119474, title",The only basis is the generic title. The paper contains no non-human data and no statement about animals.
+synthstrip,marmoset,generic,SynthStrip: Skull-Stripping for Any Brain Image,"Hoopes et al. 2022 NeuroImage 260:119474, doi:10.1016/j.neuroimage.2022.119474, title",The only basis is the generic title. The paper contains no non-human data and no statement about animals.
+synthstrip,mouse,generic,SynthStrip: Skull-Stripping for Any Brain Image,"Hoopes et al. 2022 NeuroImage 260:119474, doi:10.1016/j.neuroimage.2022.119474, title",The only basis is the generic title. The paper contains no non-human data and no statement about animals.
+synthstrip,pig,generic,SynthStrip: Skull-Stripping for Any Brain Image,"Hoopes et al. 2022 NeuroImage 260:119474, doi:10.1016/j.neuroimage.2022.119474, title",The only basis is the generic title. The paper contains no non-human data and no statement about animals.
+synthstrip,rabbit,generic,SynthStrip: Skull-Stripping for Any Brain Image,"Hoopes et al. 2022 NeuroImage 260:119474, doi:10.1016/j.neuroimage.2022.119474, title",The only basis is the generic title. The paper contains no non-human data and no statement about animals.
+synthstrip,rat,generic,SynthStrip: Skull-Stripping for Any Brain Image,"Hoopes et al. 2022 NeuroImage 260:119474, doi:10.1016/j.neuroimage.2022.119474, title",The only basis is the generic title. The paper contains no non-human data and no statement about animals.

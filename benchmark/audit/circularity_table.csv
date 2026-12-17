@@ -1,0 +1,114 @@
+method,species,dataset,status,basis,citation,source_doc
+hdbet,human,NFBS,none,independent test set only; training EORTC-26101,Isensee2019 doi:10.1002/hbm.24750,audit/CIRCULARITY_HUMAN.md §3
+hdbet,human,LPBA40,none,independent test set only,Isensee2019 doi:10.1002/hbm.24750,audit/CIRCULARITY_HUMAN.md §3
+hdbet,human,CC359,none,independent test set only,Isensee2019 doi:10.1002/hbm.24750,audit/CIRCULARITY_HUMAN.md §3
+hdbet,human,Mindboggle101,none,EORTC-only training,Isensee2019 doi:10.1002/hbm.24750,audit/CIRCULARITY_HUMAN.md §3
+hdbet,human,SynthStrip,none,EORTC-only training,Isensee2019 doi:10.1002/hbm.24750,audit/CIRCULARITY_HUMAN.md §3
+hdbet,human,TCGA,none,different trial (EORTC vs TCIA TCGA),Isensee2019 doi:10.1002/hbm.24750,audit/CIRCULARITY_HUMAN.md §3
+deepbet,human,NFBS,unknown,191 OpenNeuro training datasets unpublished; NKI-RS redistribution not ruled out,Fisch2024 doi:10.1016/j.compbiomed.2024.108845; arXiv:2308.07003,audit/CIRCULARITY_HUMAN.md §3/§5.2
+deepbet,human,LPBA40,none,OpenNeuro-only training; LPBA40 distributed by LONI [INFERENCE],arXiv:2308.07003,audit/CIRCULARITY_HUMAN.md §3
+deepbet,human,CC359,none,OpenNeuro-only training; CC359 via ccdataset/CONP [INFERENCE],arXiv:2308.07003,audit/CIRCULARITY_HUMAN.md §3
+deepbet,human,Mindboggle101,unknown,OpenNeuro ID list unavailable; MB sources not checkable,arXiv:2308.07003; Klein2012 doi:10.3389/fnins.2012.00171,audit/CIRCULARITY_HUMAN.md §3/§5.2
+deepbet,human,SynthStrip,none,corpus sources not on OpenNeuro [INFERENCE],Hoopes2022 doi:10.1016/j.neuroimage.2022.119474,audit/CIRCULARITY_HUMAN.md §3
+deepbet,human,TCGA,none,healthy-adult OpenNeuro training only,Fisch2024 doi:10.1016/j.compbiomed.2024.108845,audit/CIRCULARITY_HUMAN.md §3
+synthstrip,human,NFBS,none,trained on Buckner40/HCP-A/infant label maps,Hoopes2022 doi:10.1016/j.neuroimage.2022.119474,audit/CIRCULARITY_HUMAN.md §3
+synthstrip,human,LPBA40,none,trained on Buckner40/HCP-A/infant label maps,Hoopes2022 doi:10.1016/j.neuroimage.2022.119474,audit/CIRCULARITY_HUMAN.md §3
+synthstrip,human,CC359,none,trained on Buckner40/HCP-A/infant label maps,Hoopes2022 doi:10.1016/j.neuroimage.2022.119474,audit/CIRCULARITY_HUMAN.md §3
+synthstrip,human,Mindboggle101,unknown,Buckner40 and OASIS-TRT-20 both WashU Buckner-lab cohorts; no crosswalk (low prior),Hoopes2022; Klein2012; MB-IDs https://osf.io/6p9qy/,audit/CIRCULARITY_HUMAN.md §3/§5.2
+synthstrip,human,SynthStrip,proven,developer corpus; 24 val scans steered training (proven) and infant test subjects from training cohort (suspected),Hoopes2022 §3.3-3.4 doi:10.1016/j.neuroimage.2022.119474,audit/CIRCULARITY_HUMAN.md §5.1 #4
+synthstrip,human,TCGA,none,QIN-GBM eval set is a different TCIA collection,Hoopes2022 doi:10.1016/j.neuroimage.2022.119474,audit/CIRCULARITY_HUMAN.md §3
+evac,human,NFBS,proven,NFBS in EVAC+ training set (HCP+CC359+NFBS),Park2024 doi:10.1038/s43856-024-00452-8,audit/CIRCULARITY_HUMAN.md §5.1 #1
+evac,human,LPBA40,none,declared held-out test set,Park2024 doi:10.1038/s43856-024-00452-8,audit/CIRCULARITY_HUMAN.md §3
+evac,human,CC359,proven,CC359 in training set with STAPLE labels,Park2024 doi:10.1038/s43856-024-00452-8,audit/CIRCULARITY_HUMAN.md §5.1 #2
+evac,human,Mindboggle101,unknown,NFBS (enhanced NKI-RS) in training; MB NKI-RS-22/NKI-TRT-20 participant overlap undocumented,Park2024; MB-IDs https://osf.io/6p9qy/,audit/CIRCULARITY_HUMAN.md §3/§5.2
+evac,human,SynthStrip,none,IXI qualitative only,Park2024 doi:10.1038/s43856-024-00452-8,audit/CIRCULARITY_HUMAN.md §3
+evac,human,TCGA,none,healthy adults only in training,Park2024 doi:10.1038/s43856-024-00452-8,audit/CIRCULARITY_HUMAN.md §3
+evac,human,Hammersmith_n30r95,none,Hammers (30) was a developer test set only (not training),Park2024 doi:10.1038/s43856-024-00452-8,audit/CIRCULARITY_HUMAN.md §1
+mindgrab,human,NFBS,none,synthetic data from SynthStrip-corpus label maps,Fani2026 doi:10.1016/j.neuroimage.2026.122074,audit/CIRCULARITY_HUMAN.md §3
+mindgrab,human,LPBA40,none,synthetic data from SynthStrip-corpus label maps,Fani2026 doi:10.1016/j.neuroimage.2026.122074,audit/CIRCULARITY_HUMAN.md §3
+mindgrab,human,CC359,none,synthetic data from SynthStrip-corpus label maps,Fani2026 doi:10.1016/j.neuroimage.2026.122074,audit/CIRCULARITY_HUMAN.md §3
+mindgrab,human,Mindboggle101,none,synthetic data from SynthStrip-corpus label maps,Fani2026 doi:10.1016/j.neuroimage.2026.122074,audit/CIRCULARITY_HUMAN.md §3
+mindgrab,human,SynthStrip,proven,131 corpus label maps used for training; corpus used as validation,arXiv:2506.11860; Fani2026 doi:10.1016/j.neuroimage.2026.122074,audit/CIRCULARITY_HUMAN.md §5.1 #3
+mindgrab,human,TCGA,none,no TCGA in training or validation,Fani2026 doi:10.1016/j.neuroimage.2026.122074,audit/CIRCULARITY_HUMAN.md §3
+pumba,human,NFBS,none,purely synthetic training,arXiv:2505.07159,audit/CIRCULARITY_HUMAN.md §3
+pumba,human,LPBA40,unknown,generator grid search used unstated selection data; LPBA40 a paper test set,arXiv:2505.07159 §3-4.1,audit/CIRCULARITY_HUMAN.md §3/§5.2
+pumba,human,CC359,none,purely synthetic training,arXiv:2505.07159,audit/CIRCULARITY_HUMAN.md §3
+pumba,human,Mindboggle101,none,purely synthetic training,arXiv:2505.07159,audit/CIRCULARITY_HUMAN.md §3
+pumba,human,SynthStrip,none,IXI qualitative only; synthetic training,arXiv:2505.07159,audit/CIRCULARITY_HUMAN.md §3
+pumba,human,TCGA,unknown,grid-search caveat; TCGA a paper test set,arXiv:2505.07159,audit/CIRCULARITY_HUMAN.md §3/§5.2
+robex,human,NFBS,none,92 proprietary training scans; not a GT feeder,Iglesias2011 doi:10.1109/TMI.2011.2138152,audit/CIRCULARITY_HUMAN.md §3
+robex,human,LPBA40,none,test set only; not a GT feeder,Iglesias2011 doi:10.1109/TMI.2011.2138152; Shattuck2008 doi:10.1016/j.neuroimage.2007.09.031,audit/CIRCULARITY_HUMAN.md §3
+robex,human,CC359,proven,STAPLE input to CC359 silver standard,CC-download https://www.ccdataset.com/download; arXiv:1804.04988,audit/CIRCULARITY_HUMAN.md §5.1 #5
+robex,human,Mindboggle101,none,proprietary training; not a GT feeder,Iglesias2011 doi:10.1109/TMI.2011.2138152,audit/CIRCULARITY_HUMAN.md §3
+robex,human,SynthStrip,proven,majority-vote input to corpus GT,Hoopes2022 §3.4.2 doi:10.1016/j.neuroimage.2022.119474,audit/CIRCULARITY_HUMAN.md §5.1 #6
+robex,human,TCGA,none,not in the Bakas pipeline,Bakas2017 doi:10.1038/sdata.2017.117,audit/CIRCULARITY_HUMAN.md §3
+robex,human,IBSR_v2,none,IBSR was a developer test set only,Iglesias2011 doi:10.1109/TMI.2011.2138152,audit/CIRCULARITY_HUMAN.md §1
+fsl_bet,human,NFBS,none,NFBS GT BEaST-initialised,Puccio2016 doi:10.1186/s13742-016-0150-5,audit/CIRCULARITY_HUMAN.md §3
+fsl_bet,human,LPBA40,suspected,GT cerebrum mask BET-initialised then manually corrected,Shattuck2008 §2.2 doi:10.1016/j.neuroimage.2007.09.031,audit/CIRCULARITY_HUMAN.md §5.1 #10
+fsl_bet,human,CC359,proven,STAPLE input (and BET-based OptiBET),CC-download https://www.ccdataset.com/download; arXiv:1804.04988,audit/CIRCULARITY_HUMAN.md §5.1 #7
+fsl_bet,human,Mindboggle101,none,FreeSurfer-derived GT,Klein2012 doi:10.3389/fnins.2012.00171,audit/CIRCULARITY_HUMAN.md §3
+fsl_bet,human,SynthStrip,proven,majority-vote input (BET -R),Hoopes2022 §3.4.2 doi:10.1016/j.neuroimage.2022.119474,audit/CIRCULARITY_HUMAN.md §5.1 #8
+fsl_bet,human,TCGA,proven,BET is the primary TCGA reference skull-stripper,Bakas2017 doi:10.1038/sdata.2017.117,audit/CIRCULARITY_HUMAN.md §5.1 #9
+fsl_bet,human,dHCP_neonatal,suspected,dHCP structural pipeline brain mask is BET/DrawEM-derived without manual correction (pipeline skull-strip stage is BET),Makropoulos2018 doi:10.1016/j.neuroimage.2018.01.054; ~/bex_data/human/manifest.tsv gt_source,analysis seed (new dataset; rule = CIRCULARITY_HUMAN.md §0 suspected)
+bet2,human,NFBS,none,NFBS GT BEaST-initialised,Puccio2016 doi:10.1186/s13742-016-0150-5,audit/CIRCULARITY_HUMAN.md §3
+bet2,human,LPBA40,suspected,GT cerebrum mask BET-initialised then manually corrected,Shattuck2008 §2.2 doi:10.1016/j.neuroimage.2007.09.031,audit/CIRCULARITY_HUMAN.md §5.1 #10
+bet2,human,CC359,proven,STAPLE input (and BET-based OptiBET),CC-download https://www.ccdataset.com/download; arXiv:1804.04988,audit/CIRCULARITY_HUMAN.md §5.1 #7
+bet2,human,Mindboggle101,none,FreeSurfer-derived GT,Klein2012 doi:10.3389/fnins.2012.00171,audit/CIRCULARITY_HUMAN.md §3
+bet2,human,SynthStrip,proven,majority-vote input (BET -R),Hoopes2022 §3.4.2 doi:10.1016/j.neuroimage.2022.119474,audit/CIRCULARITY_HUMAN.md §5.1 #8
+bet2,human,TCGA,proven,BET is the primary TCGA reference skull-stripper,Bakas2017 doi:10.1038/sdata.2017.117,audit/CIRCULARITY_HUMAN.md §5.1 #9
+bet2,human,dHCP_neonatal,suspected,dHCP structural pipeline brain mask is BET/DrawEM-derived without manual correction,Makropoulos2018 doi:10.1016/j.neuroimage.2018.01.054,analysis seed (new dataset; rule = CIRCULARITY_HUMAN.md §0 suspected)
+fsl_bet4animal,human,CC359,suspected,bet4animal is FSL BET with species presets (-z 0 = human); BET is a CC359 STAPLE input,CC-download https://www.ccdataset.com/download; registry_grg1.py preset,analysis seed (BET code base; rule §0 suspected)
+fsl_bet4animal,human,SynthStrip,suspected,BET-based; BET is a SynthStrip-corpus majority-vote input,Hoopes2022 §3.4.2 doi:10.1016/j.neuroimage.2022.119474,analysis seed (BET code base; rule §0 suspected)
+fsl_bet4animal,human,TCGA,suspected,BET-based; BET is the TCGA primary reference skull-stripper,Bakas2017 doi:10.1038/sdata.2017.117,analysis seed (BET code base; rule §0 suspected)
+fsl_bet4animal,human,LPBA40,suspected,BET-based; LPBA40 GT BET-initialised then corrected,Shattuck2008 doi:10.1016/j.neuroimage.2007.09.031,analysis seed (BET code base; rule §0 suspected)
+fsl_bet4animal,human,dHCP_neonatal,suspected,BET-based; dHCP pipeline mask BET-derived,Makropoulos2018 doi:10.1016/j.neuroimage.2018.01.054,analysis seed (BET code base; rule §0 suspected)
+aidamri,human,CC359,suspected,AIDAmri brain extraction is FSL BET (applyBET); BET is a CC359 STAPLE input,registry_grg1.py; CC-download https://www.ccdataset.com/download,analysis seed (BET code base; rule §0 suspected)
+aidamri,human,SynthStrip,suspected,applyBET = FSL BET; BET is a SynthStrip majority-vote input,Hoopes2022 §3.4.2 doi:10.1016/j.neuroimage.2022.119474,analysis seed (BET code base; rule §0 suspected)
+aidamri,human,TCGA,suspected,applyBET = FSL BET; BET is the TCGA primary reference skull-stripper,Bakas2017 doi:10.1038/sdata.2017.117,analysis seed (BET code base; rule §0 suspected)
+afni_3dskullstrip,human,SynthStrip,proven,AFNI 3dSkullStrip is a majority-vote input to the SynthStrip-corpus GT,Hoopes2022 §3.4.2 §4 doi:10.1016/j.neuroimage.2022.119474,audit/CIRCULARITY_HUMAN.md §2 (GT provenance row)
+fs_watershed,human,NFBS,none,BEaST + manual; Freeview only viewer,Puccio2016 doi:10.1186/s13742-016-0150-5,audit/CIRCULARITY_HUMAN.md §3
+fs_watershed,human,LPBA40,none,BET + manual,Shattuck2008 doi:10.1016/j.neuroimage.2007.09.031,audit/CIRCULARITY_HUMAN.md §3
+fs_watershed,human,CC359,proven,HWA (= mri_watershed) is a STAPLE input,CC-download https://www.ccdataset.com/download; Segonne2004 doi:10.1016/j.neuroimage.2004.03.032,audit/CIRCULARITY_HUMAN.md §5.1 #11
+fs_watershed,human,Mindboggle101,suspected,GT from FreeSurfer recon-all pipeline (skull-strip stage mri_watershed),Klein2012 doi:10.3389/fnins.2012.00171,audit/CIRCULARITY_HUMAN.md §5.1 #13
+fs_watershed,human,SynthStrip,proven,FreeSurfer 7.2 watershed is a majority-vote input,Hoopes2022 §3.4.2 doi:10.1016/j.neuroimage.2022.119474,audit/CIRCULARITY_HUMAN.md §5.1 #12
+fs_watershed,human,TCGA,none,not in the Bakas pipeline,Bakas2017 doi:10.1038/sdata.2017.117,audit/CIRCULARITY_HUMAN.md §3
+ants,human,NFBS,none,OASIS-1 template subjects; not a GT feeder,TF-OASIS30-sample https://github.com/templateflow/tpl-OASIS30ANTs,audit/CIRCULARITY_HUMAN.md §3
+ants,human,LPBA40,none,OASIS-1 template subjects; not a GT feeder,TF-OASIS30-sample; Shattuck2008,audit/CIRCULARITY_HUMAN.md §3
+ants,human,CC359,proven,ANTs is a STAPLE input,CC-download https://www.ccdataset.com/download; arXiv:1804.04988,audit/CIRCULARITY_HUMAN.md §5.1 #14
+ants,human,Mindboggle101,proven,20/101 MB subjects (OASIS-TRT-20) are in the OASIS-30 template sample,TF-OASIS30-sample; MB-IDs https://osf.io/6p9qy/,audit/CIRCULARITY_HUMAN.md §5.1 #15
+ants,human,SynthStrip,none,ANTs not a SynthStrip baseline,Hoopes2022 §4 doi:10.1016/j.neuroimage.2022.119474,audit/CIRCULARITY_HUMAN.md §3
+ants,human,TCGA,none,not antsBrainExtraction (MASS/MUSE fallback is a different tool),Bakas2017 doi:10.1038/sdata.2017.117,audit/CIRCULARITY_HUMAN.md §3
+deepmri,human,LPBA40,proven,shipped checkpoint OASIS_ISBR_LPBA40__trained_CNN.save was trained on LPBA40 (+IBSR+OASIS),Kleesiek2016 doi:10.1016/j.neuroimage.2016.01.024; methods_grg1/RUNNABILITY_GRG1.md (weight file name + sha256),analysis seed (weight name = training sets)
+deepmri,human,IBSR_v2,proven,shipped checkpoint trained on IBSR (+LPBA40+OASIS),Kleesiek2016 doi:10.1016/j.neuroimage.2016.01.024; methods_grg1/RUNNABILITY_GRG1.md,analysis seed (weight name = training sets)
+deepmri,human,Mindboggle101,unknown,checkpoint trained on OASIS scans; MB OASIS-TRT-20 subset overlap not checked,Kleesiek2016 doi:10.1016/j.neuroimage.2016.01.024; MB-IDs https://osf.io/6p9qy/,analysis seed (action: crosswalk Kleesiek OASIS IDs vs OAS1 IDs of OASIS-TRT-20)
+nhp,human,NFBS,proven,NHP-BrainExtraction human checkpoint (Site-Human) was trained on NFBS,Wang2021 PMC8529630; methods_grg1/RUNNABILITY_GRG1.md 'Circularity flags',methods_grg1/RUNNABILITY_GRG1.md
+fastsurfer,human,Mindboggle101,unknown,trained on FreeSurfer-labelled data; MB GT FreeSurfer-derived; training subject lists not checked against MB,Henschel2020 doi:10.1016/j.neuroimage.2020.117012,analysis seed (action: check FastSurfer training lists)
+ben,human,*,none,human checkpoint Human_UKB_tune fine-tuned on UK Biobank; no benchmarked human dataset is UKB,Yu2022 eLife 11:e81217; registry_grg1.py checkpoint name,analysis seed
+nhp,macaque,primede,proven,PRIME-DE release masks are best-of Wang U-Net (nhp) outputs + expert check (GT derived from benchmarked tool),Wang2021 PMC8529630; ~/bex_data/macaque/primede/manifest.tsv notes,macaque manifest
+nhp,macaque,bordeaux24,proven,madi@700 masks GeneratedBy deepbet 1.0 = Wang U-Net (nhp) + manual fixing,~/bex_data/macaque/bordeaux24/manifest.tsv; madi@700 derivatives/brain_extraction,macaque manifest
+preemacs,macaque,primede,suspected,PREEMACS repo ships manual PRIME-DE site-amu masks (sub-032213-032216) = our PRIME-DE site; training use of these subjects implied but not documented,Garcia-Saldivar2021 doi:10.1016/j.neuroimage.2020.117671; methods_grg1/RUNNABILITY_GRG1.md 'Circularity flags',methods_grg1/RUNNABILITY_GRG1.md
+nbest,macaque,uncw,unknown,nBEST training cohorts span NHP sites/ages; UNC-Wisconsin inclusion not checked,Zhong2024 nBEST (NeuroImage); repo wxyabc/nbest,analysis seed (action: check nBEST training list)
+nbest,macaque,primede,unknown,PRIME-DE sites possibly in nBEST training; site-amu inclusion not checked,Zhong2024 nBEST (NeuroImage),analysis seed (action: check nBEST training list)
+nbest,marmoset,na216,unknown,Brain/MINDS marmoset data possibly in nBEST training; not checked,Zhong2024 nBEST (NeuroImage),analysis seed
+ben,marmoset,na216,unknown,Marmoset_T2WI_94T checkpoint training source not checked against Brain/MINDS NA216,Yu2022 eLife 11:e81217,analysis seed
+nbest,marmoset,na216_T2w,unknown,Brain/MINDS marmoset data possibly in nBEST training; not checked,Zhong2024 nBEST (NeuroImage),analysis seed
+ben,marmoset,na216_T2w,unknown,Marmoset_T2WI_94T checkpoint training source not checked against Brain/MINDS NA216,Yu2022 eLife 11:e81217,analysis seed
+ants,marmoset,*,suspected,NA216 pseudo-GT is refined from Label006 = BMA2019 atlas labels propagated by ANTs registration; antsBrainExtraction is the same registration tool,Hata2023 Sci Data 10:221; ~/bex_data/marmoset/na216/MASK_PLAN.md §2.1,MASK_PLAN.md §2.1 (fixed before QC and scoring)
+animalwarper,marmoset,*,suspected,NA216 pseudo-GT is refined from atlas-registration-propagated labels; @animal_warper is an atlas-registration extractor and shares that boundary bias,Hata2023 Sci Data 10:221; ~/bex_data/marmoset/na216/MASK_PLAN.md §2.1,MASK_PLAN.md §2.1 (fixed before QC and scoring)
+atlasbrex,marmoset,*,suspected,NA216 pseudo-GT is refined from atlas-registration-propagated labels; atlasBREX is an atlas-registration extractor and shares that boundary bias,Hata2023 Sci Data 10:221; ~/bex_data/marmoset/na216/MASK_PLAN.md §2.1,MASK_PLAN.md §2.1 (fixed before QC and scoring)
+spmmouse,marmoset,*,suspected,NA216 pseudo-GT is refined from atlas-registration-propagated labels; SPMMouse is a template-registration extractor and shares that boundary bias,Hata2023 Sci Data 10:221; ~/bex_data/marmoset/na216/MASK_PLAN.md §2.1,MASK_PLAN.md §2.1 (fixed before QC and scoring)
+ben,macaque,*,unknown,Macaque-T1WI checkpoint training source (PRIME-DE sites) not checked,Yu2022 eLife 11:e81217,analysis seed
+rs2net,rat,camri_ds002870,proven,our CAMRI rat subjects are in RS2-Net splits_final.json (fold 1: 17/20 train 3/20 val; all 131 CAMRI_Rat in split),Lin2024 RS2-Net splits_final.json; audit/CIRCULARITY_RAT.md,audit/CIRCULARITY_RAT.md
+rs2net,mouse,camri_ds002868,proven,RS2-Net training list includes the 48x120x120 CAMRI mouse set,Lin2024 RS2-Net splits_final.json; methods_grg1/RUNNABILITY_GRG1.md 'Circularity flags',methods_grg1/RUNNABILITY_GRG1.md
+camri,rat,camri_ds002870,suspected,CAMRI's own rat U-Net on CAMRI rat data (Hsu 2020 trained on CAMRI rat); subject list not verified,Hsu2020 doi:10.3389/fnins.2020.568614; audit/CIRCULARITY_RAT.md,audit/CIRCULARITY_RAT.md
+camri,mouse,camri_ds002868,unknown,Hsu 2020 used all CAMRI mouse data in training (extraction row 53) but harness runs the rat checkpoint; whether it saw mouse data is undocumented,Hsu2020 doi:10.3389/fnins.2020.568614; review/extraction.csv row 53,analysis seed
+ben,rat,camri_ds002870,suspected,checkpoint Rat-T2WI-94T-CAMRI trained on CAMRI rat; circularity premium +0.213 Dice measured vs clean 7T checkpoint,Yu2022 eLife 11:e81217; audit/CIRCULARITY_RAT.md; audit/CIRCULARITY_PREMIUM.md,audit/CIRCULARITY_RAT.md
+ben,mouse,camri_ds002868,unknown,Mouse_T2WI_7T checkpoint training source not checked against CAMRI mouse,Yu2022 eLife 11:e81217,analysis seed
+antspynet,mouse,camri_ds002868,suspected,ANTsXNet mouse network trained on templates built from the 16 isotropic CAMRI mouse scans,Tustison2025 doi:10.1038/s41467-025-66741-5; review/extraction.csv row 58; methods_grg1/RUNNABILITY_GRG1.md,methods_grg1/RUNNABILITY_GRG1.md
+antsxmouse,mouse,camri_ds002868,suspected,same network as antspynet (CAMRI-mouse templates),Tustison2025 doi:10.1038/s41467-025-66741-5; review/extraction.csv row 58,methods_grg1/RUNNABILITY_GRG1.md
+pigbet,pig,larsen_idb5784165,unknown,same lab/species/modality/scanner family as PigBET training; subject overlap not documented,benchmark/PIGBET_FINDING.md; Stanke2023 doi:10.1371/journal.pone.0284951,benchmark/PIGBET_FINDING.md
+nhp,pig,larsen_idb5784165,unknown,README pig model (Site_Pigs) training source not checked against Larsen/Stanke piglets,Wang2021 PMC8529630; NHP-BrainExtraction README,analysis seed
+fsl_bet4animal,*,*,none,no training data (deformable model with species presets); no animal GT seeded by BET,registry_grg1.py; animal manifests gt_source,analysis seed (default for non-human)
+afni_3dskullstrip,*,*,none,no training data; no animal GT seeded by 3dSkullStrip,registry_grg1.py; animal manifests gt_source,analysis seed (default for non-human)
+fsl_bet,*,*,none,no training data; no animal GT seeded by BET,animal manifests gt_source,analysis seed (default for non-human)
+bet2,*,*,none,no training data; no animal GT seeded by BET,animal manifests gt_source,analysis seed (default for non-human)

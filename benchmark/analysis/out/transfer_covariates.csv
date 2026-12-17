@@ -1,0 +1,3 @@
+analysis,n,stat,p,effect_cliffs,note
+ood_itt_dice_vs_abs_log_volume_ratio,214,-0.290421,1.58149e-05,,exploratory; pairs share methods (see assumption_failure b2 for the permutation test)
+ood_itt_dice_contrast_match_yes_vs_no,151,2875,0.0015206,0.339078,n_yes=113 n_no=38; exploratory
